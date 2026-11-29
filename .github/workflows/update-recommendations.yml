@@ -48,6 +48,7 @@ jobs:
 
       - name: Konfigurera GitHub Pages
         uses: actions/configure-pages@v5
+        continue-on-error: true
 
       - name: Ladda upp Pages-artefakt
         uses: actions/upload-pages-artifact@v3
