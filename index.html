@@ -13,7 +13,7 @@
         <div>
           <h1>Nordiska Aktierekommendationer, Börsmeddelanden &amp; Portfölj</h1>
           <p class="subtitle">
-            Uppdateras varje timme med aktuella kurser, dagligt portföljvärde i SEK, bevakningslista, 10-års säsongsmönster, börsmeddelanden och riktkurser från 10 analyshus
+            Uppdateras varje timme med aktuella kurser, dagligt portföljvärde i SEK, bevakningslista, 10-års säsongsmönster, börsmeddelanden från Stockholmsbörsen (MFN/Cision) &amp; Norden samt riktkurser från 12 svenska och nordiska analyshus
           </p>
         </div>
         <div class="header-actions">
@@ -71,9 +71,9 @@
           <input type="text" id="search-input" placeholder="T.ex. INVE, Volvo, Saab, Novo, Industri..." />
         </div>
         <div class="filter-group">
-          <label for="broker-filter">Analyshus / Bank</label>
+          <label for="broker-filter">Svenska &amp; Nordiska Analyshus</label>
           <select id="broker-filter">
-            <option value="ALL">Alla analyshus (10)</option>
+            <option value="ALL">Alla analyshus (12)</option>
           </select>
         </div>
         <div class="filter-group">
@@ -214,27 +214,36 @@
       <div class="filters-bar">
         <div class="filter-group">
           <label for="bm-search">Sök i börsmeddelanden (ticker, bolag, text)</label>
-          <input type="text" id="bm-search" placeholder="T.ex. Saab, Volvo, insyn, rapport, order..." />
+          <input type="text" id="bm-search" placeholder="T.ex. Saab, Investor, Volvo, Synsam, återköp, order..." />
+        </div>
+        <div class="filter-group">
+          <label for="bm-exchange">Marknadsplats / Börs</label>
+          <select id="bm-exchange">
+            <option value="ALL">Alla börser (Stockholmsbörsen &amp; Norden)</option>
+            <option value="STOCKHOLM">Endast Stockholmsbörsen (MFN / Cision)</option>
+            <option value="OSLO">Endast Oslo Börs (NewsWeb)</option>
+          </select>
         </div>
         <div class="filter-group">
           <label for="bm-relevance">Urval av bolag</label>
           <select id="bm-relevance">
-            <option value="ALL">Alla börsmeddelanden (Stockholm &amp; Norden)</option>
+            <option value="ALL">Alla börsnoterade bolag</option>
+            <option value="STOCKHOLM_LISTED">Våra 25 analyserade Stockholmsbörsen-aktier (.ST)</option>
             <option value="MINE_AKSJER">Endast mina portföljaktier</option>
             <option value="WATCHLIST">Endast aktier i Bevakningslistan</option>
-            <option value="MINE_OG_KANDIDATER">Mina aktier + bevakade/kandidataktier</option>
-            <option value="KANDIDATER">Endast kandidataktier</option>
-            <option value="OSLO_BORS_ELLERS">Övriga nordiska bolag</option>
+            <option value="MINE_OG_KANDIDATER">Alla analyserade bolag på sajten (31 st)</option>
+            <option value="OVRIGA_BOLAG">Övriga bolag på Stockholmsbörsen / Norden</option>
           </select>
         </div>
         <div class="filter-group">
           <label for="bm-category">Kategori</label>
           <select id="bm-category">
             <option value="ALL">Alla kategorier</option>
-            <option value="INNSIDE">Insynshandel (PDMR)</option>
             <option value="RAPPORT">Delårsrapporter &amp; Bokslut</option>
-            <option value="FLAGGING">Flaggning / Återköp / Kapital</option>
-            <option value="ANNEN">Order &amp; Övriga börsmeddelanden</option>
+            <option value="ORDER">Order, Förvärv &amp; Kontrakt</option>
+            <option value="INNSIDE">Insynshandel &amp; Flaggning</option>
+            <option value="FLAGGING">Återköp, Emissioner &amp; Kapital</option>
+            <option value="ANNEN">Övriga bolags- &amp; börsmeddelanden</option>
           </select>
         </div>
       </div>
@@ -245,10 +254,10 @@
           <thead>
             <tr>
               <th>Tidpunkt (CET)</th>
-              <th>Status</th>
+              <th>Börs &amp; Status</th>
               <th>Ticker / Bolag</th>
               <th>Kategori</th>
-              <th>Meddelandetitel (länk till källa)</th>
+              <th>Meddelandetitel (direktlänk till MFN / Cision / NewsWeb)</th>
             </tr>
           </thead>
           <tbody id="bm-tbody"></tbody>

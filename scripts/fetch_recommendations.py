@@ -4,8 +4,8 @@ Uppdaterar data/recommendations.json varje timme för den svenska sajten (rollda
 1. Hämtar senaste aktiekurser och dagens kursförändring från Yahoo Finance (SSE, OSE, CSE, HEX) + valutakurser till SEK.
 2. Beräknar historiskt säsongsmönster (upp till 10 års månadshistorik Jan–Dec) från Yahoo Finance med sammanfattning på svenska.
 3. Beräknar eventuellt portföljvärde i SEK (om innehav finns i JSON; startar med tom portfölj = 0 SEK).
-4. Hämtar senaste börsmeddelanden för svenska/nordiska bolag (MFN/Cision/Nasdaq Stockholm via RSS + Oslo Börs NewsWeb API).
-5. Hämtar senaste finansnyheter om riktkurser och rekommendationer från svenska och nordiska RSS-flöden.
+4. Hämtar officiella börsmeddelanden från Stockholmsbörsen via MFN.se API (både generellt flöde och bolagsspecifika flöden för svenska storbolag) samt Oslo Börs NewsWeb API.
+5. Hämtar senaste finansnyheter om riktkurser och rekommendationer från svenska och nordiska analyshus (Handelsbanken, SEB, Swedbank/Kepler Cheuvreux, Nordea, DNB Carnegie, ABG, Pareto, Danske Bank, Ålandsbanken, Redeye, SB1, Arctic).
 """
 
 import datetime
@@ -43,22 +43,50 @@ DEFAULT_FX = {
     "USD": 10.8500,
 }
 
+# MFN.se bolagsslugs på Stockholmsbörsen kopplade till våra .ST-tickers
+MFN_COMPANY_SLUGS = {
+    "saab": "SAAB-B.ST",
+    "investor": "INVE-B.ST",
+    "volvo": "VOLV-B.ST",
+    "atlas-copco": "ATCO-A.ST",
+    "astrazeneca": "AZN.ST",
+    "synsam": "SYNSAM.ST",
+    "invisio": "IVSO.ST",
+    "abb": "ABB.ST",
+    "assa-abloy": "ASSA-B.ST",
+    "sandvik": "SAND.ST",
+    "hexagon": "HEXA-B.ST",
+    "evolution": "EVO.ST",
+    "nordea": "NDA-SE.ST",
+    "seb": "SEB-A.ST",
+    "swedbank": "SWED-A.ST",
+    "handelsbanken": "SHB-A.ST",
+    "ericsson": "ERIC-B.ST",
+    "essity": "ESSITY-B.ST",
+    "boliden": "BOL.ST",
+    "alfa-laval": "ALFA.ST",
+    "nibe-industrier": "NIBE-B.ST",
+    "skanska": "SKA-B.ST",
+    "telia-company": "TELIA.ST",
+    "axfood": "AXFO.ST",
+}
+
 RSS_FEEDS = [
     {
-        "name": "Google News – Riktkurser & Analyshus (SE)",
+        "name": "Google News – Svenska Analyshus & Riktkurser (SE)",
         "url": "https://news.google.com/rss/search?q="
         + urllib.parse.quote(
-            '("riktkurs" OR "rekommendation" OR "höjer" OR "sänker" OR "upprepar köp") '
-            '("DNB Carnegie" OR "Carnegie" OR "SEB" OR "Nordea" OR "Handelsbanken" OR "Pareto" OR "ABG" OR "Danske Bank" OR "Kepler")'
+            '("riktkurs" OR "rekommendation" OR "höjer" OR "sänker" OR "upprepar köp" OR "köpråd") '
+            '("Handelsbanken" OR "SEB" OR "Swedbank" OR "Kepler Cheuvreux" OR "Kepler" OR "Nordea" OR "DNB Carnegie" OR "Carnegie" OR "Pareto" OR "ABG" OR "Danske Bank" OR "Ålandsbanken" OR "Redeye")'
         )
         + "&hl=sv&gl=SE&ceid=SE:sv",
     },
     {
-        "name": "Google News – Stockholmsbörsen & Aktieanalys (SE)",
+        "name": "Google News – OMXS30 & Svenska Aktier Riktkurser (SE)",
         "url": "https://news.google.com/rss/search?q="
         + urllib.parse.quote(
-            '("riktkurs" OR "köpråd" OR "köp" OR "behåll" OR "sälj") '
-            '("Investor" OR "Volvo" OR "Atlas Copco" OR "AstraZeneca" OR "Saab" OR "Evolution" OR "Synsam" OR "Invisio" OR "Novo Nordisk")'
+            '("riktkurs" OR "köpråd" OR "sänker till behåll" OR "höjer till köp") '
+            '("Investor" OR "Volvo" OR "Atlas Copco" OR "Saab" OR "Evolution" OR "Hexagon" OR "Sandvik" OR "Assa Abloy" OR "Boliden" OR "Essity" OR "Nibe" OR "Skanska" OR "H&M" OR "Axfood" OR "Telia" OR "Synsam" OR "Invisio")'
         )
         + "&hl=sv&gl=SE&ceid=SE:sv",
     },
@@ -66,38 +94,31 @@ RSS_FEEDS = [
         "name": "Google News – Nordiska Kursmål (NO/DK)",
         "url": "https://news.google.com/rss/search?q="
         + urllib.parse.quote(
-            '("kursmål" OR "anbefaling") ("Pareto" OR "DNB Carnegie" OR "ABG" OR "SEB" OR "Nordea" OR "SB1 Markets")'
+            '("kursmål" OR "anbefaling") ("Pareto" OR "DNB Carnegie" OR "ABG" OR "SEB" OR "Nordea" OR "SB1 Markets" OR "Arctic")'
         )
         + "&hl=no&gl=NO&ceid=NO:no",
     },
 ]
 
-SWEDISH_RELEASES_RSS = (
-    "https://news.google.com/rss/search?q="
-    + urllib.parse.quote(
-        '(site:mfn.se OR site:news.cision.com OR "delårsrapport" OR "insynshandel" OR "flaggningsmeddelande" OR "order" OR "återköp") '
-        '("Investor" OR "Volvo" OR "Atlas Copco" OR "AstraZeneca" OR "Saab" OR "Synsam" OR "Invisio" OR "Evolution" OR "Hexagon" OR "Sandvik" OR "Assa Abloy" OR "Nordea" OR "SEB" OR "Swedbank" OR "Boliden")'
-    )
-    + "&hl=sv&gl=SE&ceid=SE:sv"
-)
-
 BROKER_PATTERNS = {
-    "DNB Carnegie": r"\b(?:dnb\s*carnegie|dnb\s*markets|carnegie)\b",
-    "SEB": r"\bseb\b",
-    "Nordea": r"\bnordea\b",
     "Handelsbanken": r"\b(?:handelsbanken|shb)\b",
-    "Pareto Securities": r"\bpareto\b",
+    "SEB": r"\bseb\b",
+    "Swedbank / Kepler Cheuvreux": r"\b(?:kepler\s*cheuvreux|kepler|swedbank)\b",
+    "Nordea": r"\bnordea\b",
+    "DNB Carnegie": r"\b(?:dnb\s*carnegie|dnb\s*markets|carnegie)\b",
     "ABG Sundal Collier": r"\babg\b",
+    "Pareto Securities": r"\bpareto\b",
     "Danske Bank": r"\bdanske\s*bank\b",
+    "Ålandsbanken": r"\bålandsbanken\b",
+    "Redeye": r"\bredeye\b",
     "SB1 Markets": r"\b(?:sb1|sparebank\s*1\s*markets)\b",
     "Arctic Securities": r"\barctic\b",
-    "Fearnley Securities": r"\bfearnley\b",
 }
 
 RATING_PATTERNS = [
-    ("KÖP", r"\b(?:köp|köpråd|upprepar\s+köp|höjer\s+till\s+köp|kjøp|buy)\b"),
-    ("SÄLJ", r"\b(?:sälj|säljråd|sänker\s+till\s+sälj|selg|sell)\b"),
-    ("BEHÅLL", r"\b(?:behåll|avvakta|neutral|sänker\s+till\s+behåll|hold)\b"),
+    ("KÖP", r"\b(?:köp|köpråd|köpstämplar|upprepar\s+köp|höjer\s+till\s+köp|kjøp|buy)\b"),
+    ("SÄLJ", r"\b(?:sälj|säljråd|sänker\s+till\s+sälj|sätter\s+sälj|selg|sell)\b"),
+    ("BEHÅLL", r"\b(?:behåll|avvakta|neutral|sänker\s+till\s+behåll|höjer\s+till\s+behåll|upprepar\s+behåll|hold)\b"),
 ]
 
 TARGET_REGEX = re.compile(
@@ -424,6 +445,8 @@ def detect_stock(text: str, stocks: list):
             .replace("Oyj", "")
             .replace("PLC", "")
             .replace("Ltd", "")
+            .replace("(ser. B)", "")
+            .replace("(ser. A)", "")
             .replace("ser. B", "")
             .replace("ser. A", "")
             .strip()
@@ -436,56 +459,173 @@ def detect_stock(text: str, stocks: list):
     return None
 
 
+def classify_mfn_category(title: str, tags: list) -> str:
+    t_low = title.lower()
+    tag_set = set(tags or [])
+    if "sub:ci:insider" in tag_set or "insyn" in t_low or "flaggningsmeddelande" in t_low or "flaggning" in t_low:
+        return "INSYN / FLAGGNING"
+    if "sub:report" in tag_set or "delårsrapport" in t_low or "bokslut" in t_low or "interim report" in t_low or "q3" in t_low or "q4" in t_low:
+        return "DELÅRSRAPPORT"
+    if (
+        "sub:ca:shares:repurchase" in tag_set
+        or "sub:ca:shares" in tag_set
+        or "återköp" in t_low
+        or "buyback" in t_low
+        or "repurchase" in t_low
+        or "företrädesemission" in t_low
+        or "nytt antal aktier" in t_low
+        or "nytt antal röster" in t_low
+    ):
+        return "ÅTERKÖP / KAPITAL"
+    if (
+        "order" in t_low
+        or "förvärv" in t_low
+        or "acquires" in t_low
+        or "acquisition" in t_low
+        or "kontrakt" in t_low
+        or "avtal" in t_low
+        or "award" in t_low
+    ):
+        return "ORDER / FÖRVÄRV"
+    if ":regulatory" in tag_set:
+        return "BÖRSMEDDELANDE (MAR)"
+    return "BOLAGSMEDDELANDE / IR"
+
+
 def update_borsmeddelanden(data: dict):
     stocks = data.get("stocks", [])
-    collected = []
+    by_ticker = {s["ticker"].upper(): s for s in stocks if s.get("ticker")}
+    by_isin = {s["isin"].upper(): s for s in stocks if s.get("isin")}
 
-    # 1. Hämta svenska/nordiska bolagsmeddelanden (Stockholmsbörsen m.fl.)
+    mfn_groups = {}
+
+    def process_mfn_item(it, forced_ticker=None):
+        content = it.get("content") or {}
+        title = (content.get("title") or "").strip()
+        url = (it.get("url") or "").strip()
+        if not title or not url:
+            return
+        props = it.get("properties") or {}
+        lang = props.get("lang") or "sv"
+        tags = props.get("tags") or []
+        scopes = props.get("scopes") or []
+        group_id = it.get("group_id") or it.get("news_id") or title
+
+        # Om vi redan har en svensk version av samma pressmeddelande (group_id), behåll den svenska
+        if group_id in mfn_groups and mfn_groups[group_id].get("_lang") == "sv" and lang != "sv":
+            return
+
+        subjects = it.get("subjects") or []
+        author = it.get("author") or {}
+        subj = subjects[0] if subjects else author
+        issuer_name = (subj.get("name") or author.get("name") or "Stockholmsbörsen").strip()
+        isins = [i.upper() for i in (subj.get("isins") or author.get("isins") or [])]
+        raw_tickers = subj.get("tickers") or author.get("tickers") or []
+
+        # Filtrera bort rent icke-svenska/icke-nordiska meddelanden i det generella flödet om inte forced_ticker
+        xsto_tickers = [
+            t.split(":")[1].strip().replace(" ", "-")
+            for t in raw_tickers
+            if t.startswith(("XSTO:", "FNSE:", "NSME:"))
+        ]
+        is_swedish = (
+            bool(forced_ticker)
+            or bool(xsto_tickers)
+            or "SE" in scopes
+            or any(i.startswith("SE") for i in isins)
+            or lang == "sv"
+        )
+        if not is_swedish:
+            return
+
+        matched_stock = None
+        if forced_ticker and forced_ticker.upper() in by_ticker:
+            matched_stock = by_ticker[forced_ticker.upper()]
+        if not matched_stock:
+            for isin in isins:
+                if isin in by_isin:
+                    matched_stock = by_isin[isin]
+                    break
+        if not matched_stock and xsto_tickers:
+            cand_st = f"{xsto_tickers[0].upper()}.ST"
+            matched_stock = by_ticker.get(cand_st)
+        if not matched_stock:
+            matched_stock = detect_stock(f"{issuer_name} {title}", stocks)
+
+        if matched_stock:
+            full_ticker = matched_stock["ticker"]
+            short_ticker = full_ticker.split(".")[0]
+            issuer_display = matched_stock["name"]
+        elif xsto_tickers:
+            short_ticker = xsto_tickers[0]
+            full_ticker = f"{short_ticker}.ST"
+            issuer_display = issuer_name
+        else:
+            short_ticker = issuer_name[:12].upper()
+            full_ticker = ""
+            issuer_display = issuer_name
+
+        pub_raw = content.get("publish_date") or ""
+        try:
+            dt = datetime.datetime.fromisoformat(pub_raw.replace("Z", "+00:00")).astimezone(STOCKHOLM_TZ)
+            pub_str = dt.strftime("%Y-%m-%d %H:%M")
+        except Exception:
+            pub_str = pub_raw[:16].replace("T", " ")
+
+        dedup_key = f"{full_ticker or issuer_display}_{pub_str}"
+        if dedup_key in mfn_groups and mfn_groups[dedup_key].get("_lang") == "sv" and lang != "sv":
+            return
+
+        mfn_groups[dedup_key] = {
+            "published": pub_str,
+            "ticker": short_ticker,
+            "full_ticker": full_ticker,
+            "issuer_name": issuer_display,
+            "exchange": "Stockholmsbörsen (MFN/Cision)",
+            "market": "STOCKHOLM",
+            "category": classify_mfn_category(title, tags),
+            "title": title,
+            "url": url,
+            "in_portfolio": bool(matched_stock and matched_stock.get("in_portfolio")),
+            "is_candidate": bool(matched_stock),
+            "_lang": lang,
+        }
+
+    # 1a. Hämta senaste börsmeddelanden från MFN:s allmänna svenska flöde
     try:
-        se_items = fetch_rss_items(SWEDISH_RELEASES_RSS)
-        for item in se_items:
-            matched_stock = detect_stock(item["title"], stocks)
-            ticker_str = matched_stock["ticker"].split(".")[0] if matched_stock else "SSE"
-            issuer_name = matched_stock["name"] if matched_stock else (item["source"] or "Stockholmsbörsen")
-            title_l = item["title"].lower()
-            if "insyn" in title_l or "insider" in title_l:
-                cat = "INSYNSHANDEL"
-            elif "rapport" in title_l or "bokslut" in title_l or "q3" in title_l or "q4" in title_l:
-                cat = "DELÅRSRAPPORT"
-            elif "flaggning" in title_l or "återköp" in title_l or "emission" in title_l:
-                cat = "FLAGGNING / KAPITAL"
-            else:
-                cat = "BÖRSMEDDELANDE"
-            collected.append({
-                "published": item["published"],
-                "ticker": ticker_str,
-                "full_ticker": matched_stock["ticker"] if matched_stock else "",
-                "issuer_name": issuer_name,
-                "exchange": "Nasdaq Stockholm",
-                "category": cat,
-                "title": item["title"],
-                "url": item["link"],
-                "in_portfolio": bool(matched_stock and matched_stock.get("in_portfolio")),
-                "is_candidate": bool(matched_stock),
-            })
-        print(f"[OK] Hämtade {len(se_items)} svenska bolagsmeddelanden")
+        req = urllib.request.Request("https://mfn.se/all/s.json?limit=70", headers={"User-Agent": "Mozilla/5.0"})
+        payload = json.loads(urllib.request.urlopen(req, timeout=10).read())
+        for it in payload.get("items") or []:
+            process_mfn_item(it)
+        print(f"[OK] Hämtade allmänt Stockholmsbörsen-flöde från MFN.se ({len(mfn_groups)} svenska meddelanden)")
     except Exception as e:
-        print(f"[WARN] Kunde inte hämta svenska bolagsmeddelanden: {e}")
+        print(f"[WARN] Kunde inte hämta allmänt MFN-flöde: {e}")
 
-    # 2. Hämta norska/nordiska börsmeddelanden från Oslo Börs NewsWeb API
+    # 1b. Hämta bolagsspecifika börsmeddelanden på Stockholmsbörsen för alla våra .ST-bolag via MFN
+    company_msg_count = 0
+    for slug, st_ticker in MFN_COMPANY_SLUGS.items():
+        try:
+            url = f"https://mfn.se/all/a/{slug}.json?limit=4"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            payload = json.loads(urllib.request.urlopen(req, timeout=8).read())
+            for it in payload.get("items") or []:
+                process_mfn_item(it, forced_ticker=st_ticker)
+                company_msg_count += 1
+        except Exception as e:
+            print(f"[WARN] Kunde inte hämta MFN för {slug}: {e}")
+
+    print(f"[OK] Hämtade {company_msg_count} bolagsspecifika Stockholmsbörsen-meddelanden från MFN.se")
+
+    collected = []
+    for item in mfn_groups.values():
+        item.pop("_lang", None)
+        collected.append(item)
+
+    # 2. Hämta norska/nordiska börsmeddelanden från Oslo Börs NewsWeb API (för våra .OL-aktier + urval)
     try:
         api_base = "https://api3.oslo.oslobors.no"
         oslo_map = {s["ticker"].split(".")[0].upper(): s for s in stocks if s.get("ticker", "").endswith(".OL")}
         nw_all = []
-
-        req = urllib.request.Request(
-            f"{api_base}/v1/newsreader/list",
-            data=b"{}",
-            headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0"},
-            method="POST",
-        )
-        payload = json.loads(urllib.request.urlopen(req, timeout=10).read())
-        nw_all.extend(payload.get("data", {}).get("messages", [])[:35])
 
         for issuer in list(oslo_map.keys()):
             try:
@@ -496,9 +636,18 @@ def update_borsmeddelanden(data: dict):
                     method="POST",
                 )
                 ipayload = json.loads(urllib.request.urlopen(ireq, timeout=8).read())
-                nw_all.extend(ipayload.get("data", {}).get("messages", [])[:6])
+                nw_all.extend(ipayload.get("data", {}).get("messages", [])[:4])
             except Exception:
                 pass
+
+        req = urllib.request.Request(
+            f"{api_base}/v1/newsreader/list",
+            data=b"{}",
+            headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0"},
+            method="POST",
+        )
+        payload = json.loads(urllib.request.urlopen(req, timeout=10).read())
+        nw_all.extend(payload.get("data", {}).get("messages", [])[:15])
 
         for m in nw_all:
             msg_id = m.get("messageId") or m.get("id")
@@ -515,6 +664,8 @@ def update_borsmeddelanden(data: dict):
 
             cats = m.get("category") or []
             cat_raw = cats[0].get("category_no", "BÖRSMEDDELANDE") if cats and isinstance(cats, list) else "BÖRSMEDDELANDE"
+            if BORSMELDING_NOISE_PATTERNS.search(cat_raw) or "interest adjustment" in title.lower():
+                continue
             matched = oslo_map.get(issuer)
 
             collected.append({
@@ -522,7 +673,8 @@ def update_borsmeddelanden(data: dict):
                 "ticker": issuer,
                 "full_ticker": matched["ticker"] if matched else f"{issuer}.OL",
                 "issuer_name": (m.get("issuerName") or "").strip(),
-                "exchange": "Oslo Börs",
+                "exchange": "Oslo Börs (NewsWeb)",
+                "market": "OSLO",
                 "category": cat_raw,
                 "title": title,
                 "url": f"https://newsweb.oslobors.no/message/{msg_id}",
@@ -533,7 +685,6 @@ def update_borsmeddelanden(data: dict):
     except Exception as e:
         print(f"[WARN] Kunde inte hämta Oslo Börs NewsWeb: {e}")
 
-    # Deduplicera på titel och sortera nyast först
     by_title = {}
     for item in collected:
         by_title[item["title"]] = item
@@ -542,7 +693,7 @@ def update_borsmeddelanden(data: dict):
         by_title.values(),
         key=lambda x: x.get("published", ""),
         reverse=True,
-    )[:80]
+    )[:110]
 
 
 def detect_broker(text: str):
@@ -614,7 +765,7 @@ def update_rss_news(data: dict, now_sthlm: datetime.datetime):
         existing_news.values(),
         key=lambda x: x.get("published", ""),
         reverse=True,
-    )[:45]
+    )[:55]
     data.setdefault("metadata", {})["last_rss_check"] = now_sthlm.isoformat(timespec="seconds")
 
 

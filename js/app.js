@@ -826,20 +826,36 @@ function renderBorsmeldinger() {
   if (!tbody) return;
 
   const searchVal = (document.getElementById("bm-search")?.value || "").trim().toLowerCase();
+  const exchVal = document.getElementById("bm-exchange")?.value || "ALL";
   const relVal = document.getElementById("bm-relevance")?.value || "ALL";
   const catVal = document.getElementById("bm-category")?.value || "ALL";
 
   const allMsgs = appData.borsmeldinger || [];
   const filtered = allMsgs.filter((m) => {
+    const isStockholm =
+      m.market === "STOCKHOLM" ||
+      String(m.exchange || "").toLowerCase().includes("stockholm") ||
+      String(m.full_ticker || "").endsWith(".ST");
+    const isOslo =
+      m.market === "OSLO" ||
+      String(m.exchange || "").toLowerCase().includes("oslo") ||
+      String(m.full_ticker || "").endsWith(".OL");
+
+    if (exchVal === "STOCKHOLM" && !isStockholm) return false;
+    if (exchVal === "OSLO" && !isOslo) return false;
+
     const isWatchedTicker = isWatched(m.full_ticker || `${m.ticker}.ST`) || isWatched(`${m.ticker}.OL`);
+    if (relVal === "STOCKHOLM_LISTED" && !(isStockholm && m.is_candidate)) return false;
     if (relVal === "MINE_AKSJER" && !m.in_portfolio) return false;
     if (relVal === "WATCHLIST" && !isWatchedTicker) return false;
     if (relVal === "MINE_OG_KANDIDATER" && !(m.in_portfolio || m.is_candidate || isWatchedTicker)) return false;
-    if (relVal === "KANDIDATER" && !m.is_candidate) return false;
-    if (relVal === "OSLO_BORS_ELLERS" && (m.in_portfolio || m.is_candidate)) return false;
+    if (relVal === "OVRIGA_BOLAG" && (m.in_portfolio || m.is_candidate)) return false;
 
     const catUpper = (m.category || "").toUpperCase();
-    if (catVal === "INNSIDE" && !catUpper.includes("INSYN") && !catUpper.includes("INNSIDE")) return false;
+    const titleUpper = (m.title || "").toUpperCase();
+    if (catVal === "INNSIDE" && !catUpper.includes("INSYN") && !catUpper.includes("INNSIDE") && !catUpper.includes("FLAGG")) {
+      return false;
+    }
     if (
       catVal === "RAPPORT" &&
       !catUpper.includes("RAPPORT") &&
@@ -849,10 +865,23 @@ function renderBorsmeldinger() {
       return false;
     }
     if (
+      catVal === "ORDER" &&
+      !catUpper.includes("ORDER") &&
+      !catUpper.includes("FÖRVÄRV") &&
+      !titleUpper.includes("ORDER") &&
+      !titleUpper.includes("FÖRVÄRV") &&
+      !titleUpper.includes("ACQUIRE") &&
+      !titleUpper.includes("AWARD")
+    ) {
+      return false;
+    }
+    if (
       catVal === "FLAGGING" &&
       !catUpper.includes("FLAGG") &&
       !catUpper.includes("KAPITAL") &&
-      !catUpper.includes("ÅTERKÖP")
+      !catUpper.includes("ÅTERKÖP") &&
+      !titleUpper.includes("ÅTERKÖP") &&
+      !titleUpper.includes("BUYBACK")
     ) {
       return false;
     }
@@ -861,21 +890,27 @@ function renderBorsmeldinger() {
       (catUpper.includes("INSYN") ||
         catUpper.includes("INNSIDE") ||
         catUpper.includes("RAPPORT") ||
-        catUpper.includes("FLAGG"))
+        catUpper.includes("ORDER") ||
+        catUpper.includes("ÅTERKÖP"))
     ) {
       return false;
     }
 
     if (searchVal) {
-      const hay = `${m.ticker} ${m.issuer_name} ${m.title} ${m.category} ${m.exchange || ""}`.toLowerCase();
+      const hay = `${m.ticker} ${m.full_ticker || ""} ${m.issuer_name} ${m.title} ${m.category} ${m.exchange || ""}`.toLowerCase();
       if (!hay.includes(searchVal)) return false;
     }
     return true;
   });
 
+  const stCount = allMsgs.filter(
+    (m) => m.market === "STOCKHOLM" || String(m.exchange || "").toLowerCase().includes("stockholm")
+  ).length;
+  const osloCount = allMsgs.length - stCount;
+
   const summaryEl = document.getElementById("bm-summary");
   if (summaryEl) {
-    summaryEl.textContent = `Visar ${filtered.length} av ${allMsgs.length} börsmeddelanden från Stockholmsbörsen och Norden.`;
+    summaryEl.textContent = `Visar ${filtered.length} av ${allMsgs.length} börsmeddelanden (${stCount} från Stockholmsbörsen via MFN/Cision och ${osloCount} från Oslo Börs NewsWeb).`;
   }
 
   if (!filtered.length) {
@@ -885,21 +920,30 @@ function renderBorsmeldinger() {
 
   tbody.innerHTML = filtered
     .map((m) => {
+      const isStockholm =
+        m.market === "STOCKHOLM" ||
+        String(m.exchange || "").toLowerCase().includes("stockholm") ||
+        String(m.full_ticker || "").endsWith(".ST");
       const watched = isWatched(m.full_ticker || `${m.ticker}.ST`) || isWatched(`${m.ticker}.OL`);
-      let statusBadge = `<span class="badge" style="background:#1e293b;color:#94a3b8;">${m.exchange || "Norden"}</span>`;
+
+      const exchBadge = isStockholm
+        ? `<span class="badge" style="background:rgba(56,189,248,0.14);color:#38bdf8;border:1px solid rgba(56,189,248,0.35);">Stockholmsbörsen</span>`
+        : `<span class="badge" style="background:#1e293b;color:#94a3b8;">Oslo Börs</span>`;
+
+      let statusBadge = "";
       if (m.in_portfolio) {
-        statusBadge = `<span class="badge badge-portfolio">Min aktie</span>`;
+        statusBadge = ` <span class="badge badge-portfolio">Min aktie</span>`;
       } else if (watched) {
-        statusBadge = `<span class="badge badge-buy">★ Bevakas</span>`;
+        statusBadge = ` <span class="badge badge-buy">★ Bevakas</span>`;
       } else if (m.is_candidate) {
-        statusBadge = `<span class="badge badge-hold">Kandidat</span>`;
+        statusBadge = ` <span class="badge badge-hold">Analyserat bolag</span>`;
       }
 
       return `
         <tr>
           <td style="white-space: nowrap;">${m.published}</td>
-          <td>${statusBadge}</td>
-          <td><strong>${m.ticker}</strong><br/><span style="font-size:0.76rem;color:#94a3b8;">${m.issuer_name || ""}</span></td>
+          <td>${exchBadge}${statusBadge}</td>
+          <td><strong>${m.full_ticker || m.ticker}</strong><br/><span style="font-size:0.76rem;color:#94a3b8;">${m.issuer_name || ""}</span></td>
           <td><span style="font-size:0.78rem;color:#cbd5e1;">${m.category}</span></td>
           <td><a href="${m.url}" target="_blank" rel="noopener" style="color:#38bdf8;font-weight:600;">${m.title}</a></td>
         </tr>
@@ -1589,7 +1633,7 @@ function setupTabsAndListeners() {
     }
   });
 
-  ["bm-search", "bm-relevance", "bm-category"].forEach((id) => {
+  ["bm-search", "bm-exchange", "bm-relevance", "bm-category"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) {
       el.addEventListener("input", renderBorsmeldinger);

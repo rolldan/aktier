@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-11-29T10:14:13+01:00",
+    "updated_at": "2026-11-29T10:26:26+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-11-29T10:14:13+01:00"
+    "last_rss_check": "2026-11-29T10:26:26+01:00"
   },
   "watchlist": [
     "INVE-B.ST",
@@ -51,6 +51,40 @@
     "DNB.OL"
   ],
   "model_portfolios": [
+    {
+      "broker": "Handelsbanken",
+      "name": "Svenska Fokuslistan & Sektorfavoriter",
+      "updated": "2026-11-18",
+      "source_url": "https://www.handelsbanken.se/",
+      "picks": [
+        "INVE-B.ST",
+        "VOLV-B.ST",
+        "ATCO-A.ST",
+        "AZN.ST",
+        "AXFO.ST",
+        "SYNSAM.ST",
+        "IVSO.ST",
+        "ASSA-B.ST"
+      ],
+      "highlights": "Handelsbanken kombinerar svenska kvalitetsverkstäder (Atlas Copco, Volvo, Assa Abloy) med defensiv tillväxt i AstraZeneca och Axfood samt mindre tillväxtbolag som Synsam och Invisio."
+    },
+    {
+      "broker": "Swedbank / Kepler Cheuvreux",
+      "name": "Aktiellt — Svenska & Nordiska Toppval",
+      "updated": "2026-11-20",
+      "source_url": "https://www.aktieanalys.se/",
+      "picks": [
+        "INVE-B.ST",
+        "VOLV-B.ST",
+        "SAAB-B.ST",
+        "SAND.ST",
+        "ESSITY-B.ST",
+        "NDA-SE.ST",
+        "EVO.ST",
+        "SKA-B.ST"
+      ],
+      "highlights": "Swedbank och Kepler Cheuvreux lyfter fram Investor, Volvo, Saab, Sandvik och Essity på Stockholmsbörsen med stöd av starka balansräkningar och stigande vinstestimat inför 2027."
+    },
     {
       "broker": "DNB Carnegie",
       "name": "Nordiska & Svenska Kärninnehav (November 2026)",
@@ -160,6 +194,26 @@
           "upside_pct": 12.6,
           "date": "2026-10-19",
           "source": "EFN / Placera"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 468.0,
+          "currency": "SEK",
+          "upside_pct": 10.9,
+          "date": "2026-11-18",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Stark substanstillväxt i Patricia Industries och Mölnlycke; attraktiv substansrabatt"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "KÖP",
+          "target": 460.0,
+          "currency": "SEK",
+          "upside_pct": 9.0,
+          "date": "2026-11-12",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Kärninnehav på Stockholmsbörsen inför kapitalmarknadsuppdateringen"
         }
       ],
       "seasonality": {
@@ -296,7 +350,7 @@
       },
       "prev_close": 417.45,
       "day_change_pct": 1.09,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -363,6 +417,26 @@
           "upside_pct": 8.1,
           "date": "2026-10-21",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 372.0,
+          "currency": "SEK",
+          "upside_pct": 11.7,
+          "date": "2026-11-14",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Hög direktavkastning inkl. extrautdelning och stark orderingång i Nordamerika/Europa"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "KÖP",
+          "target": 365.0,
+          "currency": "SEK",
+          "upside_pct": 9.6,
+          "date": "2026-11-05",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Stabila marginaler i serviceaffären trots konjunktursvängningar"
         }
       ],
       "seasonality": {
@@ -499,7 +573,7 @@
       },
       "prev_close": 325.7,
       "day_change_pct": 2.24,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -558,6 +632,26 @@
           "upside_pct": -3.2,
           "date": "2026-10-25",
           "source": "Börskollen"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 205.0,
+          "currency": "SEK",
+          "upside_pct": 10.2,
+          "date": "2026-11-16",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Vakuumteknik och kompressorteknik väntas accelerera under 2027"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "BEHÅLL",
+          "target": 192.0,
+          "currency": "SEK",
+          "upside_pct": 3.2,
+          "date": "2026-11-03",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Kvalitetsbolag men premievärderingen begränsar kortsiktig uppsida"
         }
       ],
       "seasonality": {
@@ -694,7 +788,7 @@
       },
       "prev_close": 182.8,
       "day_change_pct": 1.75,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -753,6 +847,16 @@
           "upside_pct": -11.8,
           "date": "2026-11-12",
           "source": "Pareto Research"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 2110.0,
+          "currency": "SEK",
+          "upside_pct": 12.1,
+          "date": "2026-11-19",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Ledande onkologi-pipeline och tvåsiffrig vinsttillväxt"
         }
       ],
       "seasonality": {
@@ -889,7 +993,7 @@
       },
       "prev_close": 1881.5,
       "day_change_pct": 0.03,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -940,6 +1044,26 @@
           "upside_pct": -61.9,
           "date": "2026-10-29",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 725.0,
+          "currency": "SEK",
+          "upside_pct": 12.7,
+          "date": "2026-11-24",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Rekordhög orderstock (Dynamics, Surveillance & Giraffe 1X-order från Ukraina)"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "BEHÅLL",
+          "target": 665.0,
+          "currency": "SEK",
+          "upside_pct": 3.4,
+          "date": "2026-11-10",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Stark operativ leverans men hög multipel efter kursrusningen"
         }
       ],
       "seasonality": {
@@ -1076,7 +1200,7 @@
       },
       "prev_close": 624.1,
       "day_change_pct": 3.04,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1127,6 +1251,26 @@
           "upside_pct": 0.0,
           "date": "2026-05-11",
           "source": "Börskollen"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 72.0,
+          "currency": "SEK",
+          "upside_pct": 20.0,
+          "date": "2026-11-20",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Löpande aktieåterköp och starkt kassaflöde från abonnemangsmodellen"
+        },
+        {
+          "broker": "Handelsbanken",
+          "rating": "KÖP",
+          "target": 74.0,
+          "currency": "SEK",
+          "upside_pct": 23.3,
+          "date": "2026-11-17",
+          "source_url": "https://www.handelsbanken.se/",
+          "note": "Låg värdering (P/E ~11x) kombinerat med hög organisk tillväxt i Norden"
         }
       ],
       "seasonality": {
@@ -1263,7 +1407,7 @@
       },
       "prev_close": 59.9,
       "day_change_pct": 0.17,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1338,6 +1482,36 @@
           "upside_pct": 4.6,
           "date": "2026-11-04",
           "source": "Börskollen"
+        },
+        {
+          "broker": "Redeye",
+          "rating": "KÖP",
+          "target": 325.0,
+          "currency": "SEK",
+          "upside_pct": 54.5,
+          "date": "2026-11-18",
+          "source_url": "https://www.redeye.se/",
+          "note": "Base Case 325 kr – starka NATO- och försvarsorder på kommunikationssystem"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 300.0,
+          "currency": "SEK",
+          "upside_pct": 42.6,
+          "date": "2026-11-12",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Hög bruttomarginal (>60 %) och växande orderbok inför 2027"
+        },
+        {
+          "broker": "Handelsbanken",
+          "rating": "KÖP",
+          "target": 295.0,
+          "currency": "SEK",
+          "upside_pct": 40.2,
+          "date": "2026-11-08",
+          "source_url": "https://www.handelsbanken.se/",
+          "note": "Strukturell tillväxtvinnare inom militär taktisk kommunikation"
         }
       ],
       "seasonality": {
@@ -1474,7 +1648,7 @@
       },
       "prev_close": 203.8,
       "day_change_pct": 3.24,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1517,6 +1691,26 @@
           "upside_pct": 0.8,
           "date": "2026-10-19",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 870.0,
+          "currency": "SEK",
+          "upside_pct": 7.6,
+          "date": "2026-11-15",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Elektrifiering och datacenter-investeringar driver marginalexpansion"
+        },
+        {
+          "broker": "Pareto Securities",
+          "rating": "KÖP",
+          "target": 880.0,
+          "currency": "SEK",
+          "upside_pct": 8.9,
+          "date": "2026-11-04",
+          "source_url": "https://paretosec.se/",
+          "note": "Löpande aktieåterköp och stark balansräkning"
         }
       ],
       "seasonality": {
@@ -1653,7 +1847,7 @@
       },
       "prev_close": 800.0,
       "day_change_pct": 1.05,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1696,6 +1890,16 @@
           "upside_pct": 2.4,
           "date": "2026-10-24",
           "source": "Placera"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 438.0,
+          "currency": "SEK",
+          "upside_pct": 10.7,
+          "date": "2026-11-17",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Förvärvet av Rometal i Brasilien och stark elektromekanisk tillväxt i USA"
         }
       ],
       "seasonality": {
@@ -1832,7 +2036,7 @@
       },
       "prev_close": 390.8,
       "day_change_pct": 1.25,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1875,6 +2079,16 @@
           "upside_pct": -23.9,
           "date": "2026-10-22",
           "source": "Pareto Research"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 378.0,
+          "currency": "SEK",
+          "upside_pct": 12.9,
+          "date": "2026-11-19",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Stark gruvkonjunktur och nya förvärv inom slitdelar i Brasilien"
         }
       ],
       "seasonality": {
@@ -2011,7 +2225,7 @@
       },
       "prev_close": 326.5,
       "day_change_pct": 2.57,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2054,6 +2268,26 @@
           "upside_pct": 7.6,
           "date": "2026-10-29",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 126.0,
+          "currency": "SEK",
+          "upside_pct": 17.9,
+          "date": "2026-11-20",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Slutfört förvärv av Waygate Technologies stärker industrimätning och kassaflöde"
+        },
+        {
+          "broker": "Redeye",
+          "rating": "KÖP",
+          "target": 130.0,
+          "currency": "SEK",
+          "upside_pct": 21.6,
+          "date": "2026-11-11",
+          "source_url": "https://www.redeye.se/",
+          "note": "Återkommande mjukvaruintäkter motiverar högre multipel"
         }
       ],
       "seasonality": {
@@ -2190,7 +2424,7 @@
       },
       "prev_close": 104.5,
       "day_change_pct": 2.3,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2241,6 +2475,26 @@
           "upside_pct": 47.4,
           "date": "2026-10-25",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 1180.0,
+          "currency": "SEK",
+          "upside_pct": 31.8,
+          "date": "2026-11-18",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Omfattande aktieåterköp och marknadsledande position inom Live Casino"
+        },
+        {
+          "broker": "Redeye",
+          "rating": "KÖP",
+          "target": 1240.0,
+          "currency": "SEK",
+          "upside_pct": 38.5,
+          "date": "2026-11-14",
+          "source_url": "https://www.redeye.se/",
+          "note": "Rekordlågt P/E-tal i förhållande till kassaflöde och EBITDA-marginal"
         }
       ],
       "seasonality": {
@@ -2377,7 +2631,7 @@
       },
       "prev_close": 893.0,
       "day_change_pct": 0.27,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2428,6 +2682,26 @@
           "upside_pct": 14.3,
           "date": "2026-10-21",
           "source": "Börskollen"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 204.0,
+          "currency": "SEK",
+          "upside_pct": 12.1,
+          "date": "2026-11-24",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Hög ROE (>15 %) och fortsatt stark utdelningskapacitet trots höjt P2R-krav"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "KÖP",
+          "target": 200.0,
+          "currency": "SEK",
+          "upside_pct": 9.9,
+          "date": "2026-11-20",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Stabil intjäning och attraktiv direktavkastning"
         }
       ],
       "seasonality": {
@@ -2564,7 +2838,7 @@
       },
       "prev_close": 180.25,
       "day_change_pct": 1.0,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2607,6 +2881,16 @@
           "upside_pct": 1.7,
           "date": "2026-10-25",
           "source": "Placera"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 230.0,
+          "currency": "SEK",
+          "upside_pct": 7.3,
+          "date": "2026-11-15",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Gynnas av ökad företagsaktivitet och M&A i Norden"
         }
       ],
       "seasonality": {
@@ -2743,7 +3027,7 @@
       },
       "prev_close": 212.9,
       "day_change_pct": 0.7,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2786,6 +3070,16 @@
           "upside_pct": -43.9,
           "date": "2026-10-24",
           "source": "Finwire"
+        },
+        {
+          "broker": "Danske Bank",
+          "rating": "KÖP",
+          "target": 448.0,
+          "currency": "SEK",
+          "upside_pct": 9.2,
+          "date": "2026-11-09",
+          "source_url": "https://danskebank.se/",
+          "note": "Attraktiv värdering bland nordiska storbanker"
         }
       ],
       "seasonality": {
@@ -2922,7 +3216,7 @@
       },
       "prev_close": 403.9,
       "day_change_pct": 1.54,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2965,6 +3259,26 @@
           "upside_pct": -8.4,
           "date": "2026-10-24",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "BEHÅLL",
+          "target": 162.0,
+          "currency": "SEK",
+          "upside_pct": 0.2,
+          "date": "2026-11-13",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Hög direktavkastning men lägre vinsttillväxt än sektorkollegorna"
+        },
+        {
+          "broker": "ABG Sundal Collier",
+          "rating": "BEHÅLL",
+          "target": 158.0,
+          "currency": "SEK",
+          "upside_pct": -2.3,
+          "date": "2026-11-06",
+          "source_url": "https://www.abgsc.com/",
+          "note": "God kreditkvalitet men begränsad kursuppsida"
         }
       ],
       "seasonality": {
@@ -3101,7 +3415,7 @@
       },
       "prev_close": 160.25,
       "day_change_pct": 0.87,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3144,6 +3458,16 @@
           "upside_pct": -27.0,
           "date": "2026-10-17",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "BEHÅLL",
+          "target": 112.0,
+          "currency": "SEK",
+          "upside_pct": 4.8,
+          "date": "2026-11-12",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Stark Nordamerika-marginal men dämpad 5G-marknad globalt"
         }
       ],
       "seasonality": {
@@ -3280,7 +3604,7 @@
       },
       "prev_close": 105.5,
       "day_change_pct": 1.33,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3305,8 +3629,9 @@
           "rating": "KÖP",
           "target": 340.0,
           "upside_pct": 15.6,
-          "date": "2026-10-25",
-          "source": "Placera / Finwire"
+          "date": "2026-11-27",
+          "source": "Placera / Finwire",
+          "note": "DNB Carnegie höjer Essity till KÖP (DI 27 nov 2026) – attraktiv värdering och återköp"
         },
         {
           "broker": "SEB",
@@ -3323,6 +3648,16 @@
           "upside_pct": 17.3,
           "date": "2026-10-26",
           "source": "Placera"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 335.0,
+          "currency": "SEK",
+          "upside_pct": 13.9,
+          "date": "2026-11-23",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Löpande aktieåterköp, stark balansräkning och defensiva kassaflöden"
         }
       ],
       "seasonality": {
@@ -3459,7 +3794,7 @@
       },
       "prev_close": 293.7,
       "day_change_pct": 0.14,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3502,6 +3837,36 @@
           "upside_pct": 9.6,
           "date": "2026-10-23",
           "source": "Börskollen"
+        },
+        {
+          "broker": "ABG Sundal Collier",
+          "rating": "KÖP",
+          "target": 530.0,
+          "currency": "SEK",
+          "upside_pct": 10.6,
+          "date": "2026-11-24",
+          "source_url": "https://www.efn.se/",
+          "note": "ABG: Köpläge i Boliden efter rekylen – stark exponering mot koppar och zink"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "BEHÅLL",
+          "target": 505.0,
+          "currency": "SEK",
+          "upside_pct": 5.4,
+          "date": "2026-11-16",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Bra långsiktig metallportfölj men höga investeringar på kort sikt"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "BEHÅLL",
+          "target": 485.0,
+          "currency": "SEK",
+          "upside_pct": 1.2,
+          "date": "2026-11-10",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Avvaktande hållning kring kapitalbehov vid gruvförvärv"
         }
       ],
       "seasonality": {
@@ -3638,7 +4003,7 @@
       },
       "prev_close": 462.6,
       "day_change_pct": 3.59,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3681,6 +4046,16 @@
           "upside_pct": 1.7,
           "date": "2026-10-26",
           "source": "Finwire"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 580.0,
+          "currency": "SEK",
+          "upside_pct": 8.2,
+          "date": "2026-11-24",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Starka strategiska mål bekräftade på kapitalmarknadsdagen"
         }
       ],
       "seasonality": {
@@ -3817,7 +4192,7 @@
       },
       "prev_close": 528.4,
       "day_change_pct": 1.44,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4020,7 +4395,7 @@
       },
       "prev_close": 277.25,
       "day_change_pct": 1.21,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4231,7 +4606,7 @@
       },
       "prev_close": 340.3,
       "day_change_pct": 4.7,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4434,7 +4809,7 @@
       },
       "prev_close": 175.5,
       "day_change_pct": 0.85,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4637,7 +5012,7 @@
       },
       "prev_close": 325.7,
       "day_change_pct": 0.21,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4816,7 +5191,7 @@
       },
       "prev_close": 587.5,
       "day_change_pct": -1.53,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4987,80 +5362,1462 @@
       },
       "prev_close": 9.46,
       "day_change_pct": 3.59,
-      "price_updated_at": "2026-11-29 10:14 CET",
+      "price_updated_at": "2026-11-29 10:26 CET",
+      "day_change_sek": 0.0
+    },
+    {
+      "ticker": "NIBE-B.ST",
+      "isin": "SE0015988019",
+      "name": "NIBE Industrier AB (ser. B)",
+      "exchange": "SSE",
+      "currency": "SEK",
+      "sector": "Industri / Värmepumpar",
+      "in_portfolio": false,
+      "shares": 0,
+      "gav": 0,
+      "price": 45.71,
+      "prev_close": 45.35,
+      "day_change_pct": 0.79,
+      "value_sek": 0.0,
+      "weight_pct": 0.0,
+      "rule_status": "Kandidat (0 %)",
+      "portfolio_action": "KANDIDAT",
+      "portfolio_rationale": "SEB höjde till KÖP i november 2026 efter bottenkänning på värmepumpsmarknaden i Europa.",
+      "recommendations": [
+        {
+          "broker": "SEB",
+          "rating": "KÖP",
+          "target": 56.0,
+          "currency": "SEK",
+          "upside_pct": 22.5,
+          "date": "2026-11-13",
+          "source_url": "https://www.di.se/",
+          "note": "SEB: Nibe-aktien ska värmas upp – höjer till KÖP med riktkurs 56 kr"
+        },
+        {
+          "broker": "DNB Carnegie",
+          "rating": "KÖP",
+          "target": 54.0,
+          "currency": "SEK",
+          "upside_pct": 18.1,
+          "date": "2026-11-16",
+          "source_url": "https://www.carnegie.se/",
+          "note": "Lageravvecklingen hos distributörer i Tyskland närmar sig slutet"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 55.0,
+          "currency": "SEK",
+          "upside_pct": 20.3,
+          "date": "2026-11-14",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Återhämtning i volymer och rörelsemarginal under 2027"
+        },
+        {
+          "broker": "Nordea",
+          "rating": "BEHÅLL",
+          "target": 48.0,
+          "currency": "SEK",
+          "upside_pct": 5.0,
+          "date": "2026-11-11",
+          "source_url": "https://www.placera.se/",
+          "note": "Nordea sänker till BEHÅLL efter kursuppgång – inväntar starkare orderingång"
+        },
+        {
+          "broker": "Handelsbanken",
+          "rating": "BEHÅLL",
+          "target": 47.0,
+          "currency": "SEK",
+          "upside_pct": 2.8,
+          "date": "2026-11-09",
+          "source_url": "https://www.handelsbanken.se/",
+          "note": "Gradvis förbättring men fortsatt försiktig byggmarknad"
+        }
+      ],
+      "seasonality": {
+        "years_analyzed": 11,
+        "best_months": [
+          {
+            "name": "Mar",
+            "avg_pct": 7.37,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "name": "Jun",
+            "avg_pct": 6.38,
+            "win_rate_pct": 80,
+            "count": 10
+          }
+        ],
+        "weakest_months": [
+          {
+            "name": "Sep",
+            "avg_pct": -2.32,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "name": "Dec",
+            "avg_pct": -1.52,
+            "win_rate_pct": 60,
+            "count": 10
+          }
+        ],
+        "best_3m_window": "Feb–Apr (+8.6 %)",
+        "weakest_3m_window": "Aug–Okt (-1.3 %)",
+        "months": [
+          {
+            "month": 1,
+            "name": "Jan",
+            "avg_pct": -1.18,
+            "median_pct": -3.27,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 2,
+            "name": "Feb",
+            "avg_pct": 1.9,
+            "median_pct": 1.25,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 3,
+            "name": "Mar",
+            "avg_pct": 7.37,
+            "median_pct": 7.35,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 4,
+            "name": "Apr",
+            "avg_pct": -0.68,
+            "median_pct": -1.82,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 5,
+            "name": "Maj",
+            "avg_pct": -0.74,
+            "median_pct": -0.9,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "month": 6,
+            "name": "Jun",
+            "avg_pct": 6.38,
+            "median_pct": 3.72,
+            "win_rate_pct": 80,
+            "count": 10
+          },
+          {
+            "month": 7,
+            "name": "Jul",
+            "avg_pct": 1.5,
+            "median_pct": 2.47,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 8,
+            "name": "Aug",
+            "avg_pct": 0.03,
+            "median_pct": 0.52,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 9,
+            "name": "Sep",
+            "avg_pct": -2.32,
+            "median_pct": -3.48,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 10,
+            "name": "Okt",
+            "avg_pct": 1.03,
+            "median_pct": -0.49,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 11,
+            "name": "Nov",
+            "avg_pct": 3.24,
+            "median_pct": 1.03,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 12,
+            "name": "Dec",
+            "avg_pct": -1.52,
+            "median_pct": 1.69,
+            "win_rate_pct": 60,
+            "count": 10
+          }
+        ],
+        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+      },
+      "price_updated_at": "2026-11-29 10:26 CET",
+      "day_change_sek": 0.0
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "isin": "SE0000113250",
+      "name": "Skanska AB (ser. B)",
+      "exchange": "SSE",
+      "currency": "SEK",
+      "sector": "Bygg & Fastighet",
+      "in_portfolio": false,
+      "shares": 0,
+      "gav": 0,
+      "price": 306.3,
+      "prev_close": 302.7,
+      "day_change_pct": 1.19,
+      "value_sek": 0.0,
+      "weight_pct": 0.0,
+      "rule_status": "Kandidat (0 %)",
+      "portfolio_action": "KANDIDAT",
+      "portfolio_rationale": "Stark orderstock i USA (datacenter och infrastruktur) samt lägre räntor i Norden.",
+      "recommendations": [
+        {
+          "broker": "DNB Carnegie",
+          "rating": "KÖP",
+          "target": 340.0,
+          "currency": "SEK",
+          "upside_pct": 11.0,
+          "date": "2026-11-19",
+          "source_url": "https://www.carnegie.se/",
+          "note": "Nya datacenter-kontrakt i USA och stigande byggmarginaler"
+        },
+        {
+          "broker": "SEB",
+          "rating": "KÖP",
+          "target": 345.0,
+          "currency": "SEK",
+          "upside_pct": 12.6,
+          "date": "2026-11-12",
+          "source_url": "https://sebgroup.com/",
+          "note": "Stark balansräkning och lossnade kommersiella fastighetsförsäljningar"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 335.0,
+          "currency": "SEK",
+          "upside_pct": 9.4,
+          "date": "2026-11-10",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Hög utdelningskapacitet och rekordstor amerikansk orderbok"
+        },
+        {
+          "broker": "Handelsbanken",
+          "rating": "BEHÅLL",
+          "target": 300.0,
+          "currency": "SEK",
+          "upside_pct": -2.1,
+          "date": "2026-11-06",
+          "source_url": "https://www.affarsvarlden.se/",
+          "note": "Handelsbanken höjer riktkursen för Skanska till 300 kr – upprepar BEHÅLL"
+        },
+        {
+          "broker": "Nordea",
+          "rating": "KÖP",
+          "target": 338.0,
+          "currency": "SEK",
+          "upside_pct": 10.3,
+          "date": "2026-11-04",
+          "source_url": "https://www.nordea.se/",
+          "note": "Gynnas av räntesänkningar och infrastrukturinvesteringar"
+        }
+      ],
+      "seasonality": {
+        "years_analyzed": 11,
+        "best_months": [
+          {
+            "name": "Jun",
+            "avg_pct": 3.86,
+            "win_rate_pct": 80,
+            "count": 10
+          },
+          {
+            "name": "Dec",
+            "avg_pct": 3.14,
+            "win_rate_pct": 60,
+            "count": 10
+          }
+        ],
+        "weakest_months": [
+          {
+            "name": "Feb",
+            "avg_pct": -5.95,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "name": "Apr",
+            "avg_pct": -3.77,
+            "win_rate_pct": 40,
+            "count": 10
+          }
+        ],
+        "best_3m_window": "Okt–Dec (+7.6 %)",
+        "weakest_3m_window": "Feb–Apr (-7.5 %)",
+        "months": [
+          {
+            "month": 1,
+            "name": "Jan",
+            "avg_pct": 1.17,
+            "median_pct": 3.03,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 2,
+            "name": "Feb",
+            "avg_pct": -5.95,
+            "median_pct": -1.93,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "month": 3,
+            "name": "Mar",
+            "avg_pct": 2.24,
+            "median_pct": 0.57,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 4,
+            "name": "Apr",
+            "avg_pct": -3.77,
+            "median_pct": -2.9,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 5,
+            "name": "Maj",
+            "avg_pct": 0.48,
+            "median_pct": 0.51,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 6,
+            "name": "Jun",
+            "avg_pct": 3.86,
+            "median_pct": 5.32,
+            "win_rate_pct": 80,
+            "count": 10
+          },
+          {
+            "month": 7,
+            "name": "Jul",
+            "avg_pct": -0.31,
+            "median_pct": 0.79,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 8,
+            "name": "Aug",
+            "avg_pct": 1.97,
+            "median_pct": 3.02,
+            "win_rate_pct": 80,
+            "count": 10
+          },
+          {
+            "month": 9,
+            "name": "Sep",
+            "avg_pct": -0.34,
+            "median_pct": 0.42,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 10,
+            "name": "Okt",
+            "avg_pct": 2.54,
+            "median_pct": 0.32,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 11,
+            "name": "Nov",
+            "avg_pct": 1.91,
+            "median_pct": 1.17,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 12,
+            "name": "Dec",
+            "avg_pct": 3.14,
+            "median_pct": 2.78,
+            "win_rate_pct": 60,
+            "count": 10
+          }
+        ],
+        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+      },
+      "price_updated_at": "2026-11-29 10:26 CET",
+      "day_change_sek": 0.0
+    },
+    {
+      "ticker": "AXFO.ST",
+      "isin": "SE0006993770",
+      "name": "Axfood AB",
+      "exchange": "SSE",
+      "currency": "SEK",
+      "sector": "Dagligvaror",
+      "in_portfolio": false,
+      "shares": 0,
+      "gav": 0,
+      "price": 287.9,
+      "prev_close": 288.8,
+      "day_change_pct": -0.31,
+      "value_sek": 0.0,
+      "weight_pct": 0.0,
+      "rule_status": "Kandidat (0 %)",
+      "portfolio_action": "KANDIDAT",
+      "portfolio_rationale": "Defensiv svensk dagligvarufavorit (Willys, Hemköp, City Gross) med marknadsandelsvinster.",
+      "recommendations": [
+        {
+          "broker": "Handelsbanken",
+          "rating": "KÖP",
+          "target": 325.0,
+          "currency": "SEK",
+          "upside_pct": 12.9,
+          "date": "2026-11-14",
+          "source_url": "https://www.efn.se/",
+          "note": "Handelsbanken ser vändpunkt för Axfood – Willys och logistikcentret i Bålsta lyfter marginalen"
+        },
+        {
+          "broker": "SEB",
+          "rating": "KÖP",
+          "target": 320.0,
+          "currency": "SEK",
+          "upside_pct": 11.1,
+          "date": "2026-11-11",
+          "source_url": "https://sebgroup.com/",
+          "note": "Stabil vinsttillväxt och defensiv kvalitet på Stockholmsbörsen"
+        },
+        {
+          "broker": "DNB Carnegie",
+          "rating": "KÖP",
+          "target": 318.0,
+          "currency": "SEK",
+          "upside_pct": 10.5,
+          "date": "2026-11-05",
+          "source_url": "https://www.carnegie.se/",
+          "note": "Fortsatt stark utveckling inom lågpris (Willys)"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "BEHÅLL",
+          "target": 295.0,
+          "currency": "SEK",
+          "upside_pct": 2.5,
+          "date": "2026-10-28",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Stabil utdelare men City Gross-integrationen tar tid"
+        },
+        {
+          "broker": "Danske Bank",
+          "rating": "KÖP",
+          "target": 315.0,
+          "currency": "SEK",
+          "upside_pct": 9.4,
+          "date": "2026-10-25",
+          "source_url": "https://danskebank.se/",
+          "note": "Marknadsledande lönsamhet i svensk dagligvaruhandel"
+        }
+      ],
+      "seasonality": {
+        "years_analyzed": 11,
+        "best_months": [
+          {
+            "name": "Feb",
+            "avg_pct": 3.7,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "name": "Jun",
+            "avg_pct": 2.79,
+            "win_rate_pct": 50,
+            "count": 10
+          }
+        ],
+        "weakest_months": [
+          {
+            "name": "Aug",
+            "avg_pct": -2.22,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "name": "Sep",
+            "avg_pct": -0.89,
+            "win_rate_pct": 50,
+            "count": 10
+          }
+        ],
+        "best_3m_window": "Feb–Apr (+5.9 %)",
+        "weakest_3m_window": "Jul–Sep (-3.0 %)",
+        "months": [
+          {
+            "month": 1,
+            "name": "Jan",
+            "avg_pct": 0.22,
+            "median_pct": -1.61,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 2,
+            "name": "Feb",
+            "avg_pct": 3.7,
+            "median_pct": 1.1,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 3,
+            "name": "Mar",
+            "avg_pct": 1.78,
+            "median_pct": 1.13,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 4,
+            "name": "Apr",
+            "avg_pct": 0.44,
+            "median_pct": 1.07,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 5,
+            "name": "Maj",
+            "avg_pct": 0.02,
+            "median_pct": -0.09,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 6,
+            "name": "Jun",
+            "avg_pct": 2.79,
+            "median_pct": 0.92,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 7,
+            "name": "Jul",
+            "avg_pct": 0.16,
+            "median_pct": 0.15,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 8,
+            "name": "Aug",
+            "avg_pct": -2.22,
+            "median_pct": -1.39,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 9,
+            "name": "Sep",
+            "avg_pct": -0.89,
+            "median_pct": -0.12,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 10,
+            "name": "Okt",
+            "avg_pct": 2.7,
+            "median_pct": 3.66,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 11,
+            "name": "Nov",
+            "avg_pct": 1.51,
+            "median_pct": 0.67,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 12,
+            "name": "Dec",
+            "avg_pct": -0.61,
+            "median_pct": 0.3,
+            "win_rate_pct": 60,
+            "count": 10
+          }
+        ],
+        "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+      },
+      "price_updated_at": "2026-11-29 10:26 CET",
+      "day_change_sek": 0.0
+    },
+    {
+      "ticker": "HM-B.ST",
+      "isin": "SE0000106270",
+      "name": "H & M Hennes & Mauritz AB (ser. B)",
+      "exchange": "SSE",
+      "currency": "SEK",
+      "sector": "Detaljhandel / Mode",
+      "in_portfolio": false,
+      "shares": 0,
+      "gav": 0,
+      "price": 183.55,
+      "prev_close": 184.15,
+      "day_change_pct": -0.33,
+      "value_sek": 0.0,
+      "weight_pct": 0.0,
+      "rule_status": "Kandidat (0 %)",
+      "portfolio_action": "AVVAKTA / BEVAKA",
+      "portfolio_rationale": "Delade meningar bland svenska analyshus kring rörelsemarginalmålet och konkurrensen.",
+      "recommendations": [
+        {
+          "broker": "Pareto Securities",
+          "rating": "SÄLJ",
+          "target": 155.0,
+          "currency": "SEK",
+          "upside_pct": -15.6,
+          "date": "2026-11-24",
+          "source_url": "https://www.affarsvarlden.se/",
+          "note": "Pareto: Sälj H&M – marginalpressen ökar (24 nov 2026)"
+        },
+        {
+          "broker": "Handelsbanken",
+          "rating": "BEHÅLL",
+          "target": 180.0,
+          "currency": "SEK",
+          "upside_pct": -1.9,
+          "date": "2026-11-15",
+          "source_url": "https://www.handelsbanken.se/",
+          "note": "Aktieåterköp och utdelning stöttar, men organisk tillväxt är dämpad"
+        },
+        {
+          "broker": "SEB",
+          "rating": "BEHÅLL",
+          "target": 185.0,
+          "currency": "SEK",
+          "upside_pct": 0.8,
+          "date": "2026-11-10",
+          "source_url": "https://sebgroup.com/",
+          "note": "Väntar på tydligare lyft i bruttomarginalen"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "KÖP",
+          "target": 200.0,
+          "currency": "SEK",
+          "upside_pct": 9.0,
+          "date": "2026-11-05",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Lägre frakt- och inköpskostnader ger stöd under 2027"
+        },
+        {
+          "broker": "Ålandsbanken",
+          "rating": "BEHÅLL",
+          "target": 175.0,
+          "currency": "SEK",
+          "upside_pct": -4.7,
+          "date": "2026-10-28",
+          "source_url": "https://www.alandsbanken.se/",
+          "note": "Tuff konkurrens i mellansegmentet"
+        }
+      ],
+      "seasonality": {
+        "years_analyzed": 11,
+        "best_months": [
+          {
+            "name": "Aug",
+            "avg_pct": 6.46,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "name": "Mar",
+            "avg_pct": 3.69,
+            "win_rate_pct": 70,
+            "count": 10
+          }
+        ],
+        "weakest_months": [
+          {
+            "name": "Feb",
+            "avg_pct": -3.21,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "name": "Jan",
+            "avg_pct": -2.23,
+            "win_rate_pct": 30,
+            "count": 10
+          }
+        ],
+        "best_3m_window": "Aug–Okt (+8.7 %)",
+        "weakest_3m_window": "Dec–Feb (-5.1 %)",
+        "months": [
+          {
+            "month": 1,
+            "name": "Jan",
+            "avg_pct": -2.23,
+            "median_pct": -2.06,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "month": 2,
+            "name": "Feb",
+            "avg_pct": -3.21,
+            "median_pct": -6.28,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "month": 3,
+            "name": "Mar",
+            "avg_pct": 3.69,
+            "median_pct": 3.76,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 4,
+            "name": "Apr",
+            "avg_pct": -2.04,
+            "median_pct": -0.8,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 5,
+            "name": "Maj",
+            "avg_pct": 2.08,
+            "median_pct": -3.13,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 6,
+            "name": "Jun",
+            "avg_pct": -0.13,
+            "median_pct": 0.46,
+            "win_rate_pct": 60,
+            "count": 10
+          },
+          {
+            "month": 7,
+            "name": "Jul",
+            "avg_pct": -2.13,
+            "median_pct": -3.12,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 8,
+            "name": "Aug",
+            "avg_pct": 6.46,
+            "median_pct": 4.05,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 9,
+            "name": "Sep",
+            "avg_pct": -0.31,
+            "median_pct": -0.95,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 10,
+            "name": "Okt",
+            "avg_pct": 2.51,
+            "median_pct": 1.26,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 11,
+            "name": "Nov",
+            "avg_pct": -2.14,
+            "median_pct": -0.71,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 12,
+            "name": "Dec",
+            "avg_pct": 0.37,
+            "median_pct": 1.18,
+            "win_rate_pct": 50,
+            "count": 10
+          }
+        ],
+        "summary_sv": "Baserat på 11 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Jan (-2.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+      },
+      "price_updated_at": "2026-11-29 10:26 CET",
+      "day_change_sek": 0.0
+    },
+    {
+      "ticker": "TELIA.ST",
+      "isin": "SE0000667925",
+      "name": "Telia Company AB",
+      "exchange": "SSE",
+      "currency": "SEK",
+      "sector": "Telekom",
+      "in_portfolio": false,
+      "shares": 0,
+      "gav": 0,
+      "price": 50.98,
+      "prev_close": 50.58,
+      "day_change_pct": 0.79,
+      "value_sek": 0.0,
+      "weight_pct": 0.0,
+      "rule_status": "Kandidat (0 %)",
+      "portfolio_action": "AVVAKTA / BEVAKA",
+      "portfolio_rationale": "Stark kursuppgång under 2026 efter kostnadsbesparingar; flera analyshus anser nu aktien fullvärderad.",
+      "recommendations": [
+        {
+          "broker": "ABG Sundal Collier",
+          "rating": "SÄLJ",
+          "target": 44.0,
+          "currency": "SEK",
+          "upside_pct": -13.7,
+          "date": "2026-11-12",
+          "source_url": "https://www.privataaffarer.se/",
+          "note": "ABG: Telia fullvärderat efter kurslyftet – sälj aktien"
+        },
+        {
+          "broker": "Handelsbanken",
+          "rating": "BEHÅLL",
+          "target": 50.0,
+          "currency": "SEK",
+          "upside_pct": -1.9,
+          "date": "2026-11-18",
+          "source_url": "https://www.handelsbanken.se/",
+          "note": "Kostnadsprogrammet levererar men uppsidan är inprisad inför CMD"
+        },
+        {
+          "broker": "SEB",
+          "rating": "BEHÅLL",
+          "target": 52.0,
+          "currency": "SEK",
+          "upside_pct": 2.0,
+          "date": "2026-11-15",
+          "source_url": "https://sebgroup.com/",
+          "note": "Stabilt kassaflöde som täcker utdelningen"
+        },
+        {
+          "broker": "Swedbank / Kepler Cheuvreux",
+          "rating": "BEHÅLL",
+          "target": 51.0,
+          "currency": "SEK",
+          "upside_pct": 0.0,
+          "date": "2026-11-08",
+          "source_url": "https://www.aktieanalys.se/",
+          "note": "Defensiv direktavkastning runt 4 %"
+        },
+        {
+          "broker": "DNB Carnegie",
+          "rating": "KÖP",
+          "target": 55.0,
+          "currency": "SEK",
+          "upside_pct": 7.9,
+          "date": "2026-11-03",
+          "source_url": "https://www.carnegie.se/",
+          "note": "Förbättrat fritt kassaflöde i Sverige och Baltikum"
+        }
+      ],
+      "seasonality": {
+        "years_analyzed": 11,
+        "best_months": [
+          {
+            "name": "Feb",
+            "avg_pct": 3.63,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "name": "Dec",
+            "avg_pct": 2.76,
+            "win_rate_pct": 80,
+            "count": 10
+          }
+        ],
+        "weakest_months": [
+          {
+            "name": "Nov",
+            "avg_pct": -1.22,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "name": "Sep",
+            "avg_pct": -0.89,
+            "win_rate_pct": 50,
+            "count": 10
+          }
+        ],
+        "best_3m_window": "Dec–Feb (+6.2 %)",
+        "weakest_3m_window": "Maj–Jul (-1.2 %)",
+        "months": [
+          {
+            "month": 1,
+            "name": "Jan",
+            "avg_pct": -0.15,
+            "median_pct": -0.15,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 2,
+            "name": "Feb",
+            "avg_pct": 3.63,
+            "median_pct": 3.87,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 3,
+            "name": "Mar",
+            "avg_pct": -0.19,
+            "median_pct": -1.99,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 4,
+            "name": "Apr",
+            "avg_pct": 0.25,
+            "median_pct": 0.37,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 5,
+            "name": "Maj",
+            "avg_pct": -0.41,
+            "median_pct": -1.51,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 6,
+            "name": "Jun",
+            "avg_pct": -0.05,
+            "median_pct": -1.28,
+            "win_rate_pct": 40,
+            "count": 10
+          },
+          {
+            "month": 7,
+            "name": "Jul",
+            "avg_pct": -0.79,
+            "median_pct": -0.83,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "month": 8,
+            "name": "Aug",
+            "avg_pct": 0.53,
+            "median_pct": 1.44,
+            "win_rate_pct": 80,
+            "count": 10
+          },
+          {
+            "month": 9,
+            "name": "Sep",
+            "avg_pct": -0.89,
+            "median_pct": -1.33,
+            "win_rate_pct": 50,
+            "count": 10
+          },
+          {
+            "month": 10,
+            "name": "Okt",
+            "avg_pct": 1.55,
+            "median_pct": 2.48,
+            "win_rate_pct": 70,
+            "count": 10
+          },
+          {
+            "month": 11,
+            "name": "Nov",
+            "avg_pct": -1.22,
+            "median_pct": -0.26,
+            "win_rate_pct": 30,
+            "count": 10
+          },
+          {
+            "month": 12,
+            "name": "Dec",
+            "avg_pct": 2.76,
+            "median_pct": 3.19,
+            "win_rate_pct": 80,
+            "count": 10
+          }
+        ],
+        "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+2.8 %) varit de historiskt starkaste månaderna, medan Nov (-1.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+      },
+      "price_updated_at": "2026-11-29 10:26 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
     {
+      "published": "2026-11-28 21:57",
+      "ticker": "DEDI",
+      "full_ticker": "DEDI.ST",
+      "issuer_name": "Dedicare Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Dedicare AB (publ)",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-dedicare-ab-publ-1e4024f4",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
       "published": "2026-11-28 16:45",
       "ticker": "SAAB-B",
       "full_ticker": "SAAB-B.ST",
       "issuer_name": "Saab AB ser. B",
-      "exchange": "Nasdaq Stockholm",
-      "category": "BÖRSMEDDELANDE",
-      "title": "Saab får order på Giraffe 1X från Ukraina - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVZ4aXRKcE9zVnpYWExwQzFXbmoxYnpxOHJUQ1p0eDRQa2twVzhTazY0bnZCY2x5Ymh6d2RzbTJIeV91YllSZm1JSWFwdTBuSUhEU1c4VlJpYmxaTzFubTZBT1dCSzA0Uk1DWkJfaHl6OVRjOW1Mb2F1Y1E5MXYwT2JGNkJUaWpwMGp4dQ?oc=5",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Saab får order på Giraffe 1X från Ukraina",
+      "url": "https://mfn.se/cis/a/saab/saab-far-order-pa-giraffe-1x-fran-ukraina-fed2d9fa",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-11-26 13:03",
-      "ticker": "SSE",
-      "full_ticker": "",
-      "issuer_name": "Cision News",
-      "exchange": "Nasdaq Stockholm",
-      "category": "BÖRSMEDDELANDE",
-      "title": "Gemensam satsning ska accelerera elektrifieringen i Göteborg - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOGRoaWpCN0hHSkU0Q2s5eHpwRkdqcGpkdThRU016enJOclBkWEJyUFBnRE1oS3JFSFB0LTJvVzZhdWxBNHdZOUxIejBzRUR6ZXdzTW4ycVVBbnc2Wkt3amVRemR0T1B5dkNYREdiUE9HNlBJaTRYZWdGT2NsUktlNWpnOXp4V3pRRTI1eWRqYmFoa0dVczFpcS1GVFFhTXVQVnNPV3FvQnU4SWtGVk1ZcWFrejZSM0ZLS0NDVnhGZDU?oc=5",
+      "published": "2026-11-28 15:00",
+      "ticker": "NICA",
+      "full_ticker": "NICA.ST",
+      "issuer_name": "Nanologica AB (publ)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "NANOLOGICAS FÖRETRÄDESEMISSION REGISTRERAD, OMVANDLING AV BTU TILL AKTIER",
+      "url": "https://mfn.se/a/nanologica/nanologicas-foretradesemission-registrerad-omvandling-av-btu-till-aktier",
       "in_portfolio": false,
       "is_candidate": false
     },
     {
-      "published": "2026-11-25 21:15",
-      "ticker": "SSE",
-      "full_ticker": "",
-      "issuer_name": "Cision News",
-      "exchange": "Nasdaq Stockholm",
-      "category": "FLAGGNING / KAPITAL",
-      "title": "Minesto beslutar om företrädesemission om cirka 130 MSEK och offentliggör slutliga villkor - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVnZEQ3JBQ1RoN1NFRmcyNGtLSUZ5cFdQbmhfRzhlWU1yNGt6VU0ybTZmN0FwbTdXeEtVLW1BS1lGdUJJcTNNSHVyYXJTV2Y3aU15MktkT3o5VzBhX085dkxoemdaU25aV0VjTzdGWDAxZFMtYnRhT2szWjNWcDZEX0VSbDl1d1JzS0xjOWdLZjdyVkQ4RUJ6d2lKVGd4T1NMcmNmVGFTbDBsSFZJdlVXNDcwRnNFWTI0a2pudEZMTlp0VkQtV1AyR2tRbU84QUh6N1VNR3VR?oc=5",
+      "published": "2026-11-27 23:00",
+      "ticker": "GSKR-SDB",
+      "full_ticker": "GSKR-SDB.ST",
+      "issuer_name": "Goldsky Resources",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Goldsky Resources Corp.: Goldsky Resources Releases Q3 2026 Financial Results and Corporate Update",
+      "url": "https://mfn.se/cis/a/goldsky-resources/goldsky-resources-corp-goldsky-resources-releases-q3-2026-financial-results-and-corporate-update-79055ba7",
       "in_portfolio": false,
       "is_candidate": false
     },
     {
-      "published": "2026-11-25 14:06",
+      "published": "2026-11-27 21:45",
+      "ticker": "STW",
+      "full_ticker": "STW.ST",
+      "issuer_name": "SeaTwirl",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "SeaTwirl bjuder in till digital bolagspresentation och Q&A",
+      "url": "https://mfn.se/beq/a/seatwirl/seatwirl-bjuder-in-till-digital-bolagspresentation-och-qanda-e71775ad",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 20:10",
+      "ticker": "NORDVI",
+      "full_ticker": "NORDVI.ST",
+      "issuer_name": "Nordvi",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Nordvi informerar om stämningsansökan från Nordic Guarantee Försäkringsaktiebolag",
+      "url": "https://mfn.se/a/nordvi/nordvi-informerar-om-stamningsansokan-fran-nordic-guarantee-forsakringsaktiebolag",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 20:00",
+      "ticker": "EDYOUTEC",
+      "full_ticker": "",
+      "issuer_name": "edyoutec",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "edyoutec AB: Delårsrapport för perioden 1 juli till 30 september 2026",
+      "url": "https://mfn.se/cis/a/edyoutec/edyoutec-ab-delarsrapport-for-perioden-1-juli-till-30-september-2026-e8ec550b",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 20:00",
+      "ticker": "ORX",
+      "full_ticker": "ORX.ST",
+      "issuer_name": "Orexo AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Orexo offentliggör utfallet i företrädesemissionen",
+      "url": "https://mfn.se/a/orexo/orexo-offentliggor-utfallet-i-foretradesemissionen",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 19:37",
+      "ticker": "HASKO",
+      "full_ticker": "",
+      "issuer_name": "Hasko",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Hasko Invest AB (publ)",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-hasko-invest-ab-publ-0a5c0bca",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 18:40",
+      "ticker": "HUNTER CAPIT",
+      "full_ticker": "",
+      "issuer_name": "Hunter Capital",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Hunter Capital publicerar delårsrapport juli - september 2026",
+      "url": "https://mfn.se/cis/a/hunter-capital/hunter-capital-publicerar-delarsrapport-juli-september-2026-a9f5f841",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 18:30",
+      "ticker": "SMCRT",
+      "full_ticker": "SMCRT.ST",
+      "issuer_name": "SmartCraft Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Syntetiska återköp av aktier i SmartCraft Group AB",
+      "url": "https://mfn.se/a/smartcraft-group/syntetiska-aterkop-av-aktier-i-smartcraft-group-ab-2",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 18:29",
+      "ticker": "MIRIS HOLDIN",
+      "full_ticker": "",
+      "issuer_name": "Miris Holding",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Kommuniké från extra bolagsstämma i Miris Holding AB (publ)",
+      "url": "https://mfn.se/cis/a/miris-holding/kommunike-fran-extra-bolagsstamma-i-miris-holding-ab-publ-aeaf96a1",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 18:11",
+      "ticker": "ZENERGY",
+      "full_ticker": "",
+      "issuer_name": "Zenergy",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Delårsrapport Zenergy AB (publ) Januari - September 2026",
+      "url": "https://mfn.se/cis/a/zenergy/delarsrapport-zenergy-ab-publ-januari-september-2026-c72ff19d",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 18:00",
+      "ticker": "OBDUCAT",
+      "full_ticker": "",
+      "issuer_name": "Obducat",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Obducat tillförs cirka 20 MSEK i samband med utnyttjande av teckningsoptioner",
+      "url": "https://mfn.se/a/obducat/obducat-tillfors-cirka-20-msek-i-samband-med-utnyttjande-av-teckningsoptioner",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 17:30",
+      "ticker": "TIETOS",
+      "full_ticker": "TIETOS.ST",
+      "issuer_name": "Tieto Corporation",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Tieto: Omien osakkeiden hankinta viikolla 48",
+      "url": "https://mfn.se/cis/a/tieto-corporation/tieto-omien-osakkeiden-hankinta-viikolla-48-9b3b37c6",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 17:06",
+      "ticker": "CEDER",
+      "full_ticker": "CEDER.ST",
+      "issuer_name": "Cedergrenska",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Huvudägarna genomför mindre aktieförsäljning för att bredda ägarbasen",
+      "url": "https://mfn.se/a/cedergrenska/huvudagarna-genomfor-mindre-aktieforsaljning-for-att-bredda-agarbasen-1",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 17:02",
+      "ticker": "INTEG-B",
+      "full_ticker": "INTEG-B.ST",
+      "issuer_name": "Integrum",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Integrum bjuder in till presentation av Q2 2026/27",
+      "url": "https://mfn.se/a/integrum/integrum-bjuder-in-till-presentation-av-q2-2026-27",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 16:55",
+      "ticker": "NJOB",
+      "full_ticker": "NJOB.ST",
+      "issuer_name": "Lane Capital Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Lane Capital Group AB: Innehavet Storage365 genomför en företrädesemission om cirka 8,1 MSEK för fortsatt expansion",
+      "url": "https://mfn.se/cis/a/lane-capital-group/lane-capital-group-ab-innehavet-storage365-genomfor-en-foretradesemission-om-cirka-8-1-msek-for-fortsatt-expansion-d343cccf",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 16:30",
+      "ticker": "BOUL",
+      "full_ticker": "BOUL.ST",
+      "issuer_name": "Boule Diagnostics",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Boule Diagnostics – Valberedning inför årsstämma 2027",
+      "url": "https://mfn.se/a/boule-diagnostics/boule-diagnostics-valberedning-infor-arsstamma-2027",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-27 16:09",
+      "ticker": "NJOB",
+      "full_ticker": "NJOB.ST",
+      "issuer_name": "Lane Capital Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Lane Capital Group AB: Innehavet Virtual Gym har beslutat om företrädesemission om 2,8 Mkr för att lösa skulden till Norrlandsfonden",
+      "url": "https://mfn.se/cis/a/lane-capital-group/lane-capital-group-ab-innehavet-virtual-gym-har-beslutat-om-foretradesemission-om-2-8-mkr-for-att-losa-skulden-till-norrlandsfonden-8e0dd93b",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-26 11:05",
+      "ticker": "SHB-A",
+      "full_ticker": "SHB-A.ST",
+      "issuer_name": "Svenska Handelsbanken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Handelsbanken: Det betyder den nya ISK-skatten 2027 för ditt sparande",
+      "url": "https://mfn.se/cis/a/handelsbanken/handelsbanken-det-betyder-den-nya-isk-skatten-2027-for-ditt-sparande-891706b7",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-26 11:00",
+      "ticker": "ABB",
+      "full_ticker": "ABB.ST",
+      "issuer_name": "ABB Ltd",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "ABB  Ltd: ABB share buybacks - November 19, 2026 - November 25, 2026",
+      "url": "https://mfn.se/eqs/a/abb/abb-ltd-abb-share-buybacks-november-19-2026-november-25-2026-d4dbf7f1",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-26 10:30",
+      "ticker": "IVSO",
+      "full_ticker": "IVSO.ST",
+      "issuer_name": "Invisio AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Förändringar i INVISIOs valberedning",
+      "url": "https://mfn.se/a/invisio/forandringar-i-invisios-valberedning",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-26 07:30",
+      "ticker": "SKA-B",
+      "full_ticker": "SKA-B.ST",
+      "issuer_name": "Skanska AB (ser. B)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Skanska tecknar tilläggskontrakt för datacenter i Georgia, USA, värt USD 275M, cirka 2,8 miljarder kronor",
+      "url": "https://mfn.se/cis/a/skanska/skanska-tecknar-tillaggskontrakt-for-datacenter-i-georgia-usa-vart-usd-275m-cirka-2-8-miljarder-kronor-25ea1772",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-26 06:30",
+      "ticker": "SWED-A",
+      "full_ticker": "SWED-A.ST",
+      "issuer_name": "Swedbank AB ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Swedbank: Två av tre väljer lycka framför mer pengar",
+      "url": "https://mfn.se/cis/a/swedbank/swedbank-tva-av-tre-valjer-lycka-framfor-mer-pengar-c1689824",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-25 15:20",
       "ticker": "NOD",
       "full_ticker": "NOD.OL",
       "issuer_name": "Nordic Semiconductor ASA",
-      "exchange": "Oslo Börs",
-      "category": "RENTEREGULERING",
-      "title": "Interest Adjustment",
-      "url": "https://newsweb.oslobors.no/message/687386",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "NOD: Reporting of transactions made by persons discharging managerial responsibilities in Nordic Semiconductor ASA's shares",
+      "url": "https://newsweb.oslobors.no/message/687418",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-11-25 09:00",
-      "ticker": "VOLV-B",
-      "full_ticker": "VOLV-B.ST",
-      "issuer_name": "AB Volvo ser. B",
-      "exchange": "Nasdaq Stockholm",
-      "category": "BÖRSMEDDELANDE",
-      "title": "Volvo Lastvagnar tar rekordorder i Storbritannien - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEozYTZndFBwZGRlSkNfR0tlWGRkZG5laUd5MnpNa09qUFluVVdXQmFhUHBhSmJ3UjlGMEZnaFJrYTZVSVNLZnlLSEpYdWZEZHpWM0lIUm9sa1B5NFhIWjVYdDVhX0pqN25rY2Z6TTBvWG10T3BGRngyX0QzTmEycEpCdG1sMXh6Y3M2TUhvNUVmQjdtN3V6b1EtSVdmTzhIVHc?oc=5",
+      "published": "2026-11-25 13:00",
+      "ticker": "SAND",
+      "full_ticker": "SAND.ST",
+      "issuer_name": "Sandvik AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Sandvik avser förvärva det brasilianska företaget Del Rey Minerals",
+      "url": "https://mfn.se/cis/a/sandvik/sandvik-avser-forvarva-det-brasilianska-foretaget-del-rey-minerals-0adf0750",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-11-24 09:00",
-      "ticker": "VOLV-B",
-      "full_ticker": "VOLV-B.ST",
-      "issuer_name": "AB Volvo ser. B",
-      "exchange": "Nasdaq Stockholm",
-      "category": "BÖRSMEDDELANDE",
-      "title": "Volvo tar order på 375 VNL-lastbilar i USA - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkRncEhiWWVVM2toUWVoZjhoRndnTzFVMHdkOXNjQUVSZDZmaW9QUktEenhPQ1ZLa0FJMmsyRmJBcG9hOFR6OTN3YTlHRU1GQVZGcGk0MVE1R202SGZVRmdaNDF5OXBIcnY2cE0yUGc0cU1Zd25lMFFRc0FyOHVCUjV3UVNfUmdydVRnMkhaTnN6cHgweTVLUg?oc=5",
+      "published": "2026-11-25 06:30",
+      "ticker": "SHB-A",
+      "full_ticker": "SHB-A.ST",
+      "issuer_name": "Svenska Handelsbanken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Handelsbanken: Kommande skifte på villamarknaden väntas slå ojämnt i landet",
+      "url": "https://mfn.se/cis/a/handelsbanken/handelsbanken-kommande-skifte-pa-villamarknaden-vantas-sla-ojamnt-i-landet-55d250f2",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-24 15:00",
+      "ticker": "SKA-B",
+      "full_ticker": "SKA-B.ST",
+      "issuer_name": "Skanska AB (ser. B)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Skanska bygger underhållsanläggning vid marinbas i Bergen, Norge, för NOK 2,9 miljarder, cirka 2,9 miljarder kronor",
+      "url": "https://mfn.se/cis/a/skanska/skanska-bygger-underhallsanlaggning-vid-marinbas-i-bergen-norge-for-nok-2-9-miljarder-cirka-2-9-miljarder-kronor-164a4168",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-24 11:15",
+      "ticker": "SAND",
+      "full_ticker": "SAND.ST",
+      "issuer_name": "Sandvik AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Sandviks kapitalmarknadsdag 2026",
+      "url": "https://mfn.se/cis/a/sandvik/sandviks-kapitalmarknadsdag-2026-80508f54",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-24 09:03",
+      "ticker": "ABB",
+      "full_ticker": "ABB.ST",
+      "issuer_name": "ABB Ltd",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "ABB skalar upp industriell AI med världens första motor med inbyggd intelligens",
+      "url": "https://mfn.se/cis/a/abb/abb-skalar-upp-industriell-ai-med-varldens-forsta-motor-med-inbyggd-intelligens-e89c1b1b",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-24 08:30",
+      "ticker": "ERIC-B",
+      "full_ticker": "ERIC-B.ST",
+      "issuer_name": "Telefonaktiebolaget LM Ericsson ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Ericsson använder överlåtelsebemyndigande",
+      "url": "https://mfn.se/cis/a/ericsson/ericsson-anvander-overlatelsebemyndigande-ea360caa",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-23 18:10",
+      "ticker": "SYNSAM",
+      "full_ticker": "SYNSAM.ST",
+      "issuer_name": "Synsam AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Återköp av aktie­r i Synsam under den 16 november, 2026 - 20 november, 2026 (vecka 47)",
+      "url": "https://mfn.se/cis/a/synsam/aterkop-av-aktier-i-synsam-under-den-16-november-2026-20-november-2026-vecka-47-e01c6a71",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5069,7 +6826,8 @@
       "ticker": "KOG",
       "full_ticker": "KOG.OL",
       "issuer_name": "Kongsberg Gruppen ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
       "title": "Subscription period for employee share programme completed",
       "url": "https://newsweb.oslobors.no/message/687222",
@@ -5081,10 +6839,63 @@
       "ticker": "KOG",
       "full_ticker": "KOG.OL",
       "issuer_name": "Kongsberg Gruppen ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
       "title": "Tegningsperiode for aksjeprogram for ansatte fullført",
       "url": "https://newsweb.oslobors.no/message/687223",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-23 10:23",
+      "ticker": "BOL",
+      "full_ticker": "BOL.ST",
+      "issuer_name": "Boliden AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Extra bolagsstämma i Boliden AB (publ)",
+      "url": "https://mfn.se/cis/a/boliden/extra-bolagsstamma-i-boliden-ab-publ-9088bf51",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-23 09:33",
+      "ticker": "ESSITY-B",
+      "full_ticker": "ESSITY-B.ST",
+      "issuer_name": "Essity AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Återköp av aktier av serie B i Essity under vecka 47, 2026",
+      "url": "https://mfn.se/cis/a/essity/aterkop-av-aktier-av-serie-b-i-essity-under-vecka-47-2026-fba9861e",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-23 08:30",
+      "ticker": "ATCO-A",
+      "full_ticker": "ATCO-A.ST",
+      "issuer_name": "Atlas Copco AB ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Sydkoreanskt vakuumventilföretag blir del av Atlas Copco Group",
+      "url": "https://mfn.se/cis/a/atlas-copco/sydkoreanskt-vakuumventilforetag-blir-del-av-atlas-copco-group-5fd6a17c",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-23 08:30",
+      "ticker": "ERIC-B",
+      "full_ticker": "ERIC-B.ST",
+      "issuer_name": "Telefonaktiebolaget LM Ericsson ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Aktieåterköp i Ericsson under perioden 16 november - 20 november 2026",
+      "url": "https://mfn.se/cis/a/ericsson/aktieaterkop-i-ericsson-under-perioden-16-november-20-november-2026-861c78ff",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5093,7 +6904,8 @@
       "ticker": "DNB",
       "full_ticker": "DNB.OL",
       "issuer_name": "DNB Bank ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
       "title": "DNB Bank ASA - status of share buy-back programme after week 47 2026",
       "url": "https://newsweb.oslobors.no/message/687151",
@@ -5105,7 +6917,8 @@
       "ticker": "DNB",
       "full_ticker": "DNB.OL",
       "issuer_name": "DNB Bank ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
       "title": "DNB Bank ASA - status for tilbakekjøpsprogram etter uke 47 2026",
       "url": "https://newsweb.oslobors.no/message/687150",
@@ -5113,14 +6926,197 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-19 13:29",
-      "ticker": "SALM",
-      "full_ticker": "SALM.OL",
-      "issuer_name": "SalMar ASA",
-      "exchange": "Oslo Börs",
-      "category": "RENTEREGULERING",
-      "title": "Rentefastsettelse",
-      "url": "https://newsweb.oslobors.no/message/686978",
+      "published": "2026-11-23 08:05",
+      "ticker": "AZN",
+      "full_ticker": "AZN.ST",
+      "issuer_name": "AstraZeneca PLC",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "AstraZeneca: Nytt behandlingsalternativ tillgängligt för patienter med HER2-positiv bröstcancer i tidigt stadium",
+      "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-nytt-behandlingsalternativ-tillgangligt-for-patienter-med-her2-positiv-brostcancer-i-tidigt-stadium-346bf0e2",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-23 07:02",
+      "ticker": "ABB",
+      "full_ticker": "ABB.ST",
+      "issuer_name": "ABB Ltd",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "ABB förvärvar Ziehl-Abegg och breddar erbjudandet inom HVAC och industriella kylapplikationer",
+      "url": "https://mfn.se/cis/a/abb/abb-forvarvar-ziehl-abegg-och-breddar-erbjudandet-inom-hvac-och-industriella-kylapplikationer-aaf388e1",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-19 13:00",
+      "ticker": "NDA-SE",
+      "full_ticker": "NDA-SE.ST",
+      "issuer_name": "Nordea Bank Abp",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Nordea's Pillar 2 capital requirement to increase to 1.70%",
+      "url": "https://mfn.se/cis/a/nordea-bank/nordeas-pillar-2-capital-requirement-to-increase-to-1-70-d6cbdd61",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-19 11:00",
+      "ticker": "ABB",
+      "full_ticker": "ABB.ST",
+      "issuer_name": "ABB Ltd",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "ABB  Ltd: ABB Share buybacks - November 12, 2026 - November 18, 2026",
+      "url": "https://mfn.se/eqs/a/abb/abb-ltd-abb-share-buybacks-november-12-2026-november-18-2026-020f42e1",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-19 08:01",
+      "ticker": "AZN",
+      "full_ticker": "AZN.ST",
+      "issuer_name": "AstraZeneca PLC",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "AstraZeneca: Sonesitatug vedotin granted Priority Review in the US for 2nd and later-line treatment of patients with CLDN18.2-positive advanced gastric/GEJ cancers",
+      "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-sonesitatug-vedotin-granted-priority-review-in-the-us-for-2nd-and-later-line-treatment-of-patients-with-cldn18-2-positive-advanced-gastric-gej-cancers-38550fc7",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-18 17:00",
+      "ticker": "ALFA",
+      "full_ticker": "ALFA.ST",
+      "issuer_name": "Alfa Laval AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Alfa Laval presenterar strategiska prioriteringar och bekräftar tillväxtambitioner på kapitalmarknadsdagen 2026",
+      "url": "https://mfn.se/cis/a/alfa-laval/alfa-laval-presenterar-strategiska-prioriteringar-och-bekraftar-tillvaxtambitioner-pa-kapitalmarknadsdagen-2026-a5cc6d99",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-18 08:30",
+      "ticker": "ATCO-A",
+      "full_ticker": "ATCO-A.ST",
+      "issuer_name": "Atlas Copco AB ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Atlas Copco: Distributör av vätskehanteringsutrustning i USA har avyttrats",
+      "url": "https://mfn.se/cis/a/atlas-copco/atlas-copco-distributor-av-vatskehanteringsutrustning-i-usa-har-avyttrats-c9bf3d0d",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-18 08:30",
+      "ticker": "IVSO",
+      "full_ticker": "IVSO.ST",
+      "issuer_name": "Invisio AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "INVISIO erhåller kanadensisk order värd 93 MSEK",
+      "url": "https://mfn.se/a/invisio/invisio-erhaller-kanadensisk-order-vard-93-msek",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-18 08:30",
+      "ticker": "TELIA",
+      "full_ticker": "TELIA.ST",
+      "issuer_name": "Telia Company AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Telia Company: Boka datumet för Telias kapitalmarknadsdag 2027",
+      "url": "https://mfn.se/cis/a/telia-company/telia-company-boka-datumet-for-telias-kapitalmarknadsdag-2027-3f286153",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-17 11:00",
+      "ticker": "SAAB-B",
+      "full_ticker": "SAAB-B.ST",
+      "issuer_name": "Saab AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Saab: MANGROVE advances NATO's vision for an integrated underwater battlespace",
+      "url": "https://mfn.se/cis/a/saab/saab-mangrove-advances-natos-vision-for-an-integrated-underwater-battlespace-f5cbfc36",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-17 09:30",
+      "ticker": "SHB-A",
+      "full_ticker": "SHB-A.ST",
+      "issuer_name": "Svenska Handelsbanken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Fondtorgsnämnden väljer Handelsbanken Fonder i ny upphandling",
+      "url": "https://mfn.se/cis/a/handelsbanken/fondtorgsnamnden-valjer-handelsbanken-fonder-i-ny-upphandling-5e537993",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-17 08:02",
+      "ticker": "NIBE-B",
+      "full_ticker": "NIBE-B.ST",
+      "issuer_name": "NIBE Industrier AB (ser. B)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "VD och koncernchef, Gerteric Lindquist, kommenterar företagets tredje kvartal 2026",
+      "url": "https://mfn.se/a/nibe-industrier/vd-och-koncernchef-gerteric-lindquist-kommenterar-foretagets-tredje-kvartal-2026",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-17 08:00",
+      "ticker": "NIBE-B",
+      "full_ticker": "NIBE-B.ST",
+      "issuer_name": "NIBE Industrier AB (ser. B)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "NIBE Industrier AB (publ), Interim Report 3, 2026",
+      "url": "https://mfn.se/a/nibe-industrier/nibe-industrier-ab-publ-interim-report-3-2026",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-17 07:00",
+      "ticker": "SEB-A",
+      "full_ticker": "SEB-A.ST",
+      "issuer_name": "Skandinaviska Enskilda Banken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Investment Outlook: Tillväxten håller i sig samtidigt som riskspridning blir viktigare",
+      "url": "https://mfn.se/cis/a/seb/investment-outlook-tillvaxten-haller-i-sig-samtidigt-som-riskspridning-blir-viktigare-c3adfdb3",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 18:10",
+      "ticker": "SYNSAM",
+      "full_ticker": "SYNSAM.ST",
+      "issuer_name": "Synsam AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Återköp av aktie­r i Synsam under den 9 november, 2026 - 13 november, 2026 (vecka 46)",
+      "url": "https://mfn.se/cis/a/synsam/aterkop-av-aktier-i-synsam-under-den-9-november-2026-13-november-2026-vecka-46-ad2a29ac",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5129,10 +7125,102 @@
       "ticker": "NOD",
       "full_ticker": "NOD.OL",
       "issuer_name": "Nordic Semiconductor ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
       "title": "Financial calendar",
       "url": "https://newsweb.oslobors.no/message/686603",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 09:02",
+      "ticker": "ESSITY-B",
+      "full_ticker": "ESSITY-B.ST",
+      "issuer_name": "Essity AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Återköp av aktier av serie B i Essity under vecka 46, 2026",
+      "url": "https://mfn.se/cis/a/essity/aterkop-av-aktier-av-serie-b-i-essity-under-vecka-46-2026-6bab5da9",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 08:30",
+      "ticker": "AXFO",
+      "full_ticker": "AXFO.ST",
+      "issuer_name": "Axfood AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Förändringar i Axfoods koncernledning",
+      "url": "https://mfn.se/cis/a/axfood/forandringar-i-axfoods-koncernledning-adf8b639",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 08:12",
+      "ticker": "AZN",
+      "full_ticker": "AZN.ST",
+      "issuer_name": "AstraZeneca PLC",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "AstraZeneca: Perioperative approved in the US in novel regimen with neoadjuvant enfortumab vedotin for patients with muscle-invasive bladder cancer",
+      "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-perioperative-approved-in-the-us-in-novel-regimen-with-neoadjuvant-enfortumab-vedotin-for-patients-with-muscle-invasive-bladder-cancer-56204494",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 08:05",
+      "ticker": "AZN",
+      "full_ticker": "AZN.ST",
+      "issuer_name": "AstraZeneca PLC",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "AstraZeneca: Klygefa (gefurulimab) approved in the US for the treatment of generalised myasthenia gravis (gMG) in adult patients",
+      "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-klygefa-gefurulimab-approved-in-the-us-for-the-treatment-of-generalised-myasthenia-gravis-gmg-in-adult-patients-da555e5e",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 08:00",
+      "ticker": "EVO",
+      "full_ticker": "EVO.ST",
+      "issuer_name": "Evolution AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Återköp av egna aktier i Evolution AB (publ)",
+      "url": "https://mfn.se/a/evolution/aterkop-av-egna-aktier-i-evolution-ab-publ",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 08:00",
+      "ticker": "TELIA",
+      "full_ticker": "TELIA.ST",
+      "issuer_name": "Telia Company AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Telia Company: Telia och europeiska teknikledare bildar AI Gigafactory Northern, ett konsortium för att bygga tillförlitlig och hållbar AI-infrastruktur",
+      "url": "https://mfn.se/cis/a/telia-company/telia-company-telia-och-europeiska-teknikledare-bildar-ai-gigafactory-northern-ett-konsortium-for-att-bygga-tillforlitlig-och-hallbar-ai-infrastruktur-ffec0343",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-16 06:00",
+      "ticker": "NDA-SE",
+      "full_ticker": "NDA-SE.ST",
+      "issuer_name": "Nordea Bank Abp",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Nordea: Rahoitusvalinnoilla on merkittävä vaikutus kasvuyritysten omistajuuteen",
+      "url": "https://mfn.se/cis/a/nordea-bank/nordea-rahoitusvalinnoilla-on-merkittava-vaikutus-kasvuyritysten-omistajuuteen-836e46e0",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5141,7 +7229,8 @@
       "ticker": "KOG",
       "full_ticker": "KOG.OL",
       "issuer_name": "Kongsberg Gruppen ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
       "title": "Mandatory notification of trade of primary insiders",
       "url": "https://newsweb.oslobors.no/message/686515",
@@ -5153,10 +7242,37 @@
       "ticker": "KOG",
       "full_ticker": "KOG.OL",
       "issuer_name": "Kongsberg Gruppen ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
       "title": "Meldepliktig handel primærinnsider",
       "url": "https://newsweb.oslobors.no/message/686516",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-12 08:00",
+      "ticker": "ASSA-B",
+      "full_ticker": "ASSA-B.ST",
+      "issuer_name": "ASSA ABLOY AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "ASSA ABLOY förvärvar Rometal i Brasilien",
+      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-forvarvar-rometal-i-brasilien-4fb70837",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-12 08:00",
+      "ticker": "SWED-A",
+      "full_ticker": "SWED-A.ST",
+      "issuer_name": "Swedbank AB ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Trendbrott i skogsbruket: skogsägarnas lönsamhetstro viker och färre planerar avverkning",
+      "url": "https://mfn.se/cis/a/swedbank/trendbrott-i-skogsbruket-skogsagarnas-lonsamhetstro-viker-och-farre-planerar-avverkning-1e183904",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5165,10 +7281,89 @@
       "ticker": "SAAB-B",
       "full_ticker": "SAAB-B.ST",
       "issuer_name": "Saab AB ser. B",
-      "exchange": "Nasdaq Stockholm",
-      "category": "BÖRSMEDDELANDE",
-      "title": "Saab får order på avancerade träningssystem från Danmark - Cision News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSkF4cWZvOUc2X1JKOXRrSXdYblQ0aFhPaHAtN2N0NmYwREx6YTdlRXp0eXZUMmtqQXJ2aHpxVDU2TU14TUhpVWgxSlg4S0xmYThWMUM3cENNWDJReXU1ZUtsZXZmWXhDNktOcmQ0VUNCOFBSUm92aG4zNmNqeFhFdVp4Sm5TYUp4R09hWG4zNjJQRHpzOW9yWmNqcVFVcHRT?oc=5",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Saab receives order for advanced live training systems from Denmark",
+      "url": "https://mfn.se/cis/a/saab/saab-receives-order-for-advanced-live-training-systems-from-denmark-ec6519f7",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-11 06:00",
+      "ticker": "SHB-A",
+      "full_ticker": "SHB-A.ST",
+      "issuer_name": "Svenska Handelsbanken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Handelsbanken: Stigande räntor slår ojämnt mot fastighetsmarknaden",
+      "url": "https://mfn.se/cis/a/handelsbanken/handelsbanken-stigande-rantor-slar-ojamnt-mot-fastighetsmarknaden-4ccafb8c",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-10 07:00",
+      "ticker": "SEB-A",
+      "full_ticker": "SEB-A.ST",
+      "issuer_name": "Skandinaviska Enskilda Banken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Nordic Outlook: Tillväxten utmanas av stigande räntor och höga energipriser",
+      "url": "https://mfn.se/cis/a/seb/nordic-outlook-tillvaxten-utmanas-av-stigande-rantor-och-hoga-energipriser-d6efa815",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-10 07:00",
+      "ticker": "SWED-A",
+      "full_ticker": "SWED-A.ST",
+      "issuer_name": "Swedbank AB ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Swedbank Economic Outlook: Svensk ekonomi växlar ned efter stark återhämtning",
+      "url": "https://mfn.se/cis/a/swedbank/swedbank-economic-outlook-svensk-ekonomi-vaxlar-ned-efter-stark-aterhamtning-fc4030be",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-09 13:50",
+      "ticker": "NDA-SE",
+      "full_ticker": "NDA-SE.ST",
+      "issuer_name": "Nordea Bank Abp",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Insiderinformation: Nordea erhåller dom i mål om åtgärder för att bekämpa penningtvätt mellan 2012 och 2015",
+      "url": "https://mfn.se/cis/a/nordea-bank/insiderinformation-nordea-erhaller-dom-i-mal-om-atgarder-for-att-bekampa-penningtvatt-mellan-2012-och-2015-11f06965",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-06 16:15",
+      "ticker": "NOD",
+      "full_ticker": "NOD.OL",
+      "issuer_name": "Nordic Semiconductor ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "FLAGGING",
+      "title": "Flagging i Nordic Semiconductor ASA",
+      "url": "https://newsweb.oslobors.no/message/685934",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-06 08:30",
+      "ticker": "ALFA",
+      "full_ticker": "ALFA.ST",
+      "issuer_name": "Alfa Laval AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Alfa Laval förvärvar NAVTOR AS för att stärka sitt digitala erbjudande inom den marina sektorn",
+      "url": "https://mfn.se/cis/a/alfa-laval/alfa-laval-forvarvar-navtor-as-for-att-starka-sitt-digitala-erbjudande-inom-den-marina-sektorn-8d1170ee",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5177,7 +7372,8 @@
       "ticker": "SALM",
       "full_ticker": "SALM.OL",
       "issuer_name": "SalMar ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
       "title": "SalMar - Release of employee restricted share units in SalMar ASA",
       "url": "https://newsweb.oslobors.no/message/685638",
@@ -5189,7 +7385,8 @@
       "ticker": "SALM",
       "full_ticker": "SALM.OL",
       "issuer_name": "SalMar ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
       "title": "SalMar - Frigivelse av ansattes Restricted Share Units i Salmar ASA",
       "url": "https://newsweb.oslobors.no/message/685637",
@@ -5197,14 +7394,28 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-04 13:21",
-      "ticker": "NOD",
-      "full_ticker": "NOD.OL",
-      "issuer_name": "Nordic Semiconductor ASA",
-      "exchange": "Oslo Börs",
-      "category": "FLAGGING",
-      "title": "Flagging i Nordic Semiconductor ASA",
-      "url": "https://newsweb.oslobors.no/message/685598",
+      "published": "2026-11-04 08:15",
+      "ticker": "INVE-B",
+      "full_ticker": "INVE-B.ST",
+      "issuer_name": "Investor AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Investor håller Capital Markets Update idag",
+      "url": "https://mfn.se/cis/a/investor/investor-haller-capital-markets-update-idag-4b378449",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-11-03 15:20",
+      "ticker": "INVE-B",
+      "full_ticker": "INVE-B.ST",
+      "issuer_name": "Investor AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Investor: Nya ledare utsedda för Mölnlycke Health Care",
+      "url": "https://mfn.se/cis/a/investor/investor-nya-ledare-utsedda-for-molnlycke-health-care-ecf9496f",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -5213,7 +7424,8 @@
       "ticker": "SALM",
       "full_ticker": "SALM.OL",
       "issuer_name": "SalMar ASA",
-      "exchange": "Oslo Börs",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
       "category": "HALVÅRSRAPPORT",
       "title": "SalMar - Record-high harvest volume and significant improvement in results",
       "url": "https://newsweb.oslobors.no/message/685406",
@@ -5221,62 +7433,106 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-03 06:30",
-      "ticker": "SALM",
-      "full_ticker": "SALM.OL",
-      "issuer_name": "SalMar ASA",
-      "exchange": "Oslo Börs",
-      "category": "HALVÅRSRAPPORT",
-      "title": "SalMar - Rekordhøyt slaktevolum og betydelig resultatforbedring",
-      "url": "https://newsweb.oslobors.no/message/685405",
+      "published": "2026-11-02 08:00",
+      "ticker": "HEXA-B",
+      "full_ticker": "HEXA-B.ST",
+      "issuer_name": "Hexagon AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Hexagon slutför förvärvet av Waygate Technologies",
+      "url": "https://mfn.se/cis/a/hexagon/hexagon-slutfor-forvarvet-av-waygate-technologies-e4da0b31",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-10-30 15:55",
-      "ticker": "SALM",
-      "full_ticker": "SALM.OL",
-      "issuer_name": "SalMar ASA",
-      "exchange": "Oslo Börs",
-      "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
-      "title": "SalMar - Invitation to presentation of the third quarter 2026 results",
-      "url": "https://newsweb.oslobors.no/message/685246",
+      "published": "2026-11-02 06:30",
+      "ticker": "SEB-A",
+      "full_ticker": "SEB-A.ST",
+      "issuer_name": "Skandinaviska Enskilda Banken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "SEB: Färre tror på stigande bostadspriser",
+      "url": "https://mfn.se/cis/a/seb/seb-farre-tror-pa-stigande-bostadspriser-4fc73b77",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-10-29 16:56",
-      "ticker": "KOG",
-      "full_ticker": "KOG.OL",
-      "issuer_name": "Kongsberg Gruppen ASA",
-      "exchange": "Oslo Börs",
-      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
-      "title": "Mandatory notification of trade of primary insiders and close associate",
-      "url": "https://newsweb.oslobors.no/message/685156",
+      "published": "2026-10-30 10:00",
+      "ticker": "VOLV-B",
+      "full_ticker": "VOLV-B.ST",
+      "issuer_name": "AB Volvo ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Nytt antal röster i AB Volvo",
+      "url": "https://mfn.se/cis/a/volvo/nytt-antal-roster-i-ab-volvo-594e7e98",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-10-29 16:56",
-      "ticker": "KOG",
-      "full_ticker": "KOG.OL",
-      "issuer_name": "Kongsberg Gruppen ASA",
-      "exchange": "Oslo Börs",
-      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
-      "title": "Meldepliktig handel primærinnsider og nærstående",
-      "url": "https://newsweb.oslobors.no/message/685155",
+      "published": "2026-10-29 13:00",
+      "ticker": "BOL",
+      "full_ticker": "BOL.ST",
+      "issuer_name": "Boliden AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Boliden Q3 2026: Stark utveckling inom Gruvor och Smältverk",
+      "url": "https://mfn.se/cis/a/boliden/boliden-q3-2026-stark-utveckling-inom-gruvor-och-smaltverk-d9029aed",
       "in_portfolio": false,
       "is_candidate": true
     },
     {
-      "published": "2026-10-22 12:20",
-      "ticker": "NOD",
-      "full_ticker": "NOD.OL",
-      "issuer_name": "Nordic Semiconductor ASA",
-      "exchange": "Oslo Börs",
-      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
-      "title": "NOD: Reporting of transactions made by persons discharging managerial responsibilities in Nordic Semiconductor ASA's shares",
-      "url": "https://newsweb.oslobors.no/message/684600",
+      "published": "2026-10-27 08:00",
+      "ticker": "ASSA-B",
+      "full_ticker": "ASSA-B.ST",
+      "issuer_name": "ASSA ABLOY AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "ASSA ABLOY: Kvartalsrapport Q3 2026",
+      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-kvartalsrapport-q3-2026-38e4cca0",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-10-23 07:00",
+      "ticker": "HEXA-B",
+      "full_ticker": "HEXA-B.ST",
+      "issuer_name": "Hexagon AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Hexagon delårsrapport 1 Januari - 30 September 2026",
+      "url": "https://mfn.se/cis/a/hexagon/hexagon-delarsrapport-1-januari-30-september-2026-a7e15d60",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-10-23 06:23",
+      "ticker": "VOLV-B",
+      "full_ticker": "VOLV-B.ST",
+      "issuer_name": "AB Volvo ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Volvokoncernen - det tredje kvartalet 2026",
+      "url": "https://mfn.se/cis/a/volvo/volvokoncernen-det-tredje-kvartalet-2026-62375027",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-10-22 06:00",
+      "ticker": "AXFO",
+      "full_ticker": "AXFO.ST",
+      "issuer_name": "Axfood AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Axfood: Fortsatt volymtillväxt i en dynamisk marknad",
+      "url": "https://mfn.se/cis/a/axfood/axfood-fortsatt-volymtillvaxt-i-en-dynamisk-marknad-ee8ad897",
       "in_portfolio": false,
       "is_candidate": true
     }
@@ -5543,6 +7799,16 @@
       "detected_target": 118.0
     },
     {
+      "published": "2026-11-23",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på BW LPG og Cadeler - DNB",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd29ObDhiYWMyU3BIVHJkU0NweFA3R043enhQUmlGeWc4eFQxQWJXVnQ4R0Npdmw0SXowQUFQRU9GNTRRazFxMHNjazd2TUVXZ1ByRFdhZ20tR0U1VU1oalFTcWIya0R1UHkzSWN3WlY1RExqVVNCdk84eDRIVmhUTUtMd3ltUEp4RVY3cV9YSHBkWm11X0JRSg?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
       "published": "2026-11-20",
       "source": "DNB",
       "broker": null,
@@ -5731,6 +7997,110 @@
       "detected_ticker": null,
       "detected_rating": null,
       "detected_target": null
+    },
+    {
+      "published": "2026-11-11",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på Himalaya Shipping og Envipco - DNB",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXhFcUNJZGV1S1hKcUM2Mnl2bHE4Y1AtaDVKTnNEU1ZNbXdsMWdxaUNJRVRaUnB0LUktUUJJSjFjVEROZUY1VURQOURKc1NvRUk3VlZEbmJKb0l4RTkxclF4N1hxVUoxcHJ5MUdYUUVwSXFTdm9xV1pQR0lDQXNiYVpmanlENTVoRUpkeUlTc0JqMkJNVTAzOHUxZmgzTFJOaENmeHhfRQ?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-09",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på Lerøy, DOF og Paratus - DNB",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHZOU0tTMFZNNVJIaDZVRTVtQ25FblY0R0dDRnZHbHV5bzBZWTJFN1kwS2lLeVZDaTJ2QzM5cG1hSWI5QVdlRGRSLWFFczRjellIdWVUdzNHaEtMYldPaUxqZXVzUXVUWGtPamNFa1R1TWh0RzFlTEl2QTV2My1nQnRnRkFWYlRGS2FwOHE0OXpMNWVwN2RsLURvdjF4Zw?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-06",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Investor A aktie 2026/2027: riktkurs +5 % – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TRXFRdTNqaWZoUTk2OUlMbHJOWDhxZmNCZUNOMFUyVTFRbXNWalJxWmN3dmdUcC1mcmpIcktNNnVCbXNWVTQ5TE9VZUwwdzByX2c?oc=5",
+      "detected_ticker": "INVE-B.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-06",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Hexagon aktie 2026/2027: riktkurs nådd – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BblJEeWFwRGRVejlZaDhIX3pwRXhxZjJLNFJ3VkI1M1pEdnJYenRlYmNuZHBhemFHV1huVDdHMld1Tm9ERkt5dFpoNFdfbzg4RWc?oc=5",
+      "detected_ticker": "HEXA-B.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-06",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på Orkla og Hexagon Composites - DNB",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGt3NDRsd3gwZmtWTmFHX0hpeHRHSXVfRk45Qlh2WV9Edy1mem81Y25mVGtzcWVfV0dnM1kzNlcxalpjNmZvdWltSkFzb0xnS0ZnLTlTQjF0d05qNkNFZ2g4cTRtRUNMTUJUb3dUcVZUTXU4MHZmNlVLcnNKR1diRm40VHV5bktrck54ck44Z0huMFoyUS1iTFpUVVZ0QXdTV0pqeXNB?oc=5",
+      "detected_ticker": "HEXA-B.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-05",
+      "source": "Omni – Alla nyheter. Alla perspektiv.",
+      "broker": "Swedbank / Kepler Cheuvreux",
+      "title": "Swedbank höjer bolåneränta efter Riksbankens besked - Omni – Alla nyheter. Alla perspektiv.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcmJEdkphanA5QVVpNkoycUFaWDhaeWRHRzFYUk1kNy04Z2hPZ3NreG5jSjczNEdfWTIyaXFVNjZTN3g1cUNHTkZsNDJPQkxvS1pna3BEaXQ2MFJFTDlYUXBoYnhQSU5PVUk1V2x5V0dvd2VRUkFmNjlGb2lzcHE1ZU1B?oc=5",
+      "detected_ticker": "SWED-A.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-05",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Boliden aktie (BOL) 2026/2027: riktkurs +20 % och utdelning 2,4 % - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tejJSSkxmZHJyVmRPTjVTdnNOcWJjcnhVQWpqYlVtQmRXTkZ2SV9sZlNjUng3QnY4OFZWV05GN3otQVdmRzJzZU5Tb2tpUQ?oc=5",
+      "detected_ticker": "BOL.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-04",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på Subsea 7, Mowi og Link Mobility - DNB",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXJGbWw2aHRpSTloMWRQWGZnR0lGM3lnTU1aU0UwZVlHaDdSekM3RnA1M3JmaDJyRDhfa051MWFUUkprMEJJMVk0cUNZZWU5T1RSY1p0TkJ3T1hXZ3dQOGJTS1Z6dFhmQXVQRzJTTnpYVWcycTY0V05JbjU5TUdjd2lpN0szZktRU1RNRDZfS0gxemg4NGRMcE1KNFhvLXdyTDJUZnRIQUxMMGc?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-04",
+      "source": "Finansavisen",
+      "broker": "DNB Carnegie",
+      "title": "OKEA: ARCTIC OG DNB CARNEGIE OPPJUSTERER KURSMÅL - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVl9UdzBHMEVkYWF2ektCalprbE5XQjM4U0dXdVNMQTBmQUFla0lQazdfZHphSnRsaFRPUUN0Wi1hREFXdWNiNXJ1X2dUUGc3MXZuRjdwRERQRkF4bnphaWZJZWU4V25kU1piRFFFTW5sU1BZb1dXV09TZVBjS2dlRk15S3FRdzJnVHc5bDRuU0UydGN1TkJWN0tQUkhYbjcz?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
     }
+  ],
+  "brokers": [
+    "Handelsbanken",
+    "SEB",
+    "Swedbank / Kepler Cheuvreux",
+    "Nordea",
+    "DNB Carnegie",
+    "ABG Sundal Collier",
+    "Pareto Securities",
+    "Danske Bank",
+    "Ålandsbanken",
+    "Redeye",
+    "SB1 Markets",
+    "Arctic Securities"
   ]
 }
