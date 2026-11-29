@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nordiska Aktierekommendationer, Bevakningslista, Säsongsmönster &amp; Portfölj</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1>Nordiska Aktierekommendationer, Börsmeddelanden &amp; Portfölj</h1>
+          <p class="subtitle">
+            Uppdateras varje timme med aktuella kurser, dagligt portföljvärde i SEK, bevakningslista, 10-års säsongsmönster, börsmeddelanden och riktkurser från 10 analyshus
+          </p>
+        </div>
+        <div class="header-actions">
+          <div class="meta-badge" id="last-updated-badge">
+            Uppdaterad: <strong>Laddar...</strong>
+          </div>
+          <button class="btn btn-primary" id="goto-import-btn" title="Lägg till aktier manuellt eller ladda upp en CSV-portfölj">Importera CSV / Redigera portfölj</button>
+          <button class="btn" id="refresh-now-btn" title="Hämta senaste data från servern nu">Uppdatera nu</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Portföljvärde (SEK)</div>
+          <div class="kpi-value" id="kpi-portfolio-val">0 SEK</div>
+          <div class="kpi-sub" id="kpi-total-val">Portföljen är tom — lägg till aktier eller ladda upp CSV</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Utveckling idag &amp; Orealiserat</div>
+          <div class="kpi-value" id="kpi-day-change">0 SEK (0,00 %)</div>
+          <div class="kpi-sub" id="kpi-unrealized">Orealiserat: 0 SEK</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Positionsgräns (15 %-regeln)</div>
+          <div class="kpi-value" id="kpi-rule-15" style="color: #34d399;">Inga innehav ännu</div>
+          <div class="kpi-sub" id="kpi-rule-15-sub">Max 15 % per aktie / 30 % per sektor</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Bevakningslista &amp; Börsmeddelanden</div>
+          <div class="kpi-value" id="kpi-newsweb-count" style="color: #38bdf8;">12 bevakade aktier</div>
+          <div class="kpi-sub" id="kpi-newsweb-sub">Börsmeddelanden från Stockholm &amp; Norden</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="local-override-banner" class="status-banner"></div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="panel-recommendations">Rekommendationer &amp; Riktkurser</button>
+      <button class="tab-btn" data-tab="panel-watchlist">Bevakningslista (<span id="watchlist-tab-count">0</span>)</button>
+      <button class="tab-btn" data-tab="panel-seasonality">Säsongsmönster (Historiskt)</button>
+      <button class="tab-btn" data-tab="panel-borsmeldinger">Börsmeddelanden</button>
+      <button class="tab-btn" data-tab="panel-editor">Redigera aktielista &amp; CSV-import</button>
+      <button class="tab-btn" data-tab="panel-rebalance">Portföljförslag &amp; Dagligt värde</button>
+      <button class="tab-btn" data-tab="panel-models">Modellportföljer &amp; Finansnyheter</button>
+    </div>
+
+    <!-- PANEL 1: REKOMMENDATIONER & RIKTKURSER -->
+    <section id="panel-recommendations" class="panel active">
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="search-input">Sök (aktie, ticker, ISIN, sektor)</label>
+          <input type="text" id="search-input" placeholder="T.ex. INVE, Volvo, Saab, Novo, Industri..." />
+        </div>
+        <div class="filter-group">
+          <label for="broker-filter">Analyshus / Bank</label>
+          <select id="broker-filter">
+            <option value="ALL">Alla analyshus (10)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="rating-filter">Rekommendation</label>
+          <select id="rating-filter">
+            <option value="ALL">Alla (Köp / Behåll / Sälj)</option>
+            <option value="KÖP">KÖP</option>
+            <option value="BEHÅLL">BEHÅLL</option>
+            <option value="SÄLJ">SÄLJ</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="ownership-filter">Portföljstatus</label>
+          <select id="ownership-filter">
+            <option value="ALL">Alla aktier (Portfölj + Kandidater)</option>
+            <option value="PORTFOLIO">Endast i min portfölj</option>
+            <option value="WATCHLIST">Endast i Bevakningslistan</option>
+            <option value="CANDIDATES">Endast kandidater utanför portföljen</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="sort-select">Sortera efter</label>
+          <select id="sort-select">
+            <option value="upside_desc">Snittuppsida till riktkurs (högst först)</option>
+            <option value="weight_desc">Portföljvikt (högst först)</option>
+            <option value="max_upside_desc">Högsta enskilda riktkurs-uppsida</option>
+            <option value="buy_count_desc">Flest KÖP-rekommendationer</option>
+            <option value="name_asc">Alfabetiskt (A–Ö)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="results-summary" class="subtitle" style="margin-bottom: 1rem;"></div>
+      <div class="stocks-grid" id="stocks-grid"></div>
+    </section>
+
+    <!-- PANEL 2: BEVAKNINGSLISTA (WATCHLIST) -->
+    <section id="panel-watchlist" class="panel">
+      <div class="editor-card">
+        <div class="header-top" style="margin-bottom: 0.85rem;">
+          <div>
+            <h2 class="section-title" style="margin: 0;">Bevakningslista — Följ utvalda aktier med riktkurser och säsongsmönster</h2>
+            <p class="subtitle">
+              Klicka på <strong>«☆ Bevaka»</strong> på valfri aktie i översikten för att lägga till den här, eller lägg till/ta bort aktier manuellt nedan. Visar aktuell kurs, rekommendationer från de 10 nordiska analyshusen och historiskt säsongsmönster.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn" id="reset-watchlist-btn" title="Återställ bevakningslistan till standardurvalet">Återställ lista</button>
+          </div>
+        </div>
+
+        <div class="filters-bar" style="margin-bottom: 0;">
+          <div class="filter-group">
+            <label for="wl-select-existing">Välj bland aktier i databasen</label>
+            <select id="wl-select-existing">
+              <option value="">-- Välj aktie att bevaka --</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="wl-custom-ticker">Eller skriv in ticker (t.ex. VOLV-B.ST, SAAB-B.ST, EQNR.OL)</label>
+            <input type="text" id="wl-custom-ticker" placeholder="T.ex. SAND.ST eller EVO.ST" />
+          </div>
+          <div class="filter-group">
+            <label for="wl-custom-name">Bolagsnamn (valfritt)</label>
+            <input type="text" id="wl-custom-name" placeholder="T.ex. Sandvik AB" />
+          </div>
+          <div class="filter-group">
+            <button class="btn btn-primary" id="wl-add-btn" style="width: 100%;">+ Lägg till i Bevakningslista</button>
+          </div>
+          <div class="filter-group">
+            <label for="wl-search">Filtrera i Bevakningslistan</label>
+            <input type="text" id="wl-search" placeholder="Sök bland dina bevakade aktier..." />
+          </div>
+        </div>
+      </div>
+
+      <div id="wl-summary" class="subtitle" style="margin-bottom: 1rem;"></div>
+      <div class="stocks-grid" id="watchlist-grid"></div>
+    </section>
+
+    <!-- PANEL 3: HISTORISK SÄSONGSANALYS -->
+    <section id="panel-seasonality" class="panel">
+      <div class="disclaimer-box">
+        <strong>Viktigt om historiskt säsongsmönster:</strong> Analysen nedan visar genomsnittlig månatlig avkastning (<code>Jan</code>–<code>Dec</code>), andel positiva år samt bästa/svagaste sammanhängande 3-månadersperiod baserat på upp till 10 års månadshistorik från Yahoo Finance. <strong>Historiska säsongsmönster är endast statistik och ingen garanti för framtida kursutveckling.</strong>
+      </div>
+
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="seas-search">Sök (aktie, ticker, månad)</label>
+          <input type="text" id="seas-search" placeholder="T.ex. Investor, Volvo, Nov, Apr..." />
+        </div>
+        <div class="filter-group">
+          <label for="seas-scope">Urval av aktier</label>
+          <select id="seas-scope">
+            <option value="ALL">Alla analyserade aktier</option>
+            <option value="PORTFOLIO">Endast i min portfölj</option>
+            <option value="WATCHLIST">Endast i Bevakningslistan</option>
+            <option value="CANDIDATES">Endast kandidater utanför portföljen</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="seas-month-filter">Fokusmånad (visa aktier som historiskt är starka i vald månad)</label>
+          <select id="seas-month-filter">
+            <option value="ALL">Alla månader (visa helårsöversikt)</option>
+            <option value="11">November (innevarande månad)</option>
+            <option value="12">December (nästa månad)</option>
+            <option value="1">Januari (nyårsrally)</option>
+            <option value="2">Februari</option>
+            <option value="3">Mars</option>
+            <option value="4">April</option>
+            <option value="5">Maj</option>
+            <option value="6">Juni</option>
+            <option value="7">Juli</option>
+            <option value="8">Augusti</option>
+            <option value="9">September</option>
+            <option value="10">Oktober</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="seas-sort">Sortera efter</label>
+          <select id="seas-sort">
+            <option value="focus_month_desc">Högst snitt i vald fokusmånad (eller Dec)</option>
+            <option value="nov_desc">Starkast i november (historiskt snitt)</option>
+            <option value="dec_desc">Starkast i december (historiskt snitt)</option>
+            <option value="jan_desc">Starkast i januari (historiskt snitt)</option>
+            <option value="weight_desc">Portföljvikt (högst först)</option>
+            <option value="name_asc">Alfabetiskt (A–Ö)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="seas-summary" class="subtitle" style="margin-bottom: 1rem;"></div>
+      <div class="stocks-grid" id="seasonality-grid"></div>
+    </section>
+
+    <!-- PANEL 4: BÖRSMEDDELANDEN -->
+    <section id="panel-borsmeldinger" class="panel">
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="bm-search">Sök i börsmeddelanden (ticker, bolag, text)</label>
+          <input type="text" id="bm-search" placeholder="T.ex. Saab, Volvo, insyn, rapport, order..." />
+        </div>
+        <div class="filter-group">
+          <label for="bm-relevance">Urval av bolag</label>
+          <select id="bm-relevance">
+            <option value="ALL">Alla börsmeddelanden (Stockholm &amp; Norden)</option>
+            <option value="MINE_AKSJER">Endast mina portföljaktier</option>
+            <option value="WATCHLIST">Endast aktier i Bevakningslistan</option>
+            <option value="MINE_OG_KANDIDATER">Mina aktier + bevakade/kandidataktier</option>
+            <option value="KANDIDATER">Endast kandidataktier</option>
+            <option value="OSLO_BORS_ELLERS">Övriga nordiska bolag</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="bm-category">Kategori</label>
+          <select id="bm-category">
+            <option value="ALL">Alla kategorier</option>
+            <option value="INNSIDE">Insynshandel (PDMR)</option>
+            <option value="RAPPORT">Delårsrapporter &amp; Bokslut</option>
+            <option value="FLAGGING">Flaggning / Återköp / Kapital</option>
+            <option value="ANNEN">Order &amp; Övriga börsmeddelanden</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="bm-summary" class="subtitle" style="margin-bottom: 0.85rem;"></div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Tidpunkt (CET)</th>
+              <th>Status</th>
+              <th>Ticker / Bolag</th>
+              <th>Kategori</th>
+              <th>Meddelandetitel (länk till källa)</th>
+            </tr>
+          </thead>
+          <tbody id="bm-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 5: REDIGERA AKTIELISTA & CSV-IMPORT -->
+    <section id="panel-editor" class="panel">
+      <!-- CSV UPLOAD CARD -->
+      <div class="editor-card">
+        <div class="header-top" style="margin-bottom: 0.65rem;">
+          <div>
+            <h2 class="section-title" style="margin: 0;">Importera portfölj via CSV-fil (Avanza, Nordnet eller egen CSV)</h2>
+            <p class="subtitle">
+              Portföljen startar tom. Ladda upp en CSV-export från Avanza, Nordnet eller en enkel CSV-fil för att beräkna portföljvärde i SEK, viktning mot 15 %/30 %-reglerna och konkreta ombalanseringsförslag.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button class="btn" id="download-sample-csv-btn">Ladda ner exempel-CSV</button>
+            <button class="btn btn-danger" id="clear-portfolio-btn">Töm portföljen (0 innehav)</button>
+          </div>
+        </div>
+
+        <div class="csv-dropzone">
+          <div class="filters-bar" style="margin-bottom: 0; background: transparent; border: none; padding: 0;">
+            <div class="filter-group" style="grid-column: span 2;">
+              <label for="csv-file-input">Välj CSV-fil (<code>.csv</code>, <code>.tsv</code> eller <code>.txt</code> med semikolon, komma eller tabb)</label>
+              <input type="file" id="csv-file-input" accept=".csv,.tsv,.txt" />
+            </div>
+            <div class="filter-group">
+              <label for="csv-import-mode">Importläge</label>
+              <select id="csv-import-mode">
+                <option value="replace">Ersätt befintlig portfölj med CSV-filen</option>
+                <option value="merge">Slå ihop / uppdatera befintliga innehav</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <button class="btn btn-primary" id="csv-upload-btn" style="width: 100%;">Läs in CSV-fil</button>
+            </div>
+          </div>
+          <p class="subtitle" style="margin-top: 0.65rem; font-size: 0.8rem;">
+            <strong>Kolumner som stöds automatiskt:</strong>
+            <code>Ticker</code> / <code>Kortnamn</code> / <code>Symbol</code> / <code>Värdepapper</code> eller <code>ISIN</code>,
+            <code>Antal</code> / <code>Volym</code> / <code>Innehav</code>,
+            <code>GAV</code> / <code>Inköpskurs</code> / <code>Snittkurs</code>,
+            samt valfritt <code>Kurs</code> / <code>Senast</code>, <code>Valuta</code> (SEK, NOK, DKK, EUR) och <code>Sektor</code>.
+            Svenska decimaltal med komma (t.ex. <code>284,50</code>) och tusentalsavgränsare hanteras automatiskt.
+          </p>
+          <div id="csv-import-feedback" style="margin-top: 0.5rem; font-size: 0.84rem; font-weight: 600;"></div>
+        </div>
+      </div>
+
+      <!-- MANUAL STOCK EDITOR CARD -->
+      <div class="editor-card">
+        <div class="header-top" style="margin-bottom: 0.85rem;">
+          <div>
+            <h2 class="section-title" style="margin: 0;">Manuell uppdatering av aktielista och innehav</h2>
+            <p class="subtitle">
+              Lägg till aktier i din portfölj genom att fylla i formuläret nedan eller ändra antal och GAV direkt i tabellen. Ändringar sparas direkt i webbläsaren och kan även synkas till GitHub-repot <code>rolldan/aktier</code>.
+            </p>
+          </div>
+          <div class="header-actions">
+            <label style="font-size: 0.82rem; color: var(--text-muted);">
+              Likvida medel / Kassa (SEK):
+              <input type="number" step="0.01" id="edit-cash-input" class="inline-input" style="margin-left: 0.35rem;" />
+            </label>
+            <button class="btn" id="export-json-btn">Ladda ner JSON</button>
+            <button class="btn btn-danger" id="reset-local-btn">Återställ till GitHub-standard (tom portfölj)</button>
+          </div>
+        </div>
+
+        <div class="filters-bar" style="margin-bottom: 0.85rem;">
+          <div class="filter-group">
+            <label for="new-ticker">Ticker (t.ex. INVE-B.ST, VOLV-B.ST, NOVO-B.CO)</label>
+            <input type="text" id="new-ticker" placeholder="INVE-B.ST" />
+          </div>
+          <div class="filter-group">
+            <label for="new-name">Bolagsnamn</label>
+            <input type="text" id="new-name" placeholder="Investor AB (ser. B)" />
+          </div>
+          <div class="filter-group">
+            <label for="new-sector">Sektor</label>
+            <input type="text" id="new-sector" placeholder="Investmentbolag" />
+          </div>
+          <div class="filter-group">
+            <label for="new-currency">Valuta</label>
+            <select id="new-currency">
+              <option value="SEK">SEK (Stockholmsbörsen)</option>
+              <option value="NOK">NOK (Oslo Börs)</option>
+              <option value="DKK">DKK (Köpenhamn)</option>
+              <option value="EUR">EUR (Helsingfors)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="new-shares">Antal aktier</label>
+            <input type="number" step="1" id="new-shares" placeholder="100" />
+          </div>
+          <div class="filter-group">
+            <label for="new-gav">GAV (inköpskurs/aktie)</label>
+            <input type="number" step="0.01" id="new-gav" placeholder="295.00" />
+          </div>
+          <div class="filter-group">
+            <label for="new-price">Senaste kurs (valfritt)</label>
+            <input type="number" step="0.01" id="new-price" placeholder="312.40" />
+          </div>
+          <div class="filter-group">
+            <button class="btn btn-primary" id="add-stock-btn" style="width: 100%;">+ Lägg till / Uppdatera aktie</button>
+          </div>
+        </div>
+
+        <details style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-muted);">
+          <summary style="cursor: pointer; color: var(--accent); font-weight: 600;">
+            Spara ändringar permanent till GitHub (<code>rolldan/aktier</code>) eller klistra in rader direkt
+          </summary>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 0.85rem;">
+            <div class="filter-group">
+              <label for="gh-token-input">GitHub Personal Access Token (sparas endast lokalt i din webbläsare)</label>
+              <div style="display: flex; gap: 0.5rem;">
+                <input type="password" id="gh-token-input" placeholder="ghp_... eller github_pat_..." />
+                <button class="btn btn-primary" id="save-to-github-btn">Pusha till GitHub</button>
+              </div>
+              <span id="gh-sync-status" style="display: block; margin-top: 0.35rem; font-size: 0.78rem;"></span>
+            </div>
+            <div class="filter-group">
+              <label for="bulk-paste-input">Snabbimport: Klistra in rader med <code>TICKER ANTAL GAV</code> eller CSV-rader</label>
+              <div style="display: flex; gap: 0.5rem;">
+                <textarea id="bulk-paste-input" rows="2" placeholder="INVE-B.ST;120;285,50&#10;VOLV-B.ST;150;275,00"></textarea>
+                <button class="btn" id="bulk-import-btn">Importera text</button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>I portfölj</th>
+              <th>Bevaka</th>
+              <th>Aktie (Ticker / ISIN)</th>
+              <th>Sektor</th>
+              <th>Antal aktier</th>
+              <th>GAV (lokal)</th>
+              <th>Senaste kurs</th>
+              <th>Marknadsvärde (SEK)</th>
+              <th>Orealiserat (SEK / %)</th>
+              <th>Vikt (%)</th>
+              <th>Åtgärd</th>
+            </tr>
+          </thead>
+          <tbody id="editor-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 6: PORTFÖLJFÖRSLAG & DAGLIGT VÄRDE -->
+    <section id="panel-rebalance" class="panel">
+      <h2 class="section-title">Aktuell portföljöversikt &amp; Dagligt värde (SEK)</h2>
+      <p class="subtitle" style="margin-bottom: 0.85rem;">
+        Beräknas automatiskt utifrån dina inlagda eller CSV-importerade aktier och aktuella kurser i SEK.
+      </p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Datum</th>
+              <th>Senast beräknad</th>
+              <th>Aktievärde (SEK)</th>
+              <th>Totalt värde inkl. kassa (SEK)</th>
+              <th>Förändring idag (SEK / %)</th>
+              <th>Orealiserat resultat (SEK)</th>
+            </tr>
+          </thead>
+          <tbody id="daily-values-tbody"></tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title">Dynamisk analys &amp; ombalanseringsförslag (15 %- och 30 %-reglerna)</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Steg</th>
+              <th>Åtgärd</th>
+              <th>Aktie (Ticker)</th>
+              <th>Antal aktier</th>
+              <th>Kurs</th>
+              <th>Belopp (SEK)</th>
+              <th>Vikt före &rarr; mål</th>
+              <th>Motivering &amp; Analyshus-stöd</th>
+            </tr>
+          </thead>
+          <tbody id="rebalance-tbody"></tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title">Sektorbalans mot 30 %-regeln</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Sektor</th>
+              <th>Marknadsvärde (SEK)</th>
+              <th>Nuvarande vikt</th>
+              <th>Riktvärde / Maxgräns</th>
+              <th>Status mot 30 %-gräns</th>
+            </tr>
+          </thead>
+          <tbody id="sector-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANEL 7: MODELLPORTFÖLJER & NYHETSFLÖDE -->
+    <section id="panel-models" class="panel">
+      <h2 class="section-title">Analyshusens nordiska modellportföljer (november 2026)</h2>
+      <div class="model-grid" id="model-grid"></div>
+
+      <h2 class="section-title">Senaste finansnyheter om riktkurser och rekommendationer (uppdateras varje timme)</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Datum</th>
+              <th>Källa / Analyshus</th>
+              <th>Rubrik</th>
+              <th>Identifierad aktie / rekommendation</th>
+            </tr>
+          </thead>
+          <tbody id="news-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

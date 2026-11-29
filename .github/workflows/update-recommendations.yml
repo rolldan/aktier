@@ -1,0 +1,66 @@
+name: Uppdatera kurser, säsongsmönster, börsmeddelanden & deploya GitHub Pages
+
+on:
+  schedule:
+    # Körs varje timme (minut 5) dygnet runt
+    - cron: "5 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  actions: read
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-data-sv"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checka ut repository
+        uses: actions/checkout@v4
+
+      - name: Konfigurera Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Hämta kurser, säsongsmönster, börsmeddelanden och finansnyheter
+        run: python scripts/fetch_recommendations.py
+
+      - name: Committa och pusha uppdaterad data/recommendations.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/recommendations.json; then
+            git add data/recommendations.json
+            git commit -m "chore(data): automatisk timvis uppdatering av kurser, börsmeddelanden och nyheter [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "Inga ändringar i data/recommendations.json"
+          fi
+
+      - name: Konfigurera GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Ladda upp Pages-artefakt
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploya till GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
