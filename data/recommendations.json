@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-11-29T10:28:04+01:00",
+    "updated_at": "2026-11-29T19:39:58+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,10 +13,10 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.0448,
-      "DKK": 1.4995,
+      "NOK": 1.0438,
+      "DKK": 1.4981,
       "EUR": 11.22,
-      "USD": 10.26
+      "USD": 10.24
     },
     "rules": {
       "max_single_stock_pct": 15.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-11-29T10:28:04+01:00"
+    "last_rss_check": "2026-11-29T19:39:58+01:00"
   },
   "watchlist": [
     "INVE-B.ST",
@@ -350,7 +350,7 @@
       },
       "prev_close": 417.45,
       "day_change_pct": 1.09,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -573,7 +573,7 @@
       },
       "prev_close": 325.7,
       "day_change_pct": 2.24,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -788,7 +788,7 @@
       },
       "prev_close": 182.8,
       "day_change_pct": 1.75,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -993,7 +993,7 @@
       },
       "prev_close": 1881.5,
       "day_change_pct": 0.03,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1200,7 +1200,7 @@
       },
       "prev_close": 624.1,
       "day_change_pct": 3.04,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1407,7 +1407,7 @@
       },
       "prev_close": 59.9,
       "day_change_pct": 0.17,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1648,7 +1648,7 @@
       },
       "prev_close": 203.8,
       "day_change_pct": 3.24,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1847,7 +1847,7 @@
       },
       "prev_close": 800.0,
       "day_change_pct": 1.05,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2036,7 +2036,7 @@
       },
       "prev_close": 390.8,
       "day_change_pct": 1.25,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2225,7 +2225,7 @@
       },
       "prev_close": 326.5,
       "day_change_pct": 2.57,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2424,7 +2424,7 @@
       },
       "prev_close": 104.5,
       "day_change_pct": 2.3,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2631,7 +2631,7 @@
       },
       "prev_close": 893.0,
       "day_change_pct": 0.27,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2838,7 +2838,7 @@
       },
       "prev_close": 180.25,
       "day_change_pct": 1.0,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3027,7 +3027,7 @@
       },
       "prev_close": 212.9,
       "day_change_pct": 0.7,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3216,7 +3216,7 @@
       },
       "prev_close": 403.9,
       "day_change_pct": 1.54,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3415,7 +3415,7 @@
       },
       "prev_close": 160.25,
       "day_change_pct": 0.87,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3604,7 +3604,7 @@
       },
       "prev_close": 105.5,
       "day_change_pct": 1.33,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3794,7 +3794,7 @@
       },
       "prev_close": 293.7,
       "day_change_pct": 0.14,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4003,7 +4003,7 @@
       },
       "prev_close": 462.6,
       "day_change_pct": 3.59,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4192,7 +4192,7 @@
       },
       "prev_close": 528.4,
       "day_change_pct": 1.44,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4395,7 +4395,7 @@
       },
       "prev_close": 277.25,
       "day_change_pct": 1.21,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4606,7 +4606,7 @@
       },
       "prev_close": 340.3,
       "day_change_pct": 4.7,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4809,7 +4809,7 @@
       },
       "prev_close": 175.5,
       "day_change_pct": 0.85,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5012,7 +5012,7 @@
       },
       "prev_close": 325.7,
       "day_change_pct": 0.21,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5191,7 +5191,7 @@
       },
       "prev_close": 587.5,
       "day_change_pct": -1.53,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5362,7 +5362,7 @@
       },
       "prev_close": 9.46,
       "day_change_pct": 3.59,
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5567,7 +5567,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5772,7 +5772,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5977,7 +5977,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6182,7 +6182,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Jan (-2.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6387,11 +6387,24 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+2.8 %) varit de historiskt starkaste månaderna, medan Nov (-1.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-29 10:28 CET",
+      "price_updated_at": "2026-11-29 19:39 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2026-11-29 19:00",
+      "ticker": "AQUA",
+      "full_ticker": "AQUA.OL",
+      "issuer_name": "Aqualis ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "INNSIDEINFORMASJON",
+      "title": "Aqualis ASA: Fourth quarter trading update",
+      "url": "https://newsweb.oslobors.no/message/687703",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2026-11-28 21:57",
       "ticker": "DEDI",
@@ -6634,21 +6647,8 @@
       "exchange": "Stockholmsbörsen (MFN/Cision)",
       "market": "STOCKHOLM",
       "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Boule Diagnostics – Valberedning inför årsstämma 2027",
-      "url": "https://mfn.se/a/boule-diagnostics/boule-diagnostics-valberedning-infor-arsstamma-2027",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-11-27 16:09",
-      "ticker": "NJOB",
-      "full_ticker": "NJOB.ST",
-      "issuer_name": "Lane Capital Group",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ÅTERKÖP / KAPITAL",
-      "title": "Lane Capital Group AB: Innehavet Virtual Gym har beslutat om företrädesemission om 2,8 Mkr för att lösa skulden till Norrlandsfonden",
-      "url": "https://mfn.se/cis/a/lane-capital-group/lane-capital-group-ab-innehavet-virtual-gym-har-beslutat-om-foretradesemission-om-2-8-mkr-for-att-losa-skulden-till-norrlandsfonden-8e0dd93b",
+      "title": "Boule Diagnostics – Nomination Committee for the Annual General Meeting 2027",
+      "url": "https://mfn.se/a/boule-diagnostics/boule-diagnostics-nomination-committee-for-the-annual-general-meeting-2027",
       "in_portfolio": false,
       "is_candidate": false
     },
