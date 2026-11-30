@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-11-30T21:05:50+01:00",
+    "updated_at": "2026-11-30T22:01:37+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,10 +13,10 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.0461,
-      "DKK": 1.4965,
-      "EUR": 11.2,
-      "USD": 10.29
+      "NOK": 1.0462,
+      "DKK": 1.4973,
+      "EUR": 11.21,
+      "USD": 10.3
     },
     "rules": {
       "max_single_stock_pct": 15.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-11-30T21:05:50+01:00"
+    "last_rss_check": "2026-11-30T22:01:37+01:00"
   },
   "watchlist": [
     "INVE-B.ST",
@@ -350,7 +350,7 @@
       },
       "prev_close": 422.0,
       "day_change_pct": -0.07,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -573,7 +573,7 @@
       },
       "prev_close": 333.0,
       "day_change_pct": -1.11,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -788,7 +788,7 @@
       },
       "prev_close": 186.0,
       "day_change_pct": 2.23,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -993,7 +993,7 @@
       },
       "prev_close": 1882.0,
       "day_change_pct": 0.0,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1200,7 +1200,7 @@
       },
       "prev_close": 643.1,
       "day_change_pct": -0.45,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1407,7 +1407,7 @@
       },
       "prev_close": 60.0,
       "day_change_pct": -2.0,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1648,7 +1648,7 @@
       },
       "prev_close": 210.4,
       "day_change_pct": -1.24,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1847,7 +1847,7 @@
       },
       "prev_close": 808.4,
       "day_change_pct": 3.04,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2036,7 +2036,7 @@
       },
       "prev_close": 395.7,
       "day_change_pct": 0.25,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2225,7 +2225,7 @@
       },
       "prev_close": 334.9,
       "day_change_pct": 0.81,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2424,7 +2424,7 @@
       },
       "prev_close": 106.9,
       "day_change_pct": 1.54,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2631,7 +2631,7 @@
       },
       "prev_close": 895.4,
       "day_change_pct": 0.38,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2838,7 +2838,7 @@
       },
       "prev_close": 182.05,
       "day_change_pct": -0.58,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3027,7 +3027,7 @@
       },
       "prev_close": 214.4,
       "day_change_pct": -0.79,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3216,7 +3216,7 @@
       },
       "prev_close": 410.1,
       "day_change_pct": 0.44,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3415,7 +3415,7 @@
       },
       "prev_close": 161.65,
       "day_change_pct": -0.46,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3604,7 +3604,7 @@
       },
       "prev_close": 106.9,
       "day_change_pct": -0.09,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3794,7 +3794,7 @@
       },
       "prev_close": 294.1,
       "day_change_pct": -1.33,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4003,7 +4003,7 @@
       },
       "prev_close": 479.2,
       "day_change_pct": 2.67,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4192,7 +4192,7 @@
       },
       "prev_close": 536.0,
       "day_change_pct": 1.57,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4395,7 +4395,7 @@
       },
       "prev_close": 280.6,
       "day_change_pct": -0.12,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4606,7 +4606,7 @@
       },
       "prev_close": 356.3,
       "day_change_pct": 2.08,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4809,7 +4809,7 @@
       },
       "prev_close": 177.0,
       "day_change_pct": -2.03,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5012,7 +5012,7 @@
       },
       "prev_close": 326.4,
       "day_change_pct": -0.4,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5191,7 +5191,7 @@
       },
       "prev_close": 578.5,
       "day_change_pct": -0.35,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5362,7 +5362,7 @@
       },
       "prev_close": 9.8,
       "day_change_pct": -1.53,
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5567,7 +5567,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5772,7 +5772,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5977,7 +5977,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6182,7 +6182,7 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6387,11 +6387,102 @@
         ],
         "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+2.8 %) varit de historiskt starkaste månaderna, medan Nov (-1.3 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-11-30 21:05 CET",
+      "price_updated_at": "2026-11-30 22:01 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2026-11-30 22:00",
+      "ticker": "LUMI",
+      "full_ticker": "LUMI.ST",
+      "issuer_name": "Lundin Mining",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Lundin Mining Corporation: Lundin Mining Announces Updated Share Capital and Provides Update on Share Buybacks",
+      "url": "https://mfn.se/cis/a/lundin-mining/lundin-mining-corporation-lundin-mining-announces-updated-share-capital-and-provides-update-on-share-buybacks-cb3c7c3e",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-30 21:53",
+      "ticker": "HASKO",
+      "full_ticker": "",
+      "issuer_name": "Hasko",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Hasko Invest AB (publ)",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-hasko-invest-ab-publ-c5fd89b3",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-30 21:45",
+      "ticker": "PDCFI",
+      "full_ticker": "PDCFI.OL",
+      "issuer_name": "PolarDC Finance NO1 AS",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "HALVÅRSRAPPORT",
+      "title": "Polar - Q3 2026 Interim Report",
+      "url": "https://newsweb.oslobors.no/message/687837",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-30 21:37",
+      "ticker": "LOCH",
+      "full_ticker": "LOCH.OL",
+      "issuer_name": "Loch Duart Plc",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "HALVÅRSRAPPORT",
+      "title": "Loch Duart PLC - Q2 report for financial year ending 31 March 2027",
+      "url": "https://newsweb.oslobors.no/message/687836",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-30 21:30",
+      "ticker": "CRNO-B",
+      "full_ticker": "CRNO-B.ST",
+      "issuer_name": "Cereno Scientific",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Cereno Scientifics valberedning presenterar förslag till styrelse med Joakim Söderström som återvändande styrelseordförande",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientifics-valberedning-presenterar-forslag-till-styrelse-med-joakim-soderstrom-som-atervandande-styrelseordforande",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-30 21:22",
+      "ticker": "TRMED",
+      "full_ticker": "TRMED.OL",
+      "issuer_name": "Thor Medical ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "Correction: Thor Medical ASA - Mandatory Notification of Subscription of Shares by Primary Insiders in Employee Share Purchase Program",
+      "url": "https://newsweb.oslobors.no/message/687835",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-11-30 21:15",
+      "ticker": "TANGI-NSME",
+      "full_ticker": "TANGI-NSME.ST",
+      "issuer_name": "36 Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Kvartalsredogörelse juli – september 2026",
+      "url": "https://mfn.se/a/36-group/kvartalsredogorelse-juli-september-2026",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2026-11-30 21:00",
       "ticker": "INQ",
@@ -6588,19 +6679,6 @@
       "is_candidate": false
     },
     {
-      "published": "2026-11-30 18:41",
-      "ticker": "ZENA",
-      "full_ticker": "ZENA.OL",
-      "issuer_name": "Zenith Energy Ltd",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "HALVÅRSRAPPORT",
-      "title": "Publication of Half-Year Results",
-      "url": "https://newsweb.oslobors.no/message/687822",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
       "published": "2026-11-30 18:40",
       "ticker": "ZENITH ENERG",
       "full_ticker": "",
@@ -6666,19 +6744,6 @@
       "is_candidate": false
     },
     {
-      "published": "2026-11-30 18:27",
-      "ticker": "KIHOL",
-      "full_ticker": "KIHOL.OL",
-      "issuer_name": "Kistos Holdings plc",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Balder Phase VI on stream",
-      "url": "https://newsweb.oslobors.no/message/687821",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
       "published": "2026-11-30 18:10",
       "ticker": "SYNSAM",
       "full_ticker": "SYNSAM.ST",
@@ -6705,19 +6770,6 @@
       "is_candidate": false
     },
     {
-      "published": "2026-11-30 18:09",
-      "ticker": "HUDL",
-      "full_ticker": "HUDL.OL",
-      "issuer_name": "Huddlestock Fintech AS",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
-      "title": "Huddlestock: GIGA Broker enters key testing phase ahead of upcoming launch and reinforces collaboration",
-      "url": "https://newsweb.oslobors.no/message/687820",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
       "published": "2026-11-30 18:02",
       "ticker": "BOOZT",
       "full_ticker": "BOOZT.ST",
@@ -6727,32 +6779,6 @@
       "category": "BÖRSMEDDELANDE (MAR)",
       "title": "Boozt slår rekord under Black Friday och höjer utsikterna för 2026",
       "url": "https://mfn.se/a/boozt/boozt-slar-rekord-under-black-friday-och-hojer-utsikterna-for-2026",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-11-30 18:00",
-      "ticker": "ENEA",
-      "full_ticker": "ENEA.ST",
-      "issuer_name": "Enea",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ÅTERKÖP / KAPITAL",
-      "title": "Återköp av aktier i Enea under perioden 23-27 november 2026",
-      "url": "https://mfn.se/a/enea/aterkop-av-aktier-i-enea-under-perioden-23-27-november-2026",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-11-30 18:00",
-      "ticker": "AZA",
-      "full_ticker": "AZA.ST",
-      "issuer_name": "Avanza Bank Holding AB",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ÅTERKÖP / KAPITAL",
-      "title": "Förändrat antal aktier och röster i Avanza Bank Holding AB (publ)",
-      "url": "https://mfn.se/a/avanza-bank-holding/forandrat-antal-aktier-och-roster-i-avanza-bank-holding-ab-publ-9",
       "in_portfolio": false,
       "is_candidate": false
     },
