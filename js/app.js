@@ -91,8 +91,55 @@ function applyLocalWatchlistIfPresent() {
   }
 }
 
-window.toggleWatchlist = function (ticker) {
-  const t = String(ticker || "").toUpperCase();
+function ensureStockExists(ticker, customName) {
+  if (!appData) return null;
+  if (!Array.isArray(appData.stocks)) appData.stocks = [];
+  const clean = String(ticker || "").trim().toUpperCase();
+  if (!clean) return null;
+  const cat = (window.nordicCatalogMap && window.nordicCatalogMap.get(clean)) || null;
+  let existing = appData.stocks.find((s) => String(s.ticker || "").toUpperCase() === clean);
+  if (existing) {
+    if (customName && existing.name === existing.ticker) {
+      existing.name = customName;
+    } else if (cat && existing.name === existing.ticker && cat.name) {
+      existing.name = cat.name;
+    }
+    if (cat) {
+      if (!existing.price || existing.price <= 0) existing.price = Number(cat.price || 0);
+      if (!existing.prev_close) existing.prev_close = Number(cat.prev_close || existing.price || 0);
+      if (!existing.day_change_pct) existing.day_change_pct = Number(cat.day_change_pct || 0);
+      if (!existing.seasonality && cat.seasonality) existing.seasonality = cat.seasonality;
+      if ((!existing.sector || existing.sector === "Bevakad") && cat.sector) existing.sector = cat.sector;
+    }
+    return existing;
+  }
+  const newStock = {
+    ticker: clean,
+    name: customName || (cat && cat.name) || clean,
+    exchange: (cat && cat.exchange) || (clean.endsWith(".ST") ? "SSE" : clean.endsWith(".OL") ? "OSE" : clean.endsWith(".CO") ? "CSE" : "HEX"),
+    currency: (cat && cat.currency) || (clean.endsWith(".ST") ? "SEK" : clean.endsWith(".OL") ? "NOK" : clean.endsWith(".CO") ? "DKK" : "EUR"),
+    sector: (cat && cat.sector) || "Bevakad",
+    in_portfolio: false,
+    shares: 0,
+    gav: 0,
+    price: Number((cat && cat.price) || 0),
+    prev_close: Number((cat && cat.prev_close) || (cat && cat.price) || 0),
+    day_change_pct: Number((cat && cat.day_change_pct) || 0),
+    seasonality: (cat && cat.seasonality) || null,
+    value_sek: 0,
+    weight_pct: 0,
+    rule_status: "Bevakad",
+    portfolio_action: "BEVAKA",
+    portfolio_rationale: "Tillagd i Bevakningslistan.",
+    recommendations: [],
+  };
+  appData.stocks.push(newStock);
+  return newStock;
+}
+window.ensureStockExists = ensureStockExists;
+
+window.toggleWatchlist = function (ticker, customName) {
+  const t = String(ticker || "").trim().toUpperCase();
   if (!t) return;
   if (!Array.isArray(appData.watchlist)) appData.watchlist = [];
   const idx = appData.watchlist.findIndex((item) => String(item).toUpperCase() === t);
@@ -100,8 +147,10 @@ window.toggleWatchlist = function (ticker) {
     appData.watchlist.splice(idx, 1);
   } else {
     appData.watchlist.push(t);
+    ensureStockExists(t, customName);
   }
   saveWatchlistToLocal();
+  saveLocalOverrides();
   refreshAllViews();
 };
 
@@ -737,7 +786,11 @@ function populateWatchlistSelect() {
 }
 
 function renderWatchlist() {
+  (appData.watchlist || []).forEach((wt) => ensureStockExists(wt));
   populateWatchlistSelect();
+  if (typeof window.enrichWatchlistDropdown === "function") {
+    window.enrichWatchlistDropdown();
+  }
   const searchVal = (document.getElementById("wl-search")?.value || "").trim().toLowerCase();
   const watchedSet = getWatchlistSet();
 
@@ -1666,32 +1719,13 @@ function setupTabsAndListeners() {
       tickerToAdd = `${tickerToAdd}.ST`;
     }
 
-    const existsInStocks = (appData.stocks || []).some((s) => s.ticker.toUpperCase() === tickerToAdd);
-    if (!existsInStocks) {
-      appData.stocks.push({
-        ticker: tickerToAdd,
-        name: typedName || tickerToAdd,
-        exchange: tickerToAdd.endsWith(".ST") ? "SSE" : tickerToAdd.endsWith(".OL") ? "OSE" : "NORDIC",
-        currency: tickerToAdd.endsWith(".ST") ? "SEK" : tickerToAdd.endsWith(".OL") ? "NOK" : "EUR",
-        sector: "Bevakad",
-        in_portfolio: false,
-        shares: 0,
-        gav: 0,
-        price: 0,
-        value_sek: 0,
-        weight_pct: 0,
-        rule_status: "Bevakad",
-        portfolio_action: "BEVAKA",
-        portfolio_rationale: "Tillagd i Bevakningslistan. Kurs och säsongsmönster hämtas vid nästa uppdatering.",
-        recommendations: [],
-      });
-      saveLocalOverrides();
-    }
+    ensureStockExists(tickerToAdd, typedName);
 
     if (!isWatched(tickerToAdd)) {
       appData.watchlist.push(tickerToAdd);
       saveWatchlistToLocal();
     }
+    saveLocalOverrides();
 
     if (selEl) selEl.value = "";
     if (customTickerEl) customTickerEl.value = "";
@@ -1852,8 +1886,13 @@ function refreshAllViews() {
 async function fetchFreshServerData() {
   const resp = await fetch(`data/recommendations.json?t=${Date.now()}`, { cache: "no-store" });
   appData = await resp.json();
+  window.appData = appData;
   applyLocalWatchlistIfPresent();
   applyLocalOverridesIfPresent();
+  (appData.watchlist || []).forEach((wt) => ensureStockExists(wt));
+  if (typeof window.syncNordicCatalogIntoAppData === "function") {
+    window.syncNordicCatalogIntoAppData();
+  }
   recomputePortfolioMetrics();
   populateBrokerDropdown();
   refreshAllViews();
