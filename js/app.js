@@ -1,4 +1,5 @@
 let appData = null;
+let baseServerStocks = [];
 const LOCAL_STORAGE_KEY = "aktier_portfolio_overrides_v1";
 const WATCHLIST_STORAGE_KEY = "aktier_watchlist_v1";
 const GH_TOKEN_KEY = "aktier_github_pat_v1";
@@ -76,6 +77,9 @@ function isWatched(ticker) {
 
 function saveWatchlistToLocal() {
   localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(appData.watchlist || []));
+  if (!window._isApplyingCloudState && typeof window.scheduleCloudPortfolioUpload === "function") {
+    window.scheduleCloudPortfolioUpload();
+  }
 }
 
 function applyLocalWatchlistIfPresent() {
@@ -408,6 +412,9 @@ function saveLocalOverrides() {
   };
   localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(payload));
   showLocalOverrideBanner();
+  if (!window._isApplyingCloudState && typeof window.scheduleCloudPortfolioUpload === "function") {
+    window.scheduleCloudPortfolioUpload();
+  }
 }
 
 function applyLocalOverridesIfPresent() {
@@ -1886,6 +1893,7 @@ function refreshAllViews() {
 async function fetchFreshServerData() {
   const resp = await fetch(`data/recommendations.json?t=${Date.now()}`, { cache: "no-store" });
   appData = await resp.json();
+  baseServerStocks = JSON.parse(JSON.stringify(appData.stocks || []));
   window.appData = appData;
   applyLocalWatchlistIfPresent();
   applyLocalOverridesIfPresent();
@@ -1896,7 +1904,65 @@ async function fetchFreshServerData() {
   recomputePortfolioMetrics();
   populateBrokerDropdown();
   refreshAllViews();
+  if (typeof window.onAppDataReadyForCloudSync === "function") {
+    window.onAppDataReadyForCloudSync();
+  }
 }
+
+window.getCloudPortfolioState = function () {
+  if (!appData) return null;
+  return {
+    site: "aktier",
+    cash: Number(appData.metadata?.cash_sek || 0),
+    watchlist: (appData.watchlist || []).map((t) => String(t).toUpperCase()),
+    positions: (appData.stocks || []).map((s) => ({
+      ticker: s.ticker,
+      name: s.name,
+      exchange: s.exchange,
+      currency: s.currency,
+      sector: s.sector,
+      in_portfolio: Boolean(s.in_portfolio && Number(s.shares) > 0),
+      shares: Number(s.shares || 0),
+      gav: Number(s.gav || 0),
+      price: Number(s.price || 0),
+      prev_close: Number(s.prev_close || s.price || 0),
+      day_change_pct: Number(s.day_change_pct || 0),
+      seasonality: s.seasonality || null,
+      portfolio_action: s.portfolio_action,
+      portfolio_rationale: s.portfolio_rationale,
+    })),
+  };
+};
+
+window.applyCloudPortfolioState = function (cloudRow) {
+  if (!appData || !cloudRow) return;
+  window._isApplyingCloudState = true;
+  try {
+    if (Array.isArray(cloudRow.watchlist)) {
+      appData.watchlist = cloudRow.watchlist.map((t) => String(t).toUpperCase());
+      localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(appData.watchlist));
+    }
+    const ovPayload = {
+      saved_at: cloudRow.updated_at || new Date().toISOString(),
+      cash_sek: typeof cloudRow.cash === "number" ? cloudRow.cash : Number(cloudRow.cash || 0),
+      stocks: Array.isArray(cloudRow.positions) ? cloudRow.positions : [],
+    };
+    localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(ovPayload));
+
+    appData.stocks = JSON.parse(JSON.stringify(baseServerStocks.length ? baseServerStocks : appData.stocks));
+    if (appData.metadata) appData.metadata.cash_sek = ovPayload.cash_sek;
+    applyLocalOverridesIfPresent();
+    (appData.watchlist || []).forEach((wt) => ensureStockExists(wt));
+    if (typeof window.syncNordicCatalogIntoAppData === "function") {
+      window.syncNordicCatalogIntoAppData();
+    }
+    recomputePortfolioMetrics();
+    showLocalOverrideBanner();
+    refreshAllViews();
+  } finally {
+    window._isApplyingCloudState = false;
+  }
+};
 
 async function init() {
   try {
