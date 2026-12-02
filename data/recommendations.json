@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-01T20:05:21+01:00",
+    "updated_at": "2026-12-02T17:03:13+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,10 +13,10 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.0495,
-      "DKK": 1.4959,
+      "NOK": 1.0501,
+      "DKK": 1.4967,
       "EUR": 11.2,
-      "USD": 10.31
+      "USD": 10.32
     },
     "rules": {
       "max_single_stock_pct": 15.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-01T20:05:21+01:00"
+    "last_rss_check": "2026-12-02T17:03:13+01:00"
   },
   "watchlist": [
     "INVE-B.ST",
@@ -148,7 +148,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 414.35,
+      "price": 418.7,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -159,7 +159,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 465.0,
-          "upside_pct": 12.2,
+          "upside_pct": 11.1,
           "date": "2026-10-19",
           "source": "Placera / Finwire (höjd riktkurs efter stark Q3-rapport)"
         },
@@ -167,7 +167,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "KÖP",
           "target": 340.0,
-          "upside_pct": -17.9,
+          "upside_pct": -18.8,
           "date": "2026-10-19",
           "source": "Börskollen"
         },
@@ -175,7 +175,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 460.0,
-          "upside_pct": 11.0,
+          "upside_pct": 9.9,
           "date": "2026-10-20",
           "source": "Placera / Finwire"
         },
@@ -183,7 +183,7 @@
           "broker": "Pareto Securities",
           "rating": "BEHÅLL",
           "target": 455.0,
-          "upside_pct": 9.8,
+          "upside_pct": 8.7,
           "date": "2026-10-19",
           "source": "Pareto Research & EFN"
         },
@@ -191,7 +191,7 @@
           "broker": "SEB",
           "rating": "BEHÅLL",
           "target": 475.0,
-          "upside_pct": 14.6,
+          "upside_pct": 13.4,
           "date": "2026-10-19",
           "source": "EFN / Placera"
         },
@@ -200,7 +200,7 @@
           "rating": "KÖP",
           "target": 468.0,
           "currency": "SEK",
-          "upside_pct": 12.9,
+          "upside_pct": 11.8,
           "date": "2026-11-18",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Stark substanstillväxt i Patricia Industries och Mölnlycke; attraktiv substansrabatt"
@@ -210,14 +210,14 @@
           "rating": "KÖP",
           "target": 460.0,
           "currency": "SEK",
-          "upside_pct": 11.0,
+          "upside_pct": 9.9,
           "date": "2026-11-12",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Kärninnehav på Stockholmsbörsen inför kapitalmarknadsuppdateringen"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -246,7 +246,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+6.4 %)",
+        "best_3m_window": "Okt–Dec (+6.1 %)",
         "weakest_3m_window": "Jul–Sep (+2.2 %)",
         "months": [
           {
@@ -324,7 +324,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.84,
+            "avg_pct": 2.83,
             "median_pct": 2.43,
             "win_rate_pct": 70,
             "count": 10
@@ -332,25 +332,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 0.65,
-            "median_pct": 0.94,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 0.41,
+            "median_pct": -0.4,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.95,
+            "avg_pct": 2.81,
             "median_pct": 3.6,
             "win_rate_pct": 90,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+3.6 %, positiv i 80 % av åren) och Mar (+3.1 %) varit de historiskt starkaste månaderna, medan Apr (-0.4 %) och Jul (-0.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.6 %, positiv i 80 % av åren) och Mar (+3.1 %) varit de historiskt starkaste månaderna, medan Apr (-0.4 %) och Jul (-0.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 421.7,
-      "day_change_pct": -1.74,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 414.35,
+      "day_change_pct": 1.05,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -363,7 +363,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 331.4,
+      "price": 338.4,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -374,7 +374,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 370.0,
-          "upside_pct": 11.6,
+          "upside_pct": 9.3,
           "date": "2026-10-21",
           "source": "Placera / Finwire (upprepar Köp efter Q3)"
         },
@@ -382,7 +382,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 380.0,
-          "upside_pct": 14.7,
+          "upside_pct": 12.3,
           "date": "2026-10-21",
           "source": "DI / Finwire"
         },
@@ -390,7 +390,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 365.0,
-          "upside_pct": 10.1,
+          "upside_pct": 7.9,
           "date": "2026-10-20",
           "source": "Börskollen"
         },
@@ -398,7 +398,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 345.0,
-          "upside_pct": 4.1,
+          "upside_pct": 2.0,
           "date": "2026-10-20",
           "source": "Pareto Research"
         },
@@ -406,7 +406,7 @@
           "broker": "Handelsbanken",
           "rating": "KÖP",
           "target": 375.0,
-          "upside_pct": 13.2,
+          "upside_pct": 10.8,
           "date": "2026-10-22",
           "source": "Placera"
         },
@@ -414,7 +414,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "BEHÅLL",
           "target": 360.0,
-          "upside_pct": 8.6,
+          "upside_pct": 6.4,
           "date": "2026-10-21",
           "source": "Finwire"
         },
@@ -423,7 +423,7 @@
           "rating": "KÖP",
           "target": 372.0,
           "currency": "SEK",
-          "upside_pct": 12.3,
+          "upside_pct": 9.9,
           "date": "2026-11-14",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Hög direktavkastning inkl. extrautdelning och stark orderingång i Nordamerika/Europa"
@@ -433,18 +433,18 @@
           "rating": "KÖP",
           "target": 365.0,
           "currency": "SEK",
-          "upside_pct": 10.1,
+          "upside_pct": 7.9,
           "date": "2026-11-05",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Stabila marginaler i serviceaffären trots konjunktursvängningar"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Dec",
-            "avg_pct": 6.29,
+            "avg_pct": 5.99,
             "win_rate_pct": 80,
             "count": 10
           },
@@ -469,7 +469,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+10.5 %)",
+        "best_3m_window": "Okt–Dec (+10.0 %)",
         "weakest_3m_window": "Feb–Apr (-3.2 %)",
         "months": [
           {
@@ -547,7 +547,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 3.11,
+            "avg_pct": 2.99,
             "median_pct": 4.36,
             "win_rate_pct": 60,
             "count": 10
@@ -555,25 +555,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.06,
-            "median_pct": -0.51,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": 1.02,
+            "median_pct": 0.06,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 6.29,
+            "avg_pct": 5.99,
             "median_pct": 6.03,
             "win_rate_pct": 80,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Dec (+6.3 %, positiv i 80 % av åren) och Jun (+3.9 %) varit de historiskt starkaste månaderna, medan Feb (-2.8 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+10.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+6.0 %, positiv i 80 % av åren) och Jun (+3.9 %) varit de historiskt starkaste månaderna, medan Feb (-2.8 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+10.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 329.3,
-      "day_change_pct": 0.64,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 331.4,
+      "day_change_pct": 2.11,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -586,7 +586,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 192.15,
+      "price": 194.7,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -597,7 +597,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 210.0,
-          "upside_pct": 9.3,
+          "upside_pct": 7.9,
           "date": "2026-10-24",
           "source": "Placera / Finwire"
         },
@@ -605,7 +605,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 205.0,
-          "upside_pct": 6.7,
+          "upside_pct": 5.3,
           "date": "2026-10-24",
           "source": "Börskollen"
         },
@@ -613,7 +613,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 200.0,
-          "upside_pct": 4.1,
+          "upside_pct": 2.7,
           "date": "2026-10-25",
           "source": "Finwire"
         },
@@ -621,7 +621,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 198.0,
-          "upside_pct": 3.0,
+          "upside_pct": 1.7,
           "date": "2026-10-24",
           "source": "Pareto Research"
         },
@@ -629,7 +629,7 @@
           "broker": "Danske Bank",
           "rating": "BEHÅLL",
           "target": 180.0,
-          "upside_pct": -6.3,
+          "upside_pct": -7.6,
           "date": "2026-10-25",
           "source": "Börskollen"
         },
@@ -638,7 +638,7 @@
           "rating": "KÖP",
           "target": 205.0,
           "currency": "SEK",
-          "upside_pct": 6.7,
+          "upside_pct": 5.3,
           "date": "2026-11-16",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Vakuumteknik och kompressorteknik väntas accelerera under 2027"
@@ -648,18 +648,18 @@
           "rating": "BEHÅLL",
           "target": 192.0,
           "currency": "SEK",
-          "upside_pct": -0.1,
+          "upside_pct": -1.4,
           "date": "2026-11-03",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Kvalitetsbolag men premievärderingen begränsar kortsiktig uppsida"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Okt",
-            "avg_pct": 3.2,
+            "avg_pct": 3.43,
             "win_rate_pct": 70,
             "count": 10
           },
@@ -684,7 +684,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+6.7 %)",
+        "best_3m_window": "Okt–Dec (+6.9 %)",
         "weakest_3m_window": "Jul–Sep (+1.5 %)",
         "months": [
           {
@@ -762,33 +762,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 3.2,
-            "median_pct": 0.86,
+            "avg_pct": 3.43,
+            "median_pct": 1.73,
             "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.4,
-            "median_pct": -1.5,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": 1.37,
+            "median_pct": -0.22,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.1,
-            "median_pct": 2.66,
+            "avg_pct": 2.13,
+            "median_pct": 2.82,
             "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Okt (+3.2 %, positiv i 70 % av åren) och Mar (+3.0 %) varit de historiskt starkaste månaderna, medan Sep (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Okt (+3.4 %, positiv i 70 % av åren) och Mar (+3.0 %) varit de historiskt starkaste månaderna, medan Sep (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 190.15,
-      "day_change_pct": 1.05,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 192.15,
+      "day_change_pct": 1.33,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -801,7 +801,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 1901.5,
+      "price": 1931.0,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -812,7 +812,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 2120.0,
-          "upside_pct": 11.5,
+          "upside_pct": 9.8,
           "date": "2026-11-12",
           "source": "Placera / Finwire"
         },
@@ -820,7 +820,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 2150.0,
-          "upside_pct": 13.1,
+          "upside_pct": 11.3,
           "date": "2026-11-12",
           "source": "Börskollen"
         },
@@ -828,7 +828,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 2080.0,
-          "upside_pct": 9.4,
+          "upside_pct": 7.7,
           "date": "2026-11-13",
           "source": "Finwire"
         },
@@ -836,7 +836,7 @@
           "broker": "Danske Bank",
           "rating": "KÖP",
           "target": 2060.0,
-          "upside_pct": 8.3,
+          "upside_pct": 6.7,
           "date": "2026-11-13",
           "source": "Börskollen"
         },
@@ -844,7 +844,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 1660.0,
-          "upside_pct": -12.7,
+          "upside_pct": -14.0,
           "date": "2026-11-12",
           "source": "Pareto Research"
         },
@@ -853,14 +853,14 @@
           "rating": "KÖP",
           "target": 2110.0,
           "currency": "SEK",
-          "upside_pct": 11.0,
+          "upside_pct": 9.3,
           "date": "2026-11-19",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Ledande onkologi-pipeline och tvåsiffrig vinsttillväxt"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Feb",
@@ -878,9 +878,9 @@
         "weakest_months": [
           {
             "name": "Nov",
-            "avg_pct": -1.01,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": -0.8,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "name": "Jun",
@@ -890,7 +890,7 @@
           }
         ],
         "best_3m_window": "Jan–Mar (+10.1 %)",
-        "weakest_3m_window": "Okt–Dec (-0.0 %)",
+        "weakest_3m_window": "Jun–Aug (+0.7 %)",
         "months": [
           {
             "month": 1,
@@ -975,25 +975,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -1.01,
-            "median_pct": -1.09,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": -0.8,
+            "median_pct": -0.06,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.11,
-            "median_pct": -0.77,
-            "win_rate_pct": 50,
+            "avg_pct": 0.79,
+            "median_pct": 0.8,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.5 %, positiv i 70 % av åren) och Mar (+3.4 %) varit de historiskt starkaste månaderna, medan Nov (-1.0 %) och Jun (-0.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+10.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.5 %, positiv i 70 % av åren) och Mar (+3.4 %) varit de historiskt starkaste månaderna, medan Nov (-0.8 %) och Jun (-0.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+10.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 1882.0,
-      "day_change_pct": 1.04,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 1901.5,
+      "day_change_pct": 1.55,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1006,7 +1006,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 639.8,
+      "price": 664.3,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -1017,7 +1017,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 715.0,
-          "upside_pct": 11.8,
+          "upside_pct": 7.6,
           "date": "2026-10-28",
           "source": "Placera / Finwire"
         },
@@ -1025,7 +1025,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 730.0,
-          "upside_pct": 14.1,
+          "upside_pct": 9.9,
           "date": "2026-10-28",
           "source": "Börskollen"
         },
@@ -1033,7 +1033,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 740.0,
-          "upside_pct": 15.7,
+          "upside_pct": 11.4,
           "date": "2026-10-29",
           "source": "Pareto Research"
         },
@@ -1041,7 +1041,7 @@
           "broker": "Danske Bank",
           "rating": "BEHÅLL",
           "target": 245.0,
-          "upside_pct": -61.7,
+          "upside_pct": -63.1,
           "date": "2026-10-29",
           "source": "Finwire"
         },
@@ -1050,7 +1050,7 @@
           "rating": "KÖP",
           "target": 725.0,
           "currency": "SEK",
-          "upside_pct": 13.3,
+          "upside_pct": 9.1,
           "date": "2026-11-24",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Rekordhög orderstock (Dynamics, Surveillance & Giraffe 1X-order från Ukraina)"
@@ -1060,14 +1060,14 @@
           "rating": "BEHÅLL",
           "target": 665.0,
           "currency": "SEK",
-          "upside_pct": 3.9,
+          "upside_pct": 0.1,
           "date": "2026-11-10",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Stark operativ leverans men hög multipel efter kursrusningen"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jan",
@@ -1174,7 +1174,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 0.87,
+            "avg_pct": 0.83,
             "median_pct": -0.87,
             "win_rate_pct": 40,
             "count": 10
@@ -1182,25 +1182,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.7,
-            "median_pct": -0.82,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": 1.53,
+            "median_pct": -0.44,
+            "win_rate_pct": 40,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 4.07,
+            "avg_pct": 3.96,
             "median_pct": 2.18,
             "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jan (+10.1 %, positiv i 70 % av åren) och Mar (+5.0 %) varit de historiskt starkaste månaderna, medan Sep (-2.1 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+18.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+10.1 %, positiv i 70 % av åren) och Mar (+5.0 %) varit de historiskt starkaste månaderna, medan Sep (-2.1 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+18.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 640.2,
-      "day_change_pct": -0.06,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 639.8,
+      "day_change_pct": 3.83,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1213,7 +1213,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 59.0,
+      "price": 59.5,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -1224,7 +1224,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 87.0,
-          "upside_pct": 47.5,
+          "upside_pct": 46.2,
           "date": "2026-11-13",
           "source": "Placera / Finwire & Börskollen (höjd från 83 SEK efter Q3)"
         },
@@ -1232,7 +1232,7 @@
           "broker": "Danske Bank",
           "rating": "KÖP",
           "target": 85.0,
-          "upside_pct": 44.1,
+          "upside_pct": 42.9,
           "date": "2026-08-24",
           "source": "Börskollen"
         },
@@ -1240,7 +1240,7 @@
           "broker": "Nordea",
           "rating": "BEHÅLL",
           "target": 62.0,
-          "upside_pct": 5.1,
+          "upside_pct": 4.2,
           "date": "2026-11-16",
           "source": "Placera / Finwire"
         },
@@ -1248,7 +1248,7 @@
           "broker": "SEB",
           "rating": "BEHÅLL",
           "target": 60.0,
-          "upside_pct": 1.7,
+          "upside_pct": 0.8,
           "date": "2026-05-11",
           "source": "Börskollen"
         },
@@ -1257,7 +1257,7 @@
           "rating": "KÖP",
           "target": 72.0,
           "currency": "SEK",
-          "upside_pct": 22.0,
+          "upside_pct": 21.0,
           "date": "2026-11-20",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Löpande aktieåterköp och starkt kassaflöde från abonnemangsmodellen"
@@ -1267,7 +1267,7 @@
           "rating": "KÖP",
           "target": 74.0,
           "currency": "SEK",
-          "upside_pct": 25.4,
+          "upside_pct": 24.4,
           "date": "2026-11-17",
           "source_url": "https://www.handelsbanken.se/",
           "note": "Låg värdering (P/E ~11x) kombinerat med hög organisk tillväxt i Norden"
@@ -1284,7 +1284,7 @@
           },
           {
             "name": "Okt",
-            "avg_pct": 4.16,
+            "avg_pct": 3.73,
             "win_rate_pct": 60,
             "count": 5
           }
@@ -1303,7 +1303,7 @@
             "count": 5
           }
         ],
-        "best_3m_window": "Okt–Dec (+5.9 %)",
+        "best_3m_window": "Okt–Dec (+5.4 %)",
         "weakest_3m_window": "Jul–Sep (-7.0 %)",
         "months": [
           {
@@ -1381,33 +1381,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 4.16,
-            "median_pct": 7.91,
+            "avg_pct": 3.73,
+            "median_pct": 5.76,
             "win_rate_pct": 60,
             "count": 5
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 0.64,
-            "median_pct": 1.85,
-            "win_rate_pct": 80,
-            "count": 5
+            "avg_pct": 0.59,
+            "median_pct": 1.61,
+            "win_rate_pct": 83,
+            "count": 6
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.06,
-            "median_pct": 1.53,
-            "win_rate_pct": 60,
-            "count": 5
+            "avg_pct": 1.03,
+            "median_pct": 1.19,
+            "win_rate_pct": 67,
+            "count": 6
           }
         ],
-        "summary_sv": "Baserat på 6 års kurshistorik har Apr (+4.4 %, positiv i 60 % av åren) och Okt (+4.2 %) varit de historiskt starkaste månaderna, medan Mar (-4.0 %) och Aug (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 6 års kurshistorik har Apr (+4.4 %, positiv i 60 % av åren) och Okt (+3.7 %) varit de historiskt starkaste månaderna, medan Mar (-4.0 %) och Aug (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+5.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 58.8,
-      "day_change_pct": 0.34,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 59.0,
+      "day_change_pct": 0.85,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1420,7 +1420,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 210.2,
+      "price": 212.4,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -1431,7 +1431,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 350.0,
-          "upside_pct": 66.5,
+          "upside_pct": 64.8,
           "date": "2026-07-01",
           "source": "Börskollen konsensus"
         },
@@ -1439,7 +1439,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 330.0,
-          "upside_pct": 57.0,
+          "upside_pct": 55.4,
           "date": "2026-09-29",
           "source": "Börskollen (höjd från 320 SEK)"
         },
@@ -1447,7 +1447,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 315.0,
-          "upside_pct": 49.9,
+          "upside_pct": 48.3,
           "date": "2026-11-02",
           "source": "Börskollen (efter Q3)"
         },
@@ -1455,7 +1455,7 @@
           "broker": "Danske Bank",
           "rating": "KÖP",
           "target": 300.0,
-          "upside_pct": 42.7,
+          "upside_pct": 41.2,
           "date": "2026-11-03",
           "source": "Börskollen"
         },
@@ -1463,7 +1463,7 @@
           "broker": "SB1 Markets",
           "rating": "KÖP",
           "target": 285.0,
-          "upside_pct": 35.6,
+          "upside_pct": 34.2,
           "date": "2026-11-03",
           "source": "Börskollen"
         },
@@ -1471,7 +1471,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 280.0,
-          "upside_pct": 33.2,
+          "upside_pct": 31.8,
           "date": "2026-11-03",
           "source": "Börskollen & Pareto Research"
         },
@@ -1479,7 +1479,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "BEHÅLL",
           "target": 220.0,
-          "upside_pct": 4.7,
+          "upside_pct": 3.6,
           "date": "2026-11-04",
           "source": "Börskollen"
         },
@@ -1488,7 +1488,7 @@
           "rating": "KÖP",
           "target": 325.0,
           "currency": "SEK",
-          "upside_pct": 54.6,
+          "upside_pct": 53.0,
           "date": "2026-11-18",
           "source_url": "https://www.redeye.se/",
           "note": "Base Case 325 kr – starka NATO- och försvarsorder på kommunikationssystem"
@@ -1498,7 +1498,7 @@
           "rating": "KÖP",
           "target": 300.0,
           "currency": "SEK",
-          "upside_pct": 42.7,
+          "upside_pct": 41.2,
           "date": "2026-11-12",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Hög bruttomarginal (>60 %) och växande orderbok inför 2027"
@@ -1508,14 +1508,14 @@
           "rating": "KÖP",
           "target": 295.0,
           "currency": "SEK",
-          "upside_pct": 40.3,
+          "upside_pct": 38.9,
           "date": "2026-11-08",
           "source_url": "https://www.handelsbanken.se/",
           "note": "Strukturell tillväxtvinnare inom militär taktisk kommunikation"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jan",
@@ -1544,7 +1544,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Nov–Jan (+16.2 %)",
+        "best_3m_window": "Nov–Jan (+15.2 %)",
         "weakest_3m_window": "Maj–Jul (-6.9 %)",
         "months": [
           {
@@ -1622,7 +1622,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.02,
+            "avg_pct": 0.9,
             "median_pct": 0.25,
             "win_rate_pct": 60,
             "count": 10
@@ -1630,25 +1630,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 5.52,
-            "median_pct": 1.9,
-            "win_rate_pct": 78,
-            "count": 9
+            "avg_pct": 5.08,
+            "median_pct": 1.53,
+            "win_rate_pct": 80,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.9,
-            "median_pct": 2.55,
+            "avg_pct": 2.37,
+            "median_pct": 1.31,
             "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jan (+7.8 %, positiv i 70 % av åren) och Apr (+5.8 %) varit de historiskt starkaste månaderna, medan Maj (-5.0 %) och Jul (-2.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+16.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+7.8 %, positiv i 70 % av åren) och Apr (+5.8 %) varit de historiskt starkaste månaderna, medan Maj (-5.0 %) och Jul (-2.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+15.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 207.8,
-      "day_change_pct": 1.15,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 210.2,
+      "day_change_pct": 1.05,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1661,7 +1661,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 846.2,
+      "price": 857.8,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -1672,7 +1672,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 860.0,
-          "upside_pct": 1.6,
+          "upside_pct": 0.3,
           "date": "2026-10-18",
           "source": "Placera / Finwire"
         },
@@ -1680,7 +1680,7 @@
           "broker": "SEB",
           "rating": "BEHÅLL",
           "target": 875.0,
-          "upside_pct": 3.4,
+          "upside_pct": 2.0,
           "date": "2026-10-18",
           "source": "Börskollen"
         },
@@ -1688,7 +1688,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 815.0,
-          "upside_pct": -3.7,
+          "upside_pct": -5.0,
           "date": "2026-10-19",
           "source": "Finwire"
         },
@@ -1697,7 +1697,7 @@
           "rating": "KÖP",
           "target": 870.0,
           "currency": "SEK",
-          "upside_pct": 2.8,
+          "upside_pct": 1.4,
           "date": "2026-11-15",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Elektrifiering och datacenter-investeringar driver marginalexpansion"
@@ -1707,14 +1707,14 @@
           "rating": "KÖP",
           "target": 880.0,
           "currency": "SEK",
-          "upside_pct": 4.0,
+          "upside_pct": 2.6,
           "date": "2026-11-04",
           "source_url": "https://paretosec.se/",
           "note": "Löpande aktieåterköp och stark balansräkning"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -1723,9 +1723,9 @@
             "count": 10
           },
           {
-            "name": "Dec",
-            "avg_pct": 3.58,
-            "win_rate_pct": 60,
+            "name": "Okt",
+            "avg_pct": 3.25,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
@@ -1744,7 +1744,7 @@
           }
         ],
         "best_3m_window": "Mar–Maj (+10.6 %)",
-        "weakest_3m_window": "Jul–Sep (+0.1 %)",
+        "weakest_3m_window": "Dec–Feb (-0.5 %)",
         "months": [
           {
             "month": 1,
@@ -1821,7 +1821,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.96,
+            "avg_pct": 3.25,
             "median_pct": 4.07,
             "win_rate_pct": 70,
             "count": 10
@@ -1829,25 +1829,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.71,
-            "median_pct": 1.33,
-            "win_rate_pct": 67,
-            "count": 9
+            "avg_pct": 1.7,
+            "median_pct": 1.46,
+            "win_rate_pct": 70,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.58,
-            "median_pct": 1.46,
+            "avg_pct": 2.89,
+            "median_pct": 1.15,
             "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+6.1 %, positiv i 80 % av åren) och Dec (+3.6 %) varit de historiskt starkaste månaderna, medan Feb (-3.1 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+10.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+6.1 %, positiv i 80 % av åren) och Okt (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-3.1 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+10.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 833.0,
-      "day_change_pct": 1.58,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 846.2,
+      "day_change_pct": 1.37,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1860,7 +1860,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 398.5,
+      "price": 402.8,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -1871,7 +1871,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 435.0,
-          "upside_pct": 9.2,
+          "upside_pct": 8.0,
           "date": "2026-10-23",
           "source": "Placera / Finwire"
         },
@@ -1879,7 +1879,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 440.0,
-          "upside_pct": 10.4,
+          "upside_pct": 9.2,
           "date": "2026-10-23",
           "source": "Börskollen"
         },
@@ -1887,7 +1887,7 @@
           "broker": "Handelsbanken",
           "rating": "KÖP",
           "target": 405.0,
-          "upside_pct": 1.6,
+          "upside_pct": 0.5,
           "date": "2026-10-24",
           "source": "Placera"
         },
@@ -1896,14 +1896,14 @@
           "rating": "KÖP",
           "target": 438.0,
           "currency": "SEK",
-          "upside_pct": 9.9,
+          "upside_pct": 8.7,
           "date": "2026-11-17",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Förvärvet av Rometal i Brasilien och stark elektromekanisk tillväxt i USA"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jan",
@@ -1932,7 +1932,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Nov–Jan (+4.8 %)",
+        "best_3m_window": "Nov–Jan (+5.2 %)",
         "weakest_3m_window": "Feb–Apr (-0.7 %)",
         "months": [
           {
@@ -2010,33 +2010,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.71,
-            "median_pct": 0.63,
+            "avg_pct": 1.73,
+            "median_pct": 0.76,
             "win_rate_pct": 60,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.24,
-            "median_pct": -0.78,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": -0.17,
+            "median_pct": -0.35,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.83,
+            "avg_pct": 2.14,
             "median_pct": 2.34,
-            "win_rate_pct": 70,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jan (+3.2 %, positiv i 70 % av åren) och Jun (+2.9 %) varit de historiskt starkaste månaderna, medan Mar (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+4.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+3.2 %, positiv i 70 % av åren) och Jun (+2.9 %) varit de historiskt starkaste månaderna, medan Mar (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+5.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 396.7,
-      "day_change_pct": 0.45,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 398.5,
+      "day_change_pct": 1.08,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2049,7 +2049,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 341.5,
+      "price": 342.8,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -2060,7 +2060,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 375.0,
-          "upside_pct": 9.8,
+          "upside_pct": 9.4,
           "date": "2026-10-21",
           "source": "Placera / Finwire"
         },
@@ -2068,7 +2068,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 380.0,
-          "upside_pct": 11.3,
+          "upside_pct": 10.9,
           "date": "2026-10-21",
           "source": "Börskollen"
         },
@@ -2076,7 +2076,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 255.0,
-          "upside_pct": -25.3,
+          "upside_pct": -25.6,
           "date": "2026-10-22",
           "source": "Pareto Research"
         },
@@ -2085,26 +2085,26 @@
           "rating": "KÖP",
           "target": 378.0,
           "currency": "SEK",
-          "upside_pct": 10.7,
+          "upside_pct": 10.3,
           "date": "2026-11-19",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Stark gruvkonjunktur och nya förvärv inom slitdelar i Brasilien"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Dec",
-            "avg_pct": 7.09,
+            "avg_pct": 6.66,
             "win_rate_pct": 80,
             "count": 10
           },
           {
             "name": "Nov",
-            "avg_pct": 2.61,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 2.46,
+            "win_rate_pct": 60,
+            "count": 10
           }
         ],
         "weakest_months": [
@@ -2121,7 +2121,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+11.9 %)",
+        "best_3m_window": "Okt–Dec (+11.4 %)",
         "weakest_3m_window": "Feb–Apr (-2.4 %)",
         "months": [
           {
@@ -2199,7 +2199,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.24,
+            "avg_pct": 2.31,
             "median_pct": 0.53,
             "win_rate_pct": 50,
             "count": 10
@@ -2207,25 +2207,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.61,
-            "median_pct": 4.65,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 2.46,
+            "median_pct": 2.9,
+            "win_rate_pct": 60,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 7.09,
-            "median_pct": 6.34,
+            "avg_pct": 6.66,
+            "median_pct": 5.85,
             "win_rate_pct": 80,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Dec (+7.1 %, positiv i 80 % av åren) och Nov (+2.6 %) varit de historiskt starkaste månaderna, medan Feb (-1.8 %) och Apr (-0.7 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+11.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+6.7 %, positiv i 80 % av åren) och Nov (+2.5 %) varit de historiskt starkaste månaderna, medan Feb (-1.8 %) och Apr (-0.7 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+11.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 337.6,
-      "day_change_pct": 1.16,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 341.5,
+      "day_change_pct": 0.38,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2238,7 +2238,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 106.55,
+      "price": 109.25,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -2249,7 +2249,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 135.0,
-          "upside_pct": 26.7,
+          "upside_pct": 23.6,
           "date": "2026-10-28",
           "source": "Placera / Finwire"
         },
@@ -2257,7 +2257,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 130.0,
-          "upside_pct": 22.0,
+          "upside_pct": 19.0,
           "date": "2026-10-28",
           "source": "Börskollen"
         },
@@ -2265,7 +2265,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "BEHÅLL",
           "target": 115.0,
-          "upside_pct": 7.9,
+          "upside_pct": 5.3,
           "date": "2026-10-29",
           "source": "Finwire"
         },
@@ -2274,7 +2274,7 @@
           "rating": "KÖP",
           "target": 126.0,
           "currency": "SEK",
-          "upside_pct": 18.3,
+          "upside_pct": 15.3,
           "date": "2026-11-20",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Slutfört förvärv av Waygate Technologies stärker industrimätning och kassaflöde"
@@ -2284,18 +2284,18 @@
           "rating": "KÖP",
           "target": 130.0,
           "currency": "SEK",
-          "upside_pct": 22.0,
+          "upside_pct": 19.0,
           "date": "2026-11-11",
           "source_url": "https://www.redeye.se/",
           "note": "Återkommande mjukvaruintäkter motiverar högre multipel"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Dec",
-            "avg_pct": 3.11,
+            "avg_pct": 2.74,
             "win_rate_pct": 60,
             "count": 10
           },
@@ -2320,7 +2320,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+7.6 %)",
+        "best_3m_window": "Okt–Dec (+7.0 %)",
         "weakest_3m_window": "Feb–Apr (-2.3 %)",
         "months": [
           {
@@ -2398,33 +2398,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.11,
-            "median_pct": -0.75,
+            "avg_pct": 2.26,
+            "median_pct": -0.0,
             "win_rate_pct": 50,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.38,
-            "median_pct": -0.07,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": 1.96,
+            "median_pct": -0.44,
+            "win_rate_pct": 40,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.11,
-            "median_pct": 3.17,
+            "avg_pct": 2.74,
+            "median_pct": 1.29,
             "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Dec (+3.1 %, positiv i 60 % av åren) och Maj (+2.6 %) varit de historiskt starkaste månaderna, medan Apr (-2.2 %) och Feb (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+2.7 %, positiv i 60 % av åren) och Maj (+2.6 %) varit de historiskt starkaste månaderna, medan Apr (-2.2 %) och Feb (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 108.55,
-      "day_change_pct": -1.84,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 106.55,
+      "day_change_pct": 2.53,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2437,7 +2437,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 881.2,
+      "price": 872.4,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -2448,7 +2448,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 1450.0,
-          "upside_pct": 64.5,
+          "upside_pct": 66.2,
           "date": "2026-10-24",
           "source": "Placera / Finwire"
         },
@@ -2456,7 +2456,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 1400.0,
-          "upside_pct": 58.9,
+          "upside_pct": 60.5,
           "date": "2026-10-24",
           "source": "Börskollen"
         },
@@ -2464,7 +2464,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 1380.0,
-          "upside_pct": 56.6,
+          "upside_pct": 58.2,
           "date": "2026-10-25",
           "source": "Pareto Research"
         },
@@ -2472,7 +2472,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "KÖP",
           "target": 1320.0,
-          "upside_pct": 49.8,
+          "upside_pct": 51.3,
           "date": "2026-10-25",
           "source": "Finwire"
         },
@@ -2481,7 +2481,7 @@
           "rating": "KÖP",
           "target": 1180.0,
           "currency": "SEK",
-          "upside_pct": 33.9,
+          "upside_pct": 35.3,
           "date": "2026-11-18",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Omfattande aktieåterköp och marknadsledande position inom Live Casino"
@@ -2491,14 +2491,14 @@
           "rating": "KÖP",
           "target": 1240.0,
           "currency": "SEK",
-          "upside_pct": 40.7,
+          "upside_pct": 42.1,
           "date": "2026-11-14",
           "source_url": "https://www.redeye.se/",
           "note": "Rekordlågt P/E-tal i förhållande till kassaflöde och EBITDA-marginal"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -2605,7 +2605,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": -2.19,
+            "avg_pct": -2.15,
             "median_pct": 2.43,
             "win_rate_pct": 60,
             "count": 10
@@ -2613,25 +2613,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 5.79,
-            "median_pct": 4.97,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 5.02,
+            "median_pct": 1.51,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.06,
-            "median_pct": 3.54,
-            "win_rate_pct": 70,
+            "avg_pct": 1.13,
+            "median_pct": 0.91,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+13.2 %, positiv i 70 % av åren) och Jun (+9.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.0 %) och Jul (-2.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+22.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+13.2 %, positiv i 70 % av åren) och Jun (+9.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.0 %) och Jul (-2.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+22.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 898.8,
-      "day_change_pct": -1.96,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 881.2,
+      "day_change_pct": -1.0,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2644,7 +2644,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 183.1,
+      "price": 184.35,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -2655,7 +2655,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 205.0,
-          "upside_pct": 12.0,
+          "upside_pct": 11.2,
           "date": "2026-10-20",
           "source": "Placera / Finwire"
         },
@@ -2663,7 +2663,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 210.0,
-          "upside_pct": 14.7,
+          "upside_pct": 13.9,
           "date": "2026-10-20",
           "source": "Börskollen"
         },
@@ -2671,7 +2671,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "KÖP",
           "target": 148.0,
-          "upside_pct": -19.2,
+          "upside_pct": -19.7,
           "date": "2026-10-21",
           "source": "Finwire"
         },
@@ -2679,7 +2679,7 @@
           "broker": "Danske Bank",
           "rating": "KÖP",
           "target": 208.0,
-          "upside_pct": 13.6,
+          "upside_pct": 12.8,
           "date": "2026-10-21",
           "source": "Börskollen"
         },
@@ -2688,7 +2688,7 @@
           "rating": "KÖP",
           "target": 204.0,
           "currency": "SEK",
-          "upside_pct": 11.4,
+          "upside_pct": 10.7,
           "date": "2026-11-24",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Hög ROE (>15 %) och fortsatt stark utdelningskapacitet trots höjt P2R-krav"
@@ -2698,14 +2698,14 @@
           "rating": "KÖP",
           "target": 200.0,
           "currency": "SEK",
-          "upside_pct": 9.2,
+          "upside_pct": 8.5,
           "date": "2026-11-20",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Stabil intjäning och attraktiv direktavkastning"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -2715,7 +2715,7 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 3.38,
+            "avg_pct": 3.02,
             "win_rate_pct": 70,
             "count": 10
           }
@@ -2734,7 +2734,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Nov–Jan (+6.8 %)",
+        "best_3m_window": "Jun–Aug (+6.5 %)",
         "weakest_3m_window": "Feb–Apr (-4.4 %)",
         "months": [
           {
@@ -2812,7 +2812,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.59,
+            "avg_pct": 1.53,
             "median_pct": 1.73,
             "win_rate_pct": 60,
             "count": 10
@@ -2821,24 +2821,24 @@
             "month": 11,
             "name": "Nov",
             "avg_pct": 1.11,
-            "median_pct": 1.99,
-            "win_rate_pct": 67,
-            "count": 9
+            "median_pct": 1.61,
+            "win_rate_pct": 70,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.38,
-            "median_pct": 1.89,
+            "avg_pct": 3.02,
+            "median_pct": 0.82,
             "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+5.0 %, positiv i 100 % av åren) och Dec (+3.4 %) varit de historiskt starkaste månaderna, medan Feb (-8.6 %) och Sep (-2.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+6.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+5.0 %, positiv i 100 % av åren) och Dec (+3.0 %) varit de historiskt starkaste månaderna, medan Feb (-8.6 %) och Sep (-2.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+6.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 181.0,
-      "day_change_pct": 1.16,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 183.1,
+      "day_change_pct": 0.68,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2851,7 +2851,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 213.6,
+      "price": 211.9,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -2862,7 +2862,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 232.0,
-          "upside_pct": 8.6,
+          "upside_pct": 9.5,
           "date": "2026-10-24",
           "source": "Placera / Finwire"
         },
@@ -2870,7 +2870,7 @@
           "broker": "Nordea",
           "rating": "BEHÅLL",
           "target": 228.0,
-          "upside_pct": 6.7,
+          "upside_pct": 7.6,
           "date": "2026-10-24",
           "source": "Börskollen"
         },
@@ -2878,7 +2878,7 @@
           "broker": "Handelsbanken",
           "rating": "KÖP",
           "target": 218.0,
-          "upside_pct": 2.1,
+          "upside_pct": 2.9,
           "date": "2026-10-25",
           "source": "Placera"
         },
@@ -2887,14 +2887,14 @@
           "rating": "KÖP",
           "target": 230.0,
           "currency": "SEK",
-          "upside_pct": 7.7,
+          "upside_pct": 8.5,
           "date": "2026-11-15",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Gynnas av ökad företagsaktivitet och M&A i Norden"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -2903,8 +2903,8 @@
             "count": 10
           },
           {
-            "name": "Dec",
-            "avg_pct": 4.11,
+            "name": "Mar",
+            "avg_pct": 3.97,
             "win_rate_pct": 80,
             "count": 10
           }
@@ -3001,7 +3001,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.44,
+            "avg_pct": 1.36,
             "median_pct": 1.44,
             "win_rate_pct": 70,
             "count": 10
@@ -3009,25 +3009,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.33,
-            "median_pct": -0.03,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": -0.26,
+            "median_pct": 0.07,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 4.11,
+            "avg_pct": 3.74,
             "median_pct": 4.42,
-            "win_rate_pct": 80,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+6.8 %, positiv i 100 % av åren) och Dec (+4.1 %) varit de historiskt starkaste månaderna, medan Feb (-8.6 %) och Sep (-1.3 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+6.8 %, positiv i 100 % av åren) och Mar (+4.0 %) varit de historiskt starkaste månaderna, medan Feb (-8.6 %) och Sep (-1.3 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 212.7,
-      "day_change_pct": 0.42,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 213.6,
+      "day_change_pct": -0.8,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3040,7 +3040,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 412.7,
+      "price": 411.8,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -3051,7 +3051,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 455.0,
-          "upside_pct": 10.2,
+          "upside_pct": 10.5,
           "date": "2026-10-23",
           "source": "Placera / Finwire"
         },
@@ -3059,7 +3059,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 450.0,
-          "upside_pct": 9.0,
+          "upside_pct": 9.3,
           "date": "2026-10-23",
           "source": "Börskollen"
         },
@@ -3067,7 +3067,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "BEHÅLL",
           "target": 230.0,
-          "upside_pct": -44.3,
+          "upside_pct": -44.1,
           "date": "2026-10-24",
           "source": "Finwire"
         },
@@ -3076,14 +3076,14 @@
           "rating": "KÖP",
           "target": 448.0,
           "currency": "SEK",
-          "upside_pct": 8.6,
+          "upside_pct": 8.8,
           "date": "2026-11-09",
           "source_url": "https://danskebank.se/",
           "note": "Attraktiv värdering bland nordiska storbanker"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -3093,8 +3093,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 5.76,
-            "win_rate_pct": 90,
+            "avg_pct": 5.71,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
@@ -3190,7 +3190,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.67,
+            "avg_pct": 1.72,
             "median_pct": 2.69,
             "win_rate_pct": 60,
             "count": 10
@@ -3198,25 +3198,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.84,
-            "median_pct": 2.1,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 1.67,
+            "median_pct": 1.15,
+            "win_rate_pct": 60,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 5.76,
+            "avg_pct": 5.71,
             "median_pct": 5.49,
-            "win_rate_pct": 90,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+5.9 %, positiv i 90 % av åren) och Dec (+5.8 %) varit de historiskt starkaste månaderna, medan Feb (-11.5 %) och Jan (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+10.3 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.9 %, positiv i 90 % av åren) och Dec (+5.7 %) varit de historiskt starkaste månaderna, medan Feb (-11.5 %) och Jan (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+10.3 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 411.9,
-      "day_change_pct": 0.19,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 412.7,
+      "day_change_pct": -0.22,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3229,7 +3229,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 160.65,
+      "price": 160.05,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -3240,7 +3240,7 @@
           "broker": "DNB Carnegie",
           "rating": "BEHÅLL",
           "target": 160.0,
-          "upside_pct": -0.4,
+          "upside_pct": -0.0,
           "date": "2026-10-23",
           "source": "Placera / Finwire"
         },
@@ -3248,7 +3248,7 @@
           "broker": "SEB",
           "rating": "BEHÅLL",
           "target": 164.0,
-          "upside_pct": 2.1,
+          "upside_pct": 2.5,
           "date": "2026-10-23",
           "source": "Börskollen"
         },
@@ -3256,7 +3256,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 148.0,
-          "upside_pct": -7.9,
+          "upside_pct": -7.5,
           "date": "2026-10-24",
           "source": "Finwire"
         },
@@ -3265,7 +3265,7 @@
           "rating": "BEHÅLL",
           "target": 162.0,
           "currency": "SEK",
-          "upside_pct": 0.8,
+          "upside_pct": 1.2,
           "date": "2026-11-13",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Hög direktavkastning men lägre vinsttillväxt än sektorkollegorna"
@@ -3275,14 +3275,14 @@
           "rating": "BEHÅLL",
           "target": 158.0,
           "currency": "SEK",
-          "upside_pct": -1.6,
+          "upside_pct": -1.3,
           "date": "2026-11-06",
           "source_url": "https://www.abgsc.com/",
           "note": "God kreditkvalitet men begränsad kursuppsida"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -3292,7 +3292,7 @@
           },
           {
             "name": "Okt",
-            "avg_pct": 3.03,
+            "avg_pct": 2.99,
             "win_rate_pct": 70,
             "count": 10
           }
@@ -3311,7 +3311,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+6.5 %)",
+        "best_3m_window": "Okt–Dec (+6.0 %)",
         "weakest_3m_window": "Feb–Apr (-7.7 %)",
         "months": [
           {
@@ -3389,7 +3389,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 3.03,
+            "avg_pct": 2.99,
             "median_pct": 2.68,
             "win_rate_pct": 70,
             "count": 10
@@ -3397,25 +3397,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.47,
-            "median_pct": 0.62,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 1.31,
+            "median_pct": 0.23,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.0,
-            "median_pct": 2.51,
-            "win_rate_pct": 80,
+            "avg_pct": 1.65,
+            "median_pct": 1.82,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+3.7 %, positiv i 80 % av åren) och Okt (+3.0 %) varit de historiskt starkaste månaderna, medan Feb (-9.2 %) och Apr (-2.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.7 %, positiv i 80 % av åren) och Okt (+3.0 %) varit de historiskt starkaste månaderna, medan Feb (-9.2 %) och Apr (-2.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 160.9,
-      "day_change_pct": -0.16,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 160.65,
+      "day_change_pct": -0.37,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3428,7 +3428,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 105.4,
+      "price": 106.35,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -3439,7 +3439,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 108.0,
-          "upside_pct": 2.5,
+          "upside_pct": 1.6,
           "date": "2026-10-16",
           "source": "Placera / Finwire"
         },
@@ -3447,7 +3447,7 @@
           "broker": "SEB",
           "rating": "BEHÅLL",
           "target": 110.0,
-          "upside_pct": 4.4,
+          "upside_pct": 3.4,
           "date": "2026-10-16",
           "source": "Börskollen"
         },
@@ -3455,7 +3455,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "SÄLJ",
           "target": 78.0,
-          "upside_pct": -26.0,
+          "upside_pct": -26.7,
           "date": "2026-10-17",
           "source": "Finwire"
         },
@@ -3464,14 +3464,14 @@
           "rating": "BEHÅLL",
           "target": 112.0,
           "currency": "SEK",
-          "upside_pct": 6.3,
+          "upside_pct": 5.3,
           "date": "2026-11-12",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Stark Nordamerika-marginal men dämpad 5G-marknad globalt"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Sep",
@@ -3500,7 +3500,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Sep–Nov (+8.5 %)",
+        "best_3m_window": "Sep–Nov (+8.1 %)",
         "weakest_3m_window": "Jun–Aug (-3.7 %)",
         "months": [
           {
@@ -3578,7 +3578,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 0.27,
+            "avg_pct": 0.26,
             "median_pct": -0.22,
             "win_rate_pct": 40,
             "count": 10
@@ -3586,25 +3586,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.98,
-            "median_pct": 1.35,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 1.65,
+            "median_pct": 0.41,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.04,
-            "median_pct": -2.16,
-            "win_rate_pct": 40,
+            "avg_pct": 0.47,
+            "median_pct": 0.02,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Sep (+6.2 %, positiv i 70 % av åren) och Mar (+2.7 %) varit de historiskt starkaste månaderna, medan Jun (-3.0 %) och Aug (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Sep (+6.2 %, positiv i 70 % av åren) och Mar (+2.7 %) varit de historiskt starkaste månaderna, medan Jun (-3.0 %) och Aug (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+8.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 106.8,
-      "day_change_pct": -1.31,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 105.4,
+      "day_change_pct": 0.9,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3617,7 +3617,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 288.7,
+      "price": 291.4,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -3628,7 +3628,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 340.0,
-          "upside_pct": 17.8,
+          "upside_pct": 16.7,
           "date": "2026-11-27",
           "source": "Placera / Finwire",
           "note": "DNB Carnegie höjer Essity till KÖP (DI 27 nov 2026) – attraktiv värdering och återköp"
@@ -3637,7 +3637,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 335.0,
-          "upside_pct": 16.0,
+          "upside_pct": 15.0,
           "date": "2026-10-25",
           "source": "Börskollen"
         },
@@ -3645,7 +3645,7 @@
           "broker": "Handelsbanken",
           "rating": "KÖP",
           "target": 345.0,
-          "upside_pct": 19.5,
+          "upside_pct": 18.4,
           "date": "2026-10-26",
           "source": "Placera"
         },
@@ -3654,7 +3654,7 @@
           "rating": "KÖP",
           "target": 335.0,
           "currency": "SEK",
-          "upside_pct": 16.0,
+          "upside_pct": 15.0,
           "date": "2026-11-23",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Löpande aktieåterköp, stark balansräkning och defensiva kassaflöden"
@@ -3671,7 +3671,7 @@
           },
           {
             "name": "Okt",
-            "avg_pct": 3.56,
+            "avg_pct": 3.42,
             "win_rate_pct": 70,
             "count": 10
           }
@@ -3690,7 +3690,7 @@
             "count": 9
           }
         ],
-        "best_3m_window": "Sep–Nov (+4.7 %)",
+        "best_3m_window": "Sep–Nov (+4.6 %)",
         "weakest_3m_window": "Jun–Aug (-4.0 %)",
         "months": [
           {
@@ -3768,33 +3768,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 3.56,
-            "median_pct": 3.52,
+            "avg_pct": 3.42,
+            "median_pct": 3.43,
             "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.96,
-            "median_pct": -1.5,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": -0.92,
+            "median_pct": -1.01,
+            "win_rate_pct": 40,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -0.08,
-            "median_pct": -0.22,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": 0.02,
+            "median_pct": 0.36,
+            "win_rate_pct": 50,
+            "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.8 %, positiv i 78 % av åren) och Okt (+3.6 %) varit de historiskt starkaste månaderna, medan Aug (-3.6 %) och Jun (-1.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+4.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.8 %, positiv i 78 % av åren) och Okt (+3.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.6 %) och Jun (-1.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+4.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 290.2,
-      "day_change_pct": -0.52,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 288.7,
+      "day_change_pct": 0.94,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3807,7 +3807,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 494.4,
+      "price": 505.0,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -3818,7 +3818,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 535.0,
-          "upside_pct": 8.2,
+          "upside_pct": 5.9,
           "date": "2026-10-22",
           "source": "Placera / Finwire"
         },
@@ -3826,7 +3826,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 530.0,
-          "upside_pct": 7.2,
+          "upside_pct": 5.0,
           "date": "2026-10-22",
           "source": "Pareto Research"
         },
@@ -3834,7 +3834,7 @@
           "broker": "SEB",
           "rating": "BEHÅLL",
           "target": 525.0,
-          "upside_pct": 6.2,
+          "upside_pct": 4.0,
           "date": "2026-10-23",
           "source": "Börskollen"
         },
@@ -3843,7 +3843,7 @@
           "rating": "KÖP",
           "target": 530.0,
           "currency": "SEK",
-          "upside_pct": 7.2,
+          "upside_pct": 5.0,
           "date": "2026-11-24",
           "source_url": "https://www.efn.se/",
           "note": "ABG: Köpläge i Boliden efter rekylen – stark exponering mot koppar och zink"
@@ -3853,7 +3853,7 @@
           "rating": "BEHÅLL",
           "target": 505.0,
           "currency": "SEK",
-          "upside_pct": 2.1,
+          "upside_pct": 0.0,
           "date": "2026-11-16",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Bra långsiktig metallportfölj men höga investeringar på kort sikt"
@@ -3863,14 +3863,14 @@
           "rating": "BEHÅLL",
           "target": 485.0,
           "currency": "SEK",
-          "upside_pct": -1.9,
+          "upside_pct": -4.0,
           "date": "2026-11-10",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Avvaktande hållning kring kapitalbehov vid gruvförvärv"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jan",
@@ -3880,7 +3880,7 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 5.66,
+            "avg_pct": 5.15,
             "win_rate_pct": 70,
             "count": 10
           }
@@ -3899,7 +3899,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Nov–Jan (+15.4 %)",
+        "best_3m_window": "Nov–Jan (+14.5 %)",
         "weakest_3m_window": "Apr–Jun (-6.0 %)",
         "months": [
           {
@@ -3977,33 +3977,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.54,
-            "median_pct": -1.84,
+            "avg_pct": 2.8,
+            "median_pct": -1.61,
             "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 3.82,
-            "median_pct": 0.86,
-            "win_rate_pct": 67,
-            "count": 9
+            "avg_pct": 3.49,
+            "median_pct": 0.74,
+            "win_rate_pct": 70,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 5.66,
-            "median_pct": 6.97,
+            "avg_pct": 5.15,
+            "median_pct": 4.43,
             "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jan (+5.9 %, positiv i 70 % av åren) och Dec (+5.7 %) varit de historiskt starkaste månaderna, medan Maj (-3.8 %) och Feb (-3.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+15.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+5.9 %, positiv i 70 % av åren) och Dec (+5.2 %) varit de historiskt starkaste månaderna, medan Maj (-3.8 %) och Feb (-3.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+14.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 492.0,
-      "day_change_pct": 0.49,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 494.4,
+      "day_change_pct": 2.14,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4016,7 +4016,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 556.2,
+      "price": 558.8,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -4027,7 +4027,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 575.0,
-          "upside_pct": 3.4,
+          "upside_pct": 2.9,
           "date": "2026-10-25",
           "source": "Placera / Finwire"
         },
@@ -4035,7 +4035,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 585.0,
-          "upside_pct": 5.2,
+          "upside_pct": 4.7,
           "date": "2026-10-25",
           "source": "Börskollen"
         },
@@ -4043,7 +4043,7 @@
           "broker": "Nordea",
           "rating": "BEHÅLL",
           "target": 545.0,
-          "upside_pct": -2.0,
+          "upside_pct": -2.5,
           "date": "2026-10-26",
           "source": "Finwire"
         },
@@ -4052,14 +4052,14 @@
           "rating": "KÖP",
           "target": 580.0,
           "currency": "SEK",
-          "upside_pct": 4.3,
+          "upside_pct": 3.8,
           "date": "2026-11-24",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Starka strategiska mål bekräftade på kapitalmarknadsdagen"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -4166,33 +4166,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.09,
-            "median_pct": -1.48,
+            "avg_pct": 1.24,
+            "median_pct": -0.71,
             "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.33,
-            "median_pct": 1.14,
-            "win_rate_pct": 67,
-            "count": 9
+            "avg_pct": 1.42,
+            "median_pct": 1.65,
+            "win_rate_pct": 70,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.96,
-            "median_pct": 6.91,
+            "avg_pct": 2.19,
+            "median_pct": 4.41,
             "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+5.7 %, positiv i 80 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Jul (-0.7 %) och Feb (-0.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Apr–Jun (+5.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.7 %, positiv i 80 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Jul (-0.7 %) och Feb (-0.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Apr–Jun (+5.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 544.4,
-      "day_change_pct": 2.17,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 556.2,
+      "day_change_pct": 0.47,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4205,7 +4205,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 284.4,
+      "price": 283.45,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -4216,7 +4216,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 345.0,
-          "upside_pct": 21.3,
+          "upside_pct": 21.7,
           "date": "2026-11-20",
           "source": "MarketScreener konsensus"
         },
@@ -4224,7 +4224,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 340.0,
-          "upside_pct": 19.5,
+          "upside_pct": 20.0,
           "date": "2026-09-25",
           "source": "Euroinvestor / TargetWatch"
         },
@@ -4232,7 +4232,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 350.0,
-          "upside_pct": 23.1,
+          "upside_pct": 23.5,
           "date": "2026-11-05",
           "source": "TargetWatch (höjd efter Q3)"
         },
@@ -4240,7 +4240,7 @@
           "broker": "SB1 Markets",
           "rating": "KÖP",
           "target": 345.0,
-          "upside_pct": 21.3,
+          "upside_pct": 21.7,
           "date": "2026-11-06",
           "source": "TargetWatch"
         },
@@ -4248,7 +4248,7 @@
           "broker": "Danske Bank",
           "rating": "KÖP",
           "target": 355.0,
-          "upside_pct": 24.8,
+          "upside_pct": 25.2,
           "date": "2026-10-07",
           "source": "TargetWatch"
         },
@@ -4256,13 +4256,13 @@
           "broker": "ABG Sundal Collier",
           "rating": "SÄLJ",
           "target": 330.0,
-          "upside_pct": 16.0,
+          "upside_pct": 16.4,
           "date": "2026-11-05",
           "source": "Finwire"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jul",
@@ -4369,7 +4369,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 3.11,
+            "avg_pct": 3.1,
             "median_pct": 2.48,
             "win_rate_pct": 90,
             "count": 10
@@ -4377,25 +4377,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.01,
-            "median_pct": 1.66,
-            "win_rate_pct": 78,
-            "count": 9
+            "avg_pct": 0.14,
+            "median_pct": 1.57,
+            "win_rate_pct": 80,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.7,
+            "avg_pct": 1.95,
             "median_pct": 0.12,
             "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jul (+4.8 %, positiv i 60 % av åren) och Mar (+3.9 %) varit de historiskt starkaste månaderna, medan Aug (-3.4 %) och Jun (-2.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jul (+4.8 %, positiv i 60 % av åren) och Mar (+3.9 %) varit de historiskt starkaste månaderna, medan Aug (-3.4 %) och Jun (-2.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 280.25,
-      "day_change_pct": 1.48,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 284.4,
+      "day_change_pct": -0.33,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4408,7 +4408,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 366.6,
+      "price": 378.3,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -4419,7 +4419,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 554.0,
-          "upside_pct": 51.1,
+          "upside_pct": 46.4,
           "date": "2026-10-30",
           "source": "Pareto Research (i månadsportföljen)"
         },
@@ -4427,7 +4427,7 @@
           "broker": "Danske Bank",
           "rating": "KÖP",
           "target": 500.0,
-          "upside_pct": 36.4,
+          "upside_pct": 32.2,
           "date": "2026-09-24",
           "source": "Bloomberg / MarketScreener"
         },
@@ -4435,7 +4435,7 @@
           "broker": "SB1 Markets",
           "rating": "KÖP",
           "target": 425.0,
-          "upside_pct": 15.9,
+          "upside_pct": 12.3,
           "date": "2026-10-30",
           "source": "TDN Direkt"
         },
@@ -4443,7 +4443,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 425.0,
-          "upside_pct": 15.9,
+          "upside_pct": 12.3,
           "date": "2026-10-30",
           "source": "Finwire"
         },
@@ -4451,7 +4451,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 420.0,
-          "upside_pct": 14.6,
+          "upside_pct": 11.0,
           "date": "2026-10-30",
           "source": "Finwire / DNB Nyheter"
         },
@@ -4459,7 +4459,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 420.0,
-          "upside_pct": 14.6,
+          "upside_pct": 11.0,
           "date": "2026-10-30",
           "source": "Finwire"
         },
@@ -4467,13 +4467,13 @@
           "broker": "Arctic Securities",
           "rating": "KÖP",
           "target": 400.0,
-          "upside_pct": 9.1,
+          "upside_pct": 5.7,
           "date": "2026-10-30",
           "source": "TDN Direkt"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jan",
@@ -4502,7 +4502,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Dec–Feb (+19.9 %)",
+        "best_3m_window": "Dec–Feb (+19.2 %)",
         "weakest_3m_window": "Jun–Aug (+0.7 %)",
         "months": [
           {
@@ -4580,33 +4580,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.26,
-            "median_pct": 1.66,
+            "avg_pct": 2.47,
+            "median_pct": 2.03,
             "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.37,
-            "median_pct": 2.77,
-            "win_rate_pct": 78,
-            "count": 9
+            "avg_pct": 2.21,
+            "median_pct": 1.78,
+            "win_rate_pct": 80,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 4.85,
-            "median_pct": 3.8,
+            "avg_pct": 4.24,
+            "median_pct": 3.41,
             "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jan (+11.3 %, positiv i 100 % av åren) och Sep (+5.0 %) varit de historiskt starkaste månaderna, medan Jul (-1.1 %) och Apr (-1.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+19.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+11.3 %, positiv i 100 % av åren) och Sep (+5.0 %) varit de historiskt starkaste månaderna, medan Jul (-1.1 %) och Apr (-1.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+19.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 363.7,
-      "day_change_pct": 0.8,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 366.6,
+      "day_change_pct": 3.19,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4619,7 +4619,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 175.0,
+      "price": 175.4,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -4630,7 +4630,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 250.0,
-          "upside_pct": 42.9,
+          "upside_pct": 42.5,
           "date": "2026-10-22",
           "source": "DNB Nyheter"
         },
@@ -4638,7 +4638,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "KÖP",
           "target": 250.0,
-          "upside_pct": 42.9,
+          "upside_pct": 42.5,
           "date": "2026-10-07",
           "source": "TDN Direkt"
         },
@@ -4646,7 +4646,7 @@
           "broker": "SB1 Markets",
           "rating": "KÖP",
           "target": 225.0,
-          "upside_pct": 28.6,
+          "upside_pct": 28.3,
           "date": "2026-10-22",
           "source": "Finansavisen"
         },
@@ -4654,7 +4654,7 @@
           "broker": "Arctic Securities",
           "rating": "KÖP",
           "target": 220.0,
-          "upside_pct": 25.7,
+          "upside_pct": 25.4,
           "date": "2026-04-29",
           "source": "TDN Direkt"
         },
@@ -4662,7 +4662,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 215.0,
-          "upside_pct": 22.9,
+          "upside_pct": 22.6,
           "date": "2026-10-22",
           "source": "Pareto Research"
         },
@@ -4670,13 +4670,13 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 210.0,
-          "upside_pct": 20.0,
+          "upside_pct": 19.7,
           "date": "2026-10-23",
           "source": "TDN Direkt (uppgraderad till Köp)"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -4783,7 +4783,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 6.56,
+            "avg_pct": 6.36,
             "median_pct": 3.96,
             "win_rate_pct": 60,
             "count": 10
@@ -4791,25 +4791,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.51,
-            "median_pct": 1.53,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 1.45,
+            "median_pct": 1.22,
+            "win_rate_pct": 60,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -1.02,
-            "median_pct": -1.82,
-            "win_rate_pct": 40,
+            "avg_pct": -0.91,
+            "median_pct": -1.27,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+10.2 %, positiv i 70 % av åren) och Jun (+10.0 %) varit de historiskt starkaste månaderna, medan Sep (-5.1 %) och Aug (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+15.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+10.2 %, positiv i 70 % av åren) och Jun (+10.0 %) varit de historiskt starkaste månaderna, medan Sep (-5.1 %) och Aug (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+15.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 173.4,
-      "day_change_pct": 0.92,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 175.0,
+      "day_change_pct": 0.23,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4822,7 +4822,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 327.6,
+      "price": 328.1,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -4833,7 +4833,7 @@
           "broker": "Pareto Securities",
           "rating": "KÖP",
           "target": 360.0,
-          "upside_pct": 9.9,
+          "upside_pct": 9.7,
           "date": "2026-11-19",
           "source": "Pareto Research (i månadsportföljen)"
         },
@@ -4841,7 +4841,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "KÖP",
           "target": 352.0,
-          "upside_pct": 7.4,
+          "upside_pct": 7.3,
           "date": "2026-10-13",
           "source": "TDN Direkt"
         },
@@ -4849,7 +4849,7 @@
           "broker": "SB1 Markets",
           "rating": "KÖP",
           "target": 350.0,
-          "upside_pct": 6.8,
+          "upside_pct": 6.7,
           "date": "2026-10-22",
           "source": "Placera / Finwire"
         },
@@ -4857,7 +4857,7 @@
           "broker": "Arctic Securities",
           "rating": "KÖP",
           "target": 345.0,
-          "upside_pct": 5.3,
+          "upside_pct": 5.2,
           "date": "2026-10-26",
           "source": "TDN Direkt"
         },
@@ -4865,7 +4865,7 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 340.0,
-          "upside_pct": 3.8,
+          "upside_pct": 3.6,
           "date": "2026-10-22",
           "source": "Placera / Finwire"
         },
@@ -4873,13 +4873,13 @@
           "broker": "Danske Bank",
           "rating": "BEHÅLL",
           "target": 320.0,
-          "upside_pct": -2.3,
+          "upside_pct": -2.5,
           "date": "2026-10-22",
           "source": "Placera / Finwire"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -4986,33 +4986,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.33,
-            "median_pct": 1.56,
+            "avg_pct": 2.29,
+            "median_pct": 1.36,
             "win_rate_pct": 60,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.7,
-            "median_pct": 2.07,
-            "win_rate_pct": 78,
-            "count": 9
+            "avg_pct": 1.61,
+            "median_pct": 2.0,
+            "win_rate_pct": 80,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.61,
-            "median_pct": 1.4,
+            "avg_pct": 0.91,
+            "median_pct": 0.06,
             "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+3.5 %, positiv i 80 % av åren) och Jan (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-2.5 %) och Mar (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Apr–Jun (+7.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.5 %, positiv i 80 % av åren) och Jan (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-2.5 %) och Mar (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Apr–Jun (+7.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 325.1,
-      "day_change_pct": 0.77,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 327.6,
+      "day_change_pct": 0.15,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5025,7 +5025,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 562.0,
+      "price": 581.0,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -5036,7 +5036,7 @@
           "broker": "SEB",
           "rating": "KÖP",
           "target": 670.0,
-          "upside_pct": 19.2,
+          "upside_pct": 15.3,
           "date": "2026-11-18",
           "source": "Finansavisen"
         },
@@ -5044,7 +5044,7 @@
           "broker": "ABG Sundal Collier",
           "rating": "KÖP",
           "target": 664.0,
-          "upside_pct": 18.1,
+          "upside_pct": 14.3,
           "date": "2026-10-30",
           "source": "TDN Direkt"
         },
@@ -5052,13 +5052,13 @@
           "broker": "Pareto Securities",
           "rating": "BEHÅLL",
           "target": 550.0,
-          "upside_pct": -2.1,
+          "upside_pct": -5.3,
           "date": "2026-11-03",
           "source": "Pareto Research"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -5165,33 +5165,33 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.01,
-            "median_pct": 2.1,
+            "avg_pct": 1.98,
+            "median_pct": 1.93,
             "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 0.82,
-            "median_pct": 2.35,
-            "win_rate_pct": 67,
-            "count": 9
+            "avg_pct": 0.48,
+            "median_pct": 1.81,
+            "win_rate_pct": 60,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.75,
-            "median_pct": 1.6,
-            "win_rate_pct": 60,
+            "avg_pct": 2.05,
+            "median_pct": 2.7,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+5.5 %, positiv i 60 % av åren) och Jul (+4.9 %) varit de historiskt starkaste månaderna, medan Maj (-7.0 %) och Aug (-3.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+7.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.5 %, positiv i 60 % av åren) och Jul (+4.9 %) varit de historiskt starkaste månaderna, medan Maj (-7.0 %) och Aug (-3.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+7.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 576.5,
-      "day_change_pct": -2.52,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 562.0,
+      "day_change_pct": 3.38,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5204,7 +5204,7 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 9.76,
+      "price": 9.65,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat",
@@ -5215,7 +5215,7 @@
           "broker": "DNB Carnegie",
           "rating": "KÖP",
           "target": 21.6,
-          "upside_pct": 121.3,
+          "upside_pct": 123.8,
           "date": "2026-09-07",
           "source": "DNB Nyheter"
         },
@@ -5223,13 +5223,13 @@
           "broker": "Nordea",
           "rating": "KÖP",
           "target": 12.0,
-          "upside_pct": 23.0,
+          "upside_pct": 24.4,
           "date": "2026-11-13",
           "source": "Placera / Finwire"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -5336,7 +5336,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.05,
+            "avg_pct": 0.91,
             "median_pct": -1.95,
             "win_rate_pct": 40,
             "count": 10
@@ -5344,25 +5344,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.69,
-            "median_pct": -0.41,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": 2.53,
+            "median_pct": 0.02,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.46,
-            "median_pct": -1.37,
+            "avg_pct": 0.7,
+            "median_pct": -0.56,
             "win_rate_pct": 40,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+4.0 %, positiv i 70 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-6.1 %) och Jan (-2.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+7.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+4.0 %, positiv i 70 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-6.1 %) och Jan (-2.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+7.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 9.65,
-      "day_change_pct": 1.14,
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "prev_close": 9.76,
+      "day_change_pct": -1.13,
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5375,9 +5375,9 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 45.9,
-      "prev_close": 45.17,
-      "day_change_pct": 1.62,
+      "price": 44.59,
+      "prev_close": 45.9,
+      "day_change_pct": -2.85,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -5389,7 +5389,7 @@
           "rating": "KÖP",
           "target": 56.0,
           "currency": "SEK",
-          "upside_pct": 22.0,
+          "upside_pct": 25.6,
           "date": "2026-11-13",
           "source_url": "https://www.di.se/",
           "note": "SEB: Nibe-aktien ska värmas upp – höjer till KÖP med riktkurs 56 kr"
@@ -5399,7 +5399,7 @@
           "rating": "KÖP",
           "target": 54.0,
           "currency": "SEK",
-          "upside_pct": 17.6,
+          "upside_pct": 21.1,
           "date": "2026-11-16",
           "source_url": "https://www.carnegie.se/",
           "note": "Lageravvecklingen hos distributörer i Tyskland närmar sig slutet"
@@ -5409,7 +5409,7 @@
           "rating": "KÖP",
           "target": 55.0,
           "currency": "SEK",
-          "upside_pct": 19.8,
+          "upside_pct": 23.3,
           "date": "2026-11-14",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Återhämtning i volymer och rörelsemarginal under 2027"
@@ -5419,7 +5419,7 @@
           "rating": "BEHÅLL",
           "target": 48.0,
           "currency": "SEK",
-          "upside_pct": 4.6,
+          "upside_pct": 7.6,
           "date": "2026-11-11",
           "source_url": "https://www.placera.se/",
           "note": "Nordea sänker till BEHÅLL efter kursuppgång – inväntar starkare orderingång"
@@ -5429,14 +5429,14 @@
           "rating": "BEHÅLL",
           "target": 47.0,
           "currency": "SEK",
-          "upside_pct": 2.4,
+          "upside_pct": 5.4,
           "date": "2026-11-09",
           "source_url": "https://www.handelsbanken.se/",
           "note": "Gradvis förbättring men fortsatt försiktig byggmarknad"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Mar",
@@ -5460,13 +5460,13 @@
           },
           {
             "name": "Dec",
-            "avg_pct": -1.52,
-            "win_rate_pct": 60,
+            "avg_pct": -1.86,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
         "best_3m_window": "Feb–Apr (+8.6 %)",
-        "weakest_3m_window": "Aug–Okt (-1.3 %)",
+        "weakest_3m_window": "Aug–Okt (-1.4 %)",
         "months": [
           {
             "month": 1,
@@ -5543,31 +5543,31 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.03,
-            "median_pct": -0.49,
-            "win_rate_pct": 50,
+            "avg_pct": 0.92,
+            "median_pct": -1.09,
+            "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 3.6,
-            "median_pct": 2.06,
-            "win_rate_pct": 56,
-            "count": 9
+            "avg_pct": 3.41,
+            "median_pct": 1.84,
+            "win_rate_pct": 60,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -1.52,
-            "median_pct": 1.69,
-            "win_rate_pct": 60,
+            "avg_pct": -1.86,
+            "median_pct": 0.24,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5580,9 +5580,9 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 313.2,
-      "prev_close": 310.0,
-      "day_change_pct": 1.03,
+      "price": 316.7,
+      "prev_close": 313.2,
+      "day_change_pct": 1.12,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -5594,7 +5594,7 @@
           "rating": "KÖP",
           "target": 340.0,
           "currency": "SEK",
-          "upside_pct": 8.6,
+          "upside_pct": 7.4,
           "date": "2026-11-19",
           "source_url": "https://www.carnegie.se/",
           "note": "Nya datacenter-kontrakt i USA och stigande byggmarginaler"
@@ -5604,7 +5604,7 @@
           "rating": "KÖP",
           "target": 345.0,
           "currency": "SEK",
-          "upside_pct": 10.2,
+          "upside_pct": 8.9,
           "date": "2026-11-12",
           "source_url": "https://sebgroup.com/",
           "note": "Stark balansräkning och lossnade kommersiella fastighetsförsäljningar"
@@ -5614,7 +5614,7 @@
           "rating": "KÖP",
           "target": 335.0,
           "currency": "SEK",
-          "upside_pct": 7.0,
+          "upside_pct": 5.8,
           "date": "2026-11-10",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Hög utdelningskapacitet och rekordstor amerikansk orderbok"
@@ -5624,7 +5624,7 @@
           "rating": "BEHÅLL",
           "target": 300.0,
           "currency": "SEK",
-          "upside_pct": -4.2,
+          "upside_pct": -5.3,
           "date": "2026-11-06",
           "source_url": "https://www.affarsvarlden.se/",
           "note": "Handelsbanken höjer riktkursen för Skanska till 300 kr – upprepar BEHÅLL"
@@ -5634,14 +5634,14 @@
           "rating": "KÖP",
           "target": 338.0,
           "currency": "SEK",
-          "upside_pct": 7.9,
+          "upside_pct": 6.7,
           "date": "2026-11-04",
           "source_url": "https://www.nordea.se/",
           "note": "Gynnas av räntesänkningar och infrastrukturinvesteringar"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Jun",
@@ -5651,8 +5651,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 3.14,
-            "win_rate_pct": 60,
+            "avg_pct": 3.3,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
@@ -5670,7 +5670,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Okt–Dec (+7.8 %)",
+        "best_3m_window": "Okt–Dec (+8.0 %)",
         "weakest_3m_window": "Feb–Apr (-7.5 %)",
         "months": [
           {
@@ -5748,7 +5748,7 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.54,
+            "avg_pct": 2.67,
             "median_pct": 0.32,
             "win_rate_pct": 50,
             "count": 10
@@ -5756,23 +5756,23 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.12,
-            "median_pct": 2.29,
-            "win_rate_pct": 67,
-            "count": 9
+            "avg_pct": 2.01,
+            "median_pct": 1.66,
+            "win_rate_pct": 70,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.14,
+            "avg_pct": 3.3,
             "median_pct": 2.78,
-            "win_rate_pct": 60,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.3 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5785,9 +5785,9 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 271.8,
-      "prev_close": 284.8,
-      "day_change_pct": -4.56,
+      "price": 277.0,
+      "prev_close": 271.8,
+      "day_change_pct": 1.91,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -5799,7 +5799,7 @@
           "rating": "KÖP",
           "target": 325.0,
           "currency": "SEK",
-          "upside_pct": 19.6,
+          "upside_pct": 17.3,
           "date": "2026-11-14",
           "source_url": "https://www.efn.se/",
           "note": "Handelsbanken ser vändpunkt för Axfood – Willys och logistikcentret i Bålsta lyfter marginalen"
@@ -5809,7 +5809,7 @@
           "rating": "KÖP",
           "target": 320.0,
           "currency": "SEK",
-          "upside_pct": 17.7,
+          "upside_pct": 15.5,
           "date": "2026-11-11",
           "source_url": "https://sebgroup.com/",
           "note": "Stabil vinsttillväxt och defensiv kvalitet på Stockholmsbörsen"
@@ -5819,7 +5819,7 @@
           "rating": "KÖP",
           "target": 318.0,
           "currency": "SEK",
-          "upside_pct": 17.0,
+          "upside_pct": 14.8,
           "date": "2026-11-05",
           "source_url": "https://www.carnegie.se/",
           "note": "Fortsatt stark utveckling inom lågpris (Willys)"
@@ -5829,7 +5829,7 @@
           "rating": "BEHÅLL",
           "target": 295.0,
           "currency": "SEK",
-          "upside_pct": 8.5,
+          "upside_pct": 6.5,
           "date": "2026-10-28",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Stabil utdelare men City Gross-integrationen tar tid"
@@ -5839,14 +5839,14 @@
           "rating": "KÖP",
           "target": 315.0,
           "currency": "SEK",
-          "upside_pct": 15.9,
+          "upside_pct": 13.7,
           "date": "2026-10-25",
           "source_url": "https://danskebank.se/",
           "note": "Marknadsledande lönsamhet i svensk dagligvaruhandel"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Feb",
@@ -5953,31 +5953,31 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.7,
-            "median_pct": 3.66,
+            "avg_pct": 2.59,
+            "median_pct": 3.18,
             "win_rate_pct": 60,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.68,
-            "median_pct": 1.02,
-            "win_rate_pct": 78,
-            "count": 9
+            "avg_pct": 1.05,
+            "median_pct": 0.67,
+            "win_rate_pct": 70,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -0.61,
-            "median_pct": 0.3,
+            "avg_pct": -0.46,
+            "median_pct": 0.95,
             "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5990,9 +5990,9 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 181.35,
-      "prev_close": 178.1,
-      "day_change_pct": 1.82,
+      "price": 183.55,
+      "prev_close": 181.35,
+      "day_change_pct": 1.21,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -6004,7 +6004,7 @@
           "rating": "SÄLJ",
           "target": 155.0,
           "currency": "SEK",
-          "upside_pct": -14.5,
+          "upside_pct": -15.6,
           "date": "2026-11-24",
           "source_url": "https://www.affarsvarlden.se/",
           "note": "Pareto: Sälj H&M – marginalpressen ökar (24 nov 2026)"
@@ -6014,7 +6014,7 @@
           "rating": "BEHÅLL",
           "target": 180.0,
           "currency": "SEK",
-          "upside_pct": -0.7,
+          "upside_pct": -1.9,
           "date": "2026-11-15",
           "source_url": "https://www.handelsbanken.se/",
           "note": "Aktieåterköp och utdelning stöttar, men organisk tillväxt är dämpad"
@@ -6024,7 +6024,7 @@
           "rating": "BEHÅLL",
           "target": 185.0,
           "currency": "SEK",
-          "upside_pct": 2.0,
+          "upside_pct": 0.8,
           "date": "2026-11-10",
           "source_url": "https://sebgroup.com/",
           "note": "Väntar på tydligare lyft i bruttomarginalen"
@@ -6034,7 +6034,7 @@
           "rating": "KÖP",
           "target": 200.0,
           "currency": "SEK",
-          "upside_pct": 10.3,
+          "upside_pct": 9.0,
           "date": "2026-11-05",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Lägre frakt- och inköpskostnader ger stöd under 2027"
@@ -6044,14 +6044,14 @@
           "rating": "BEHÅLL",
           "target": 175.0,
           "currency": "SEK",
-          "upside_pct": -3.5,
+          "upside_pct": -4.7,
           "date": "2026-10-28",
           "source_url": "https://www.alandsbanken.se/",
           "note": "Tuff konkurrens i mellansegmentet"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Aug",
@@ -6074,14 +6074,14 @@
             "count": 10
           },
           {
-            "name": "Nov",
-            "avg_pct": -2.37,
-            "win_rate_pct": 44,
-            "count": 9
+            "name": "Jan",
+            "avg_pct": -2.23,
+            "win_rate_pct": 30,
+            "count": 10
           }
         ],
-        "best_3m_window": "Aug–Okt (+8.7 %)",
-        "weakest_3m_window": "Dec–Feb (-5.1 %)",
+        "best_3m_window": "Aug–Okt (+8.4 %)",
+        "weakest_3m_window": "Dec–Feb (-4.8 %)",
         "months": [
           {
             "month": 1,
@@ -6158,31 +6158,31 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 2.51,
-            "median_pct": 1.26,
+            "avg_pct": 2.2,
+            "median_pct": -0.27,
             "win_rate_pct": 50,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -2.37,
-            "median_pct": -1.42,
-            "win_rate_pct": 44,
-            "count": 9
+            "avg_pct": -1.95,
+            "median_pct": 0.2,
+            "win_rate_pct": 50,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.37,
-            "median_pct": 1.18,
-            "win_rate_pct": 50,
+            "avg_pct": 0.62,
+            "median_pct": 2.08,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Jan (-2.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6195,9 +6195,9 @@
       "in_portfolio": false,
       "shares": 0,
       "gav": 0,
-      "price": 50.78,
+      "price": 51.46,
       "prev_close": 50.78,
-      "day_change_pct": 0.0,
+      "day_change_pct": 1.34,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -6209,7 +6209,7 @@
           "rating": "SÄLJ",
           "target": 44.0,
           "currency": "SEK",
-          "upside_pct": -13.4,
+          "upside_pct": -14.5,
           "date": "2026-11-12",
           "source_url": "https://www.privataaffarer.se/",
           "note": "ABG: Telia fullvärderat efter kurslyftet – sälj aktien"
@@ -6219,7 +6219,7 @@
           "rating": "BEHÅLL",
           "target": 50.0,
           "currency": "SEK",
-          "upside_pct": -1.5,
+          "upside_pct": -2.8,
           "date": "2026-11-18",
           "source_url": "https://www.handelsbanken.se/",
           "note": "Kostnadsprogrammet levererar men uppsidan är inprisad inför CMD"
@@ -6229,7 +6229,7 @@
           "rating": "BEHÅLL",
           "target": 52.0,
           "currency": "SEK",
-          "upside_pct": 2.4,
+          "upside_pct": 1.0,
           "date": "2026-11-15",
           "source_url": "https://sebgroup.com/",
           "note": "Stabilt kassaflöde som täcker utdelningen"
@@ -6239,7 +6239,7 @@
           "rating": "BEHÅLL",
           "target": 51.0,
           "currency": "SEK",
-          "upside_pct": 0.4,
+          "upside_pct": -0.9,
           "date": "2026-11-08",
           "source_url": "https://www.aktieanalys.se/",
           "note": "Defensiv direktavkastning runt 4 %"
@@ -6249,14 +6249,14 @@
           "rating": "KÖP",
           "target": 55.0,
           "currency": "SEK",
-          "upside_pct": 8.3,
+          "upside_pct": 6.9,
           "date": "2026-11-03",
           "source_url": "https://www.carnegie.se/",
           "note": "Förbättrat fritt kassaflöde i Sverige och Baltikum"
         }
       ],
       "seasonality": {
-        "years_analyzed": 11,
+        "years_analyzed": 10,
         "best_months": [
           {
             "name": "Feb",
@@ -6266,17 +6266,17 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 2.76,
-            "win_rate_pct": 80,
+            "avg_pct": 3.23,
+            "win_rate_pct": 90,
             "count": 10
           }
         ],
         "weakest_months": [
           {
             "name": "Nov",
-            "avg_pct": -1.36,
-            "win_rate_pct": 33,
-            "count": 9
+            "avg_pct": -1.22,
+            "win_rate_pct": 30,
+            "count": 10
           },
           {
             "name": "Sep",
@@ -6285,7 +6285,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Dec–Feb (+6.2 %)",
+        "best_3m_window": "Dec–Feb (+6.7 %)",
         "weakest_3m_window": "Maj–Jul (-1.2 %)",
         "months": [
           {
@@ -6363,346 +6363,489 @@
           {
             "month": 10,
             "name": "Okt",
-            "avg_pct": 1.55,
-            "median_pct": 2.48,
+            "avg_pct": 1.51,
+            "median_pct": 2.31,
             "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -1.36,
-            "median_pct": -0.49,
-            "win_rate_pct": 33,
-            "count": 9
+            "avg_pct": -1.22,
+            "median_pct": -0.26,
+            "win_rate_pct": 30,
+            "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.76,
+            "avg_pct": 3.23,
             "median_pct": 3.19,
-            "win_rate_pct": 80,
+            "win_rate_pct": 90,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 11 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+2.8 %) varit de historiskt starkaste månaderna, medan Nov (-1.4 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Nov (-1.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-01 20:05 CET",
+      "price_updated_at": "2026-12-02 17:03 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
     {
-      "published": "2026-12-01 19:45",
-      "ticker": "AVT-B",
-      "full_ticker": "AVT-B.ST",
-      "issuer_name": "AVTECH Sweden",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "AVTECH Affärsuppdatering",
-      "url": "https://mfn.se/a/avtech-sweden/avtech-affarsuppdatering",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 19:45",
-      "ticker": "TREL-B",
-      "full_ticker": "TREL-B.ST",
-      "issuer_name": "Trelleborg",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "Trelleborgs förvärv av Cascade är slutfört",
-      "url": "https://mfn.se/a/trelleborg/trelleborgs-forvarv-av-cascade-ar-slutfort",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 19:32",
-      "ticker": "SATS",
-      "full_ticker": "SATS.OL",
-      "issuer_name": "SATS ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "SATS ASA: Initiation of share buyback program",
-      "url": "https://newsweb.oslobors.no/message/687949",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 19:28",
-      "ticker": "TOM",
-      "full_ticker": "TOM.OL",
-      "issuer_name": "Tomra Systems ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "CORRECTION: TOMRA: Share buyback program completed",
-      "url": "https://newsweb.oslobors.no/message/687948",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 18:44",
-      "ticker": "HASKO",
-      "full_ticker": "",
-      "issuer_name": "Hasko",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "INSYN / FLAGGNING",
-      "title": "Finansinspektionen: Korrigering flaggningsmeddelande i Hasko Invest AB (publ)",
-      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-korrigering-flaggningsmeddelande-i-hasko-invest-ab-publ-6738fc2e",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 18:41",
-      "ticker": "CANDLE-B",
-      "full_ticker": "CANDLE-B.ST",
-      "issuer_name": "Candles Scandinavia AB",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Rättelse: Kallelse till extra bolagsstämma i Candles Scandinavia AB (publ)",
-      "url": "https://mfn.se/a/candles-scandinavia/rattelse-kallelse-till-extra-bolagsstamma-i-candles-scandinavia-ab-publ",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 18:40",
-      "ticker": "TOM",
-      "full_ticker": "TOM.OL",
-      "issuer_name": "Tomra Systems ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "TOMRA: Share buyback program completed",
-      "url": "https://newsweb.oslobors.no/message/687947",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 18:00",
-      "ticker": "MTG-B",
-      "full_ticker": "MTG-B.ST",
-      "issuer_name": "MTG",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ÅTERKÖP / KAPITAL",
-      "title": "Återköp av aktier i MTG under vecka 48, 2026",
-      "url": "https://mfn.se/cis/a/mtg/aterkop-av-aktier-i-mtg-under-vecka-48-2026-f2e1dca1",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 18:00",
-      "ticker": "COEGIN",
-      "full_ticker": "COEGIN.ST",
-      "issuer_name": "Coegin Pharma",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Coegin Pharma Resolves on a Directed Set-Off Issue Under Previously Announced Capital Facility",
-      "url": "https://mfn.se/beq/a/coegin-pharma/coegin-pharma-resolves-on-a-directed-set-off-issue-under-previously-announced-capital-facility-28d2abd9",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 18:00",
-      "ticker": "ACAST",
-      "full_ticker": "ACAST.ST",
-      "issuer_name": "Acast",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Kallelse till extra bolagsstämma i Acast AB (publ)",
-      "url": "https://mfn.se/a/acast/kallelse-till-extra-bolagsstamma-i-acast-ab-publ-1",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:55",
-      "ticker": "FLUO",
-      "full_ticker": "FLUO.ST",
-      "issuer_name": "FluoGuide A/S",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "FluoGuide shines light on the future of cancer surgery",
-      "url": "https://mfn.se/a/fluoguide/fluoguide-shines-light-on-the-future-of-cancer-surgery",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:50",
-      "ticker": "ACAST",
-      "full_ticker": "ACAST.ST",
-      "issuer_name": "Acast",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "Acast förvärvar podcastpionjären Libsyn och blir därmed det största renodlade podcastbolaget i USA",
-      "url": "https://mfn.se/a/acast/acast-forvarvar-podcastpionjaren-libsyn-och-blir-darmed-det-storsta-renodlade-podcastbolaget-i-usa",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:36",
-      "ticker": "G5EN",
-      "full_ticker": "G5EN.ST",
-      "issuer_name": "G5 Entertainment",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "INSYN / FLAGGNING",
-      "title": "Finansinspektionen: Flaggningsmeddelande i G5 Entertainment AB (publ)",
-      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-g5-entertainment-ab-publ-c29d6924",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:31",
-      "ticker": "ZLNA",
-      "full_ticker": "ZLNA.OL",
-      "issuer_name": "Zelluna ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Zelluna completes enrolment at Dose Level 1 in Phase I TCR-NK clinical trial (ZIMA-101)",
-      "url": "https://newsweb.oslobors.no/message/687945",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:31",
-      "ticker": "ZLNA",
-      "full_ticker": "ZLNA.OL",
-      "issuer_name": "Zelluna ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Zelluna fullfører rekrutteringen på dosenivå 1 i fase 1-studien ZIMA-101 med TCR-NK",
-      "url": "https://newsweb.oslobors.no/message/687944",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:26",
-      "ticker": "FAMK",
-      "full_ticker": "FAMK.OL",
-      "issuer_name": "Famkaa Invest ApS",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "HALVÅRSRAPPORT",
-      "title": "Interim Report  2026 Q3",
-      "url": "https://newsweb.oslobors.no/message/687943",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:22",
-      "ticker": "PLT",
-      "full_ticker": "PLT.OL",
-      "issuer_name": "poLight ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Financial calendar",
-      "url": "https://newsweb.oslobors.no/message/687942",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:22",
-      "ticker": "PLT",
-      "full_ticker": "PLT.OL",
-      "issuer_name": "poLight ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Finansiell kalender",
-      "url": "https://newsweb.oslobors.no/message/687941",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:20",
-      "ticker": "NAS",
-      "full_ticker": "NAS.OL",
-      "issuer_name": "Norwegian Air Shuttle ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Norwegian Air Shuttle ASA (NAS) - Completion of share buy-back",
-      "url": "https://newsweb.oslobors.no/message/687940",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 17:06",
-      "ticker": "AKER",
-      "full_ticker": "AKER.OL",
-      "issuer_name": "Aker ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
-      "title": "Aker ASA: Mandatory Notification of Trade",
-      "url": "https://newsweb.oslobors.no/message/687939",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-01 16:53",
-      "ticker": "EISP",
-      "full_ticker": "EISP.OL",
-      "issuer_name": "Eiendomsspar AS",
+      "published": "2026-12-02 17:00",
+      "ticker": "APR",
+      "full_ticker": "APR.OL",
+      "issuer_name": "Appear ASA",
       "exchange": "Oslo Börs (NewsWeb)",
       "market": "OSLO",
       "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
-      "title": "Eiendomsspar - regnskap per 3. kvartal 2026",
-      "url": "https://newsweb.oslobors.no/message/687938",
+      "title": "Appear ASA - Reminder: Capital Markets Day 7 December 2026",
+      "url": "https://newsweb.oslobors.no/message/688035",
       "in_portfolio": false,
       "is_candidate": false
     },
     {
-      "published": "2026-12-01 16:52",
+      "published": "2026-12-02 16:51",
+      "ticker": "KAVALJER",
+      "full_ticker": "",
+      "issuer_name": "Kavaljer",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Kavaljers fonder nu tillgängliga i Skandias fondutbud för investeringssparkonto (ISK) och depåförsäkring",
+      "url": "https://mfn.se/a/kavaljer/kavaljers-fonder-nu-tillgangliga-i-skandias-fondutbud-for-investeringssparkonto-isk-och-depaforsakring",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:44",
+      "ticker": "GENO",
+      "full_ticker": "GENO.OL",
+      "issuer_name": "General Oceans ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "General Oceans ASA - Appointment of Group Chief Financial Officer",
+      "url": "https://newsweb.oslobors.no/message/688034",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:44",
+      "ticker": "VAR",
+      "full_ticker": "VAR.OL",
+      "issuer_name": "Vår Energi ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "Vår Energi ASA: Notification of trade by primary insider",
+      "url": "https://newsweb.oslobors.no/message/688033",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:36",
+      "ticker": "AKVA",
+      "full_ticker": "AKVA.OL",
+      "issuer_name": "AKVA group ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "FLAGGING",
+      "title": "Disclosure in AKVA Group ASA",
+      "url": "https://newsweb.oslobors.no/message/688032",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:30",
+      "ticker": "SLEEP",
+      "full_ticker": "SLEEP.ST",
+      "issuer_name": "Sleep Cycle",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Sleep Cycle: Prospectus lifts the lid on Audiowell; Apnea Alert clears US study",
+      "url": "https://mfn.se/a/redeye/sleep-cycle-prospectus-lifts-the-lid-on-audiowell-apnea-alert-clears-us-study",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:30",
+      "ticker": "NBX",
+      "full_ticker": "NBX.OL",
+      "issuer_name": "Norwegian Block Exchange AS",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "Norwegian Block Exchange AS - Mandatory notification of trade",
+      "url": "https://newsweb.oslobors.no/message/688031",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:20",
+      "ticker": "NOBA BANK GR",
+      "full_ticker": "",
+      "issuer_name": "NOBA Bank Group AB (publ)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "NOBA Bank Group AB (publ) har framgångsrikt emitterat Additional Tier 1-obligationer",
+      "url": "https://mfn.se/a/noba/noba-bank-group-ab-publ-har-framgangsrikt-emitterat-additional-tier-1-obligationer-2",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:20",
+      "ticker": "SWEDISH NATI",
+      "full_ticker": "",
+      "issuer_name": "Swedish National Debt Office",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Auction details government bonds",
+      "url": "https://mfn.se/a/swedish-national-debt-office/auction-details-government-bonds-113",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:11",
+      "ticker": "MTRS",
+      "full_ticker": "MTRS.ST",
+      "issuer_name": "Munters Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Munters Group AB",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-munters-group-ab-a0d934cd",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 16:00",
+      "ticker": "AIK FOTBOLL",
+      "full_ticker": "",
+      "issuer_name": "AIK Fotboll",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Kazper Karlsson lämnar AIK Fotboll",
+      "url": "https://mfn.se/cis/a/aik-fotboll/kazper-karlsson-lamnar-aik-fotboll-228f9e08",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:51",
+      "ticker": "BNOR",
+      "full_ticker": "BNOR.OL",
+      "issuer_name": "BlueNord ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "FLAGGING",
+      "title": "NOTIFICATION OF MAJOR HOLDINGS",
+      "url": "https://newsweb.oslobors.no/message/688028",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:49",
+      "ticker": "GAPW-B",
+      "full_ticker": "GAPW-B.ST",
+      "issuer_name": "Gapwaves",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Gapwaves och Valeo tecknar avsiktsförklaring – tar nästa steg mot ett nytt betydande högvolymprogram",
+      "url": "https://mfn.se/a/gapwaves/gapwaves-och-valeo-tecknar-avsiktsforklaring-tar-nasta-steg-mot-ett-nytt-betydande-hogvolymprogram",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:36",
+      "ticker": "IBT-B",
+      "full_ticker": "IBT-B.ST",
+      "issuer_name": "Infant Bacterial Therapeutics",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "IBT offentliggör informationsdokument avseende företrädesemission",
+      "url": "https://mfn.se/a/infant-bacterial-therapeutics/ibt-offentliggor-informationsdokument-avseende-foretradesemission",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:35",
+      "ticker": "SECT-B",
+      "full_ticker": "SECT-B.ST",
+      "issuer_name": "Sectra",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Sectra visar bildkopplad granskning av AI-utkast i Sectra Reporting för effektivare arbetsflöden",
+      "url": "https://mfn.se/cis/a/sectra/sectra-visar-bildkopplad-granskning-av-ai-utkast-i-sectra-reporting-for-effektivare-arbetsfloden-45d238fe",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:34",
+      "ticker": "TALK",
+      "full_ticker": "TALK.ST",
+      "issuer_name": "TalkPool",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "TalkPool AG: Talkpool increases holding in Talkpool Sverige AB to 22%",
+      "url": "https://mfn.se/cis/a/talkpool/talkpool-ag-talkpool-increases-holding-in-talkpool-sverige-ab-to-22-d6225216",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:32",
+      "ticker": "INTEG-B",
+      "full_ticker": "INTEG-B.ST",
+      "issuer_name": "Integrum",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Integrums OPRA Implant System valt för mer än hälften av ingreppen i ukrainskt pilotprogram – första operationen genomförd",
+      "url": "https://mfn.se/a/integrum/integrums-opra-implant-system-valt-for-mer-an-halften-av-ingreppen-i-ukrainskt-pilotprogram-forsta-operationen-genomford",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:30",
+      "ticker": "IMHO-B",
+      "full_ticker": "IMHO-B.ST",
+      "issuer_name": "IMHO Intermedia House",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Kunskapshuset Förlag släpper den viktiga boken Att öppna sitt hem och hjärta",
+      "url": "https://mfn.se/a/imhointermediahouse/kunskapshuset-forlag-slapper-den-viktiga-boken-att-oppna-sitt-hem-och-hjarta",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:15",
+      "ticker": "ORK",
+      "full_ticker": "ORK.OL",
+      "issuer_name": "Orkla ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Orkla ASA   salg fra egenbeholdning i ORK89 (ISIN NO0012862772, 2023-2028)",
+      "url": "https://newsweb.oslobors.no/message/688027",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:15",
+      "ticker": "ORK",
+      "full_ticker": "ORK.OL",
+      "issuer_name": "Orkla ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Orkla ASA   sale from own account in ORK89 (ISIN NO0012862772, 2023-2028)",
+      "url": "https://newsweb.oslobors.no/message/688026",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:07",
+      "ticker": "SAGA-A",
+      "full_ticker": "SAGA-A.ST",
+      "issuer_name": "AB Sagax (publ)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i AB Sagax",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-ab-sagax-9b9c16fa",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:05",
+      "ticker": "LIFCO-B",
+      "full_ticker": "LIFCO-B.ST",
+      "issuer_name": "Lifco AB (publ)",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Lifco förvärvar EKL i Tyskland",
+      "url": "https://mfn.se/a/lifco/lifco-forvarvar-ekl-i-tyskland",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:00",
+      "ticker": "AIK FOTBOLL",
+      "full_ticker": "",
+      "issuer_name": "AIK Fotboll",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "AIK Fotboll ansöker om byte av marknadsplats för dess aktie",
+      "url": "https://mfn.se/cis/a/aik-fotboll/aik-fotboll-ansoker-om-byte-av-marknadsplats-for-dess-aktie-83fc1e91",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 15:00",
+      "ticker": "ACAD",
+      "full_ticker": "ACAD.ST",
+      "issuer_name": "AcadeMedia",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Kommuniké från årsstämma i AcadeMedia AB (publ)",
+      "url": "https://mfn.se/a/academedia/kommunike-fran-arsstamma-i-academedia-ab-publ-1",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 14:45",
+      "ticker": "ATORX",
+      "full_ticker": "ATORX.ST",
+      "issuer_name": "Alligator Bioscience",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Alligator Bioscience kommenterar doseringen av första patienten i Henlius fas 2-studie med HLX22 vid HER2-positiv kolorektalcancer",
+      "url": "https://mfn.se/a/alligator-bioscience/alligator-bioscience-kommenterar-doseringen-av-forsta-patienten-i-henlius-fas-2-studie-med-hlx22-vid-her2-positiv-kolorektalcancer",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 14:44",
+      "ticker": "SCA-B",
+      "full_ticker": "SCA-B.ST",
+      "issuer_name": "SCA",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Svenska Cellulosa Aktiebolaget SCA",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-svenska-cellulosa-aktiebolaget-sca-ccdb3cce",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-02 14:36",
       "ticker": "SAGA",
       "full_ticker": "SAGA.OL",
       "issuer_name": "Saga Pure ASA",
       "exchange": "Oslo Börs (NewsWeb)",
       "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Saga Pure ASA: Status share buyback offer",
-      "url": "https://newsweb.oslobors.no/message/687937",
+      "category": "INNSIDEINFORMASJON",
+      "title": "Saga Pure ASA: Extension of the offer period in the share buyback offer",
+      "url": "https://newsweb.oslobors.no/message/688025",
       "in_portfolio": false,
       "is_candidate": false
     },
     {
-      "published": "2026-12-01 16:48",
-      "ticker": "SBO",
-      "full_ticker": "SBO.OL",
-      "issuer_name": "Selvaag Bolig ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Selvaag Bolig ASA - Resultat av tilbud om tilbakekjøp av aksjer",
-      "url": "https://newsweb.oslobors.no/message/687936",
+      "published": "2026-12-02 14:34",
+      "ticker": "BILI-A",
+      "full_ticker": "BILI-A.ST",
+      "issuer_name": "Bilia",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Bilia AB",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-bilia-ab-12efa05e",
       "in_portfolio": false,
       "is_candidate": false
     },
     {
-      "published": "2026-12-01 16:48",
-      "ticker": "SBO",
-      "full_ticker": "SBO.OL",
-      "issuer_name": "Selvaag Bolig ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Selvaag Bolig ASA - Result of offer to buy back shares",
-      "url": "https://newsweb.oslobors.no/message/687935",
+      "published": "2026-12-02 14:32",
+      "ticker": "HEXA-B",
+      "full_ticker": "HEXA-B.ST",
+      "issuer_name": "Hexagon AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Hexagon Aktiebolag",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-hexagon-aktiebolag-ffcdcb8b",
       "in_portfolio": false,
-      "is_candidate": false
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-02 12:30",
+      "ticker": "ESSITY-B",
+      "full_ticker": "ESSITY-B.ST",
+      "issuer_name": "Essity AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Essity får prestigefyllt erkännande för ansvarsfulla skogsfiberinköp",
+      "url": "https://mfn.se/cis/a/essity/essity-far-prestigefyllt-erkannande-for-ansvarsfulla-skogsfiberinkop-6b2ad49d",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-02 09:30",
+      "ticker": "IVSO",
+      "full_ticker": "IVSO.ST",
+      "issuer_name": "Invisio AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "INVISIO meddelar att vd kommer att gå i pension och att rekryteringen av en efterträdare inleds",
+      "url": "https://mfn.se/a/invisio/invisio-meddelar-att-vd-kommer-att-ga-i-pension-och-att-rekryteringen-av-en-eftertradare-inleds",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-02 08:05",
+      "ticker": "ASSA-B",
+      "full_ticker": "ASSA-B.ST",
+      "issuer_name": "ASSA ABLOY AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "ASSA ABLOY förvärvar Rocky Mountain Hardware i USA",
+      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-forvarvar-rocky-mountain-hardware-i-usa-a64638c0",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-02 08:00",
+      "ticker": "ASSA-B",
+      "full_ticker": "ASSA-B.ST",
+      "issuer_name": "ASSA ABLOY AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "ASSA ABLOY's förvärv av Gunnebo Entrance Control genomfört",
+      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloys-forvarv-av-gunnebo-entrance-control-genomfort-9522c012",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-02 06:30",
+      "ticker": "SEB-A",
+      "full_ticker": "SEB-A.ST",
+      "issuer_name": "Skandinaviska Enskilda Banken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "SEB: Börsen gör hushållen rikare än någonsin",
+      "url": "https://mfn.se/cis/a/seb/seb-borsen-gor-hushallen-rikare-an-nagonsin-b3b8493e",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-02 06:00",
+      "ticker": "SHB-A",
+      "full_ticker": "SHB-A.ST",
+      "issuer_name": "Svenska Handelsbanken ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Handelsbanken: Återhämtningen för skogsindustrin tar fart 2027",
+      "url": "https://mfn.se/cis/a/handelsbanken/handelsbanken-aterhamtningen-for-skogsindustrin-tar-fart-2027-ff12fb73",
+      "in_portfolio": false,
+      "is_candidate": true
     },
     {
       "published": "2026-12-01 08:30",
@@ -6796,32 +6939,6 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-30 08:30",
-      "ticker": "DNB",
-      "full_ticker": "DNB.OL",
-      "issuer_name": "DNB Bank ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "DNB Bank ASA - status of share buy-back programme after week 48 2026",
-      "url": "https://newsweb.oslobors.no/message/687749",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-30 08:30",
-      "ticker": "DNB",
-      "full_ticker": "DNB.OL",
-      "issuer_name": "DNB Bank ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "DNB Bank ASA - status for tilbakekjøpsprogram etter uke 48 2026",
-      "url": "https://newsweb.oslobors.no/message/687748",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
       "published": "2026-11-30 08:00",
       "ticker": "AZN",
       "full_ticker": "AZN.ST",
@@ -6831,19 +6948,6 @@
       "category": "BOLAGSMEDDELANDE / IR",
       "title": "AstraZeneca: Orpathys plus Tagrisso granted Priority Review in the US for patients with MET-driven EGFR-mutated lung cancer after progression on Tagrisso",
       "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso-27dfc864",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-30 08:00",
-      "ticker": "ESSITY-B",
-      "full_ticker": "ESSITY-B.ST",
-      "issuer_name": "Essity AB ser. B",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Essity: Omvandling av aktier",
-      "url": "https://mfn.se/cis/a/essity/essity-omvandling-av-aktier-9439948d",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -7095,32 +7199,6 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-23 08:30",
-      "ticker": "DNB",
-      "full_ticker": "DNB.OL",
-      "issuer_name": "DNB Bank ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "DNB Bank ASA - status of share buy-back programme after week 47 2026",
-      "url": "https://newsweb.oslobors.no/message/687151",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-23 08:30",
-      "ticker": "DNB",
-      "full_ticker": "DNB.OL",
-      "issuer_name": "DNB Bank ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "DNB Bank ASA - status for tilbakekjøpsprogram etter uke 47 2026",
-      "url": "https://newsweb.oslobors.no/message/687150",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
       "published": "2026-11-23 08:05",
       "ticker": "AZN",
       "full_ticker": "AZN.ST",
@@ -7226,19 +7304,6 @@
     },
     {
       "published": "2026-11-18 08:30",
-      "ticker": "IVSO",
-      "full_ticker": "IVSO.ST",
-      "issuer_name": "Invisio AB",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "INVISIO erhåller kanadensisk order värd 93 MSEK",
-      "url": "https://mfn.se/a/invisio/invisio-erhaller-kanadensisk-order-vard-93-msek",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-18 08:30",
       "ticker": "TELIA",
       "full_ticker": "TELIA.ST",
       "issuer_name": "Telia Company AB",
@@ -7316,6 +7381,19 @@
       "is_candidate": true
     },
     {
+      "published": "2026-11-16 13:16",
+      "ticker": "NOD",
+      "full_ticker": "NOD.OL",
+      "issuer_name": "Nordic Semiconductor ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Financial calendar",
+      "url": "https://newsweb.oslobors.no/message/686603",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
       "published": "2026-11-16 08:30",
       "ticker": "AXFO",
       "full_ticker": "AXFO.ST",
@@ -7369,19 +7447,6 @@
     },
     {
       "published": "2026-11-12 08:00",
-      "ticker": "ASSA-B",
-      "full_ticker": "ASSA-B.ST",
-      "issuer_name": "ASSA ABLOY AB ser. B",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "ASSA ABLOY förvärvar Rometal i Brasilien",
-      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-forvarvar-rometal-i-brasilien-4fb70837",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-12 08:00",
       "ticker": "SWED-A",
       "full_ticker": "SWED-A.ST",
       "issuer_name": "Swedbank AB ser. A",
@@ -7403,19 +7468,6 @@
       "category": "ORDER / FÖRVÄRV",
       "title": "Saab receives order for advanced live training systems from Denmark",
       "url": "https://mfn.se/cis/a/saab/saab-receives-order-for-advanced-live-training-systems-from-denmark-ec6519f7",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-11 06:00",
-      "ticker": "SHB-A",
-      "full_ticker": "SHB-A.ST",
-      "issuer_name": "Svenska Handelsbanken ser. A",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Handelsbanken: Stigande räntor slår ojämnt mot fastighetsmarknaden",
-      "url": "https://mfn.se/cis/a/handelsbanken/handelsbanken-stigande-rantor-slar-ojamnt-mot-fastighetsmarknaden-4ccafb8c",
       "in_portfolio": false,
       "is_candidate": true
     },
@@ -7563,19 +7615,6 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-02 06:30",
-      "ticker": "SEB-A",
-      "full_ticker": "SEB-A.ST",
-      "issuer_name": "Skandinaviska Enskilda Banken ser. A",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "SEB: Färre tror på stigande bostadspriser",
-      "url": "https://mfn.se/cis/a/seb/seb-farre-tror-pa-stigande-bostadspriser-4fc73b77",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
       "published": "2026-10-30 10:00",
       "ticker": "VOLV-B",
       "full_ticker": "VOLV-B.ST",
@@ -7585,19 +7624,6 @@
       "category": "ÅTERKÖP / KAPITAL",
       "title": "Nytt antal röster i AB Volvo",
       "url": "https://mfn.se/cis/a/volvo/nytt-antal-roster-i-ab-volvo-594e7e98",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-10-27 08:00",
-      "ticker": "ASSA-B",
-      "full_ticker": "ASSA-B.ST",
-      "issuer_name": "ASSA ABLOY AB ser. B",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "DELÅRSRAPPORT",
-      "title": "ASSA ABLOY: Kvartalsrapport Q3 2026",
-      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-kvartalsrapport-q3-2026-38e4cca0",
       "in_portfolio": false,
       "is_candidate": true
     },
