@@ -1237,23 +1237,34 @@ function renderModelsAndNews() {
   const modelGrid = document.getElementById("model-grid");
   if (modelGrid) {
     modelGrid.innerHTML = (appData.model_portfolios || [])
-      .map(
-        (m) => `
+      .map((m) => {
+        const picks = m.picks || m.tickers || [];
+        const inn = (m.changes_in || []).join(", ");
+        const ut = (m.changes_out || []).join(", ");
+        const changeLine =
+          inn || ut
+            ? `<div class="stock-meta">In: ${inn || "–"} · Ut: ${ut || "–"}</div>`
+            : "";
+        const source = m.source_url
+          ? `<a href="${m.source_url}" target="_blank" rel="noopener" style="color:#38bdf8;font-size:0.8rem;">Källa &rarr;</a>`
+          : "";
+        return `
       <div class="stock-card">
         <div class="stock-header">
           <div>
             <div class="stock-title">${m.broker}</div>
-            <div class="stock-meta">${m.name} · Uppdaterad ${m.updated}</div>
+            <div class="stock-meta">${m.name} · Uppdaterad ${m.updated || m.published || "–"}</div>
           </div>
-          <a href="${m.source_url}" target="_blank" rel="noopener" style="color:#38bdf8;font-size:0.8rem;">Källa &rarr;</a>
+          ${source}
         </div>
-        <p style="font-size:0.84rem;color:#cbd5e1;">${m.highlights}</p>
+        <p style="font-size:0.84rem;color:#cbd5e1;">${m.highlights || m.notes || ""}</p>
+        ${changeLine}
         <div class="pill-list">
-          ${(m.picks || []).map((p) => `<span class="pill">${p}</span>`).join("")}
+          ${picks.map((p) => `<span class="pill">${p}</span>`).join("")}
         </div>
       </div>
-    `
-      )
+    `;
+      })
       .join("");
   }
 

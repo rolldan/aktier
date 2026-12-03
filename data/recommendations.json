@@ -35,7 +35,15 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-03T11:18:07+01:00"
+    "last_rss_check": "2026-12-03T11:18:07+01:00",
+    "model_portfolios_updated": "2026-12-03",
+    "model_portfolios_week": 49,
+    "model_portfolios_sources": {
+      "dnb_carnegie_week_49": "https://www.dnb.no/markets/analyser/aksjetips",
+      "dnb_carnegie_week_49_pdf": "https://content.dnb.no/docs/11439512/anbefalte-aksjer-uke-49.pdf",
+      "pareto_december_2026": "https://paretosec.no/manedsportefoljen/paretoportefoljen-desember-2026",
+      "abg_best_ideas_dec_2026": "https://www.finansavisen.no/finans/2026/12/01/8399839/abg-sundal-collier-dette-er-de-beste-aksjene-pa-oslo-bors"
+    }
   },
   "watchlist": [
     "INVE-B.ST",
@@ -55,6 +63,7 @@
       "broker": "Handelsbanken",
       "name": "Svenska Fokuslistan & Sektorfavoriter",
       "updated": "2026-11-18",
+      "published": "2026-11-18",
       "source_url": "https://www.handelsbanken.se/",
       "picks": [
         "INVE-B.ST",
@@ -66,12 +75,25 @@
         "IVSO.ST",
         "ASSA-B.ST"
       ],
+      "tickers": [
+        "INVE-B.ST",
+        "VOLV-B.ST",
+        "ATCO-A.ST",
+        "AZN.ST",
+        "AXFO.ST",
+        "SYNSAM.ST",
+        "IVSO.ST",
+        "ASSA-B.ST"
+      ],
+      "changes_in": [],
+      "changes_out": [],
       "highlights": "Handelsbanken kombinerar svenska kvalitetsverkstäder (Atlas Copco, Volvo, Assa Abloy) med defensiv tillväxt i AstraZeneca och Axfood samt mindre tillväxtbolag som Synsam och Invisio."
     },
     {
       "broker": "Swedbank / Kepler Cheuvreux",
       "name": "Aktiellt — Svenska & Nordiska Toppval",
       "updated": "2026-11-20",
+      "published": "2026-11-20",
       "source_url": "https://www.aktieanalys.se/",
       "picks": [
         "INVE-B.ST",
@@ -83,55 +105,139 @@
         "EVO.ST",
         "SKA-B.ST"
       ],
+      "tickers": [
+        "INVE-B.ST",
+        "VOLV-B.ST",
+        "SAAB-B.ST",
+        "SAND.ST",
+        "ESSITY-B.ST",
+        "NDA-SE.ST",
+        "EVO.ST",
+        "SKA-B.ST"
+      ],
+      "changes_in": [],
+      "changes_out": [],
       "highlights": "Swedbank och Kepler Cheuvreux lyfter fram Investor, Volvo, Saab, Sandvik och Essity på Stockholmsbörsen med stöd av starka balansräkningar och stigande vinstestimat inför 2027."
     },
     {
       "broker": "DNB Carnegie",
-      "name": "Nordiska & Svenska Kärninnehav (November 2026)",
-      "published": "2026-11-23",
-      "tickers": [
-        "INVE-B.ST",
-        "VOLV-B.ST",
-        "ATCO-A.ST",
-        "AZN.ST",
-        "SYNSAM.ST",
-        "IVSO.ST",
+      "name": "Paul Harpers veckoportfölj (vecka 49) — Oslo",
+      "updated": "2026-11-30",
+      "published": "2026-11-30",
+      "week": 49,
+      "source_url": "https://www.dnb.no/markets/analyser/aksjetips",
+      "source_pdf": "https://content.dnb.no/docs/11439512/anbefalte-aksjer-uke-49.pdf",
+      "picks": [
+        "AKRBP.OL",
+        "B2I.OL",
+        "ELK.OL",
+        "KIT.OL",
         "KOG.OL",
+        "MOWI.OL",
         "NOD.OL",
-        "SALM.OL"
+        "SALM.OL",
+        "VAR.OL"
+      ],
+      "tickers": [
+        "AKRBP.OL",
+        "B2I.OL",
+        "ELK.OL",
+        "KIT.OL",
+        "KOG.OL",
+        "MOWI.OL",
+        "NOD.OL",
+        "SALM.OL",
+        "VAR.OL"
       ],
       "changes_in": [
-        "SYNSAM.ST",
-        "KIT.OL"
+        "VAR.OL"
       ],
       "changes_out": [
-        "DOFG.OL"
-      ]
+        "EQNR.OL"
+      ],
+      "highlights": "Vecka 49: Equinor ut, Vår Energi in. Offentlig Oslo-portfölj från Paul Harper (DNB Carnegie), publicerad 30.11.2026."
     },
     {
       "broker": "Pareto Securities",
-      "name": "Nordisk Månadsportfölj (November 2026)",
-      "published": "2026-11-02",
-      "tickers": [
-        "SAAB-B.ST",
-        "INVE-B.ST",
-        "VOLV-B.ST",
-        "KOG.OL",
-        "DNB.OL",
+      "name": "Månadsportfölj december 2026 — Oslo",
+      "updated": "2026-12-01",
+      "published": "2026-12-01",
+      "source_url": "https://paretosec.no/manedsportefoljen/paretoportefoljen-desember-2026",
+      "picks": [
         "AKRBP.OL",
         "BAKKA.OL",
-        "VEND.OL",
-        "SCATC.OL",
-        "LINK.OL"
-      ],
-      "changes_in": [
+        "CMBTO.OL",
+        "DNB.OL",
+        "ENDUR.OL",
         "KOG.OL",
+        "KMAR.OL",
+        "NHY.OL",
+        "ODL.OL",
+        "SCATC.OL",
         "VEND.OL"
       ],
+      "tickers": [
+        "AKRBP.OL",
+        "BAKKA.OL",
+        "CMBTO.OL",
+        "DNB.OL",
+        "ENDUR.OL",
+        "KOG.OL",
+        "KMAR.OL",
+        "NHY.OL",
+        "ODL.OL",
+        "SCATC.OL",
+        "VEND.OL"
+      ],
+      "changes_in": [
+        "NHY.OL"
+      ],
       "changes_out": [
-        "ENVIP.OL",
-        "NOD.OL"
-      ]
+        "LINK.OL"
+      ],
+      "highlights": "December: LINK Mobility ut, Norsk Hydro in. Paretos offentliga månadsportfölj 01.12.2026."
+    },
+    {
+      "broker": "ABG Sundal Collier",
+      "name": "Best ideas december 2026 — Oslo",
+      "updated": "2026-12-01",
+      "published": "2026-12-01",
+      "source_url": "https://www.finansavisen.no/finans/2026/12/01/8399839/abg-sundal-collier-dette-er-de-beste-aksjene-pa-oslo-bors",
+      "picks": [
+        "DNB.OL",
+        "GJF.OL",
+        "MOWI.OL",
+        "VEND.OL",
+        "BOHUS.OL",
+        "DOFG.OL",
+        "HAUTO.OL",
+        "NOD.OL",
+        "TGS.OL"
+      ],
+      "tickers": [
+        "DNB.OL",
+        "GJF.OL",
+        "MOWI.OL",
+        "VEND.OL",
+        "BOHUS.OL",
+        "DOFG.OL",
+        "HAUTO.OL",
+        "NOD.OL",
+        "TGS.OL"
+      ],
+      "changes_in": [
+        "DNB.OL",
+        "GJF.OL",
+        "MOWI.OL",
+        "VEND.OL",
+        "BOHUS.OL",
+        "DOFG.OL",
+        "HAUTO.OL",
+        "NOD.OL",
+        "TGS.OL"
+      ],
+      "changes_out": [],
+      "highlights": "Large: DNB, Gjensidige, Mowi, Vend. Small/mid: Bohus, DOF Group, Höegh Autoliners, Nordic Semiconductor, TGS. Strategirapport 01.12.2026 via Finansavisen/TDN."
     }
   ],
   "daily_values": [],
