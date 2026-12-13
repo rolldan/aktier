@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-12T20:29:02+01:00",
+    "updated_at": "2026-12-13T09:29:32+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-12T20:29:02+01:00",
+    "last_rss_check": "2026-12-13T09:29:32+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 409.1,
       "day_change_pct": -0.66,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 341.6,
       "day_change_pct": -0.15,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 189.95,
       "day_change_pct": -0.68,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1933.5,
       "day_change_pct": 0.18,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 721.4,
       "day_change_pct": -0.35,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 62.5,
       "day_change_pct": 0.16,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 200.2,
       "day_change_pct": 1.6,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 839.2,
       "day_change_pct": -1.5,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 401.6,
       "day_change_pct": -0.45,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 344.6,
       "day_change_pct": -1.48,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 106.7,
       "day_change_pct": -0.42,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 887.6,
       "day_change_pct": -0.27,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 181.05,
       "day_change_pct": -1.66,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 210.8,
       "day_change_pct": -2.66,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 410.2,
       "day_change_pct": -1.9,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 160.4,
       "day_change_pct": -1.0,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 106.5,
       "day_change_pct": -0.89,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 291.0,
       "day_change_pct": 0.14,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 458.2,
       "day_change_pct": -0.98,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 552.4,
       "day_change_pct": -3.01,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 286.2,
       "day_change_pct": 0.12,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 400.1,
       "day_change_pct": -3.07,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 177.5,
       "day_change_pct": -0.23,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 325.2,
       "day_change_pct": -3.2,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 589.5,
       "day_change_pct": -2.04,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5468,7 +5468,7 @@
       },
       "prev_close": 10.14,
       "day_change_pct": -1.18,
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,7 +6493,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Nov (-1.3 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-12 20:29 CET",
+      "price_updated_at": "2026-12-13 09:29 CET",
       "day_change_sek": 0.0
     }
   ],
@@ -6742,19 +6742,6 @@
       "category": "BOLAGSMEDDELANDE / IR",
       "title": "CombinedX: Ninetech Sold at ~7x Pro Forma EBITA, Leaving an ERP Core",
       "url": "https://mfn.se/a/redeye/combinedx-ninetech-sold-at-7x-pro-forma-ebita-leaving-an-erp-core",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-11 17:00",
-      "ticker": "SCIB",
-      "full_ticker": "SCIB.ST",
-      "issuer_name": "Scibase Holding",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "SciBase: Fredrik Mella appointed as new CEO",
-      "url": "https://mfn.se/a/redeye/scibase-fredrik-mella-appointed-as-new-ceo",
       "in_portfolio": false,
       "is_candidate": false
     },
@@ -7863,6 +7850,26 @@
       "detected_target": null
     },
     {
+      "published": "2026-12-07",
+      "source": "Finansavisen",
+      "broker": "SB1 Markets",
+      "title": "ODFJELL SE: SB1 MARKETS TAR OPP DEKNING MED KJØP, KURSMÅL 145 - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1pRMFZqaEtST0UwYzNZY3B5OGY1MG5HcHViRU5ZM3dZSzFXSWpYQnRFSk5mN0phMk1fcUlEZFg0NDN2ZWNkM0ZzeWd0Vk5wQlBXWW1CUFdpb1RDd3JWT19kUlpHVE41dnFYd2cwVU5wQnB2QW5kZ0c1NkJwOVZIYVpDYVdpR1U5Wnk1ZGlaMS1IY2p4b2VJMjRuZHBBdlF4OFNIZXNEd1FmRHJzSzhlbQ?oc=5",
+      "detected_ticker": null,
+      "detected_rating": "KÖP",
+      "detected_target": 145.0
+    },
+    {
+      "published": "2026-12-07",
+      "source": "Finansavisen",
+      "broker": "SB1 Markets",
+      "title": "STOLT-NIELSEN: SB1 MARKETS STARTER DEKNING MED KJØP, KURSMÅL 400 - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0NzbXZUYlRvOWVjSFo4cHh1UFFPSGxpaW5OMGVkWWRrcnRiT0EyYlZsY2VoY1RuNkp1MzdhSDFpSE85dDRRLXJNNngtbkFhc2w2ck11NmJPLWYyOXpGV2NjQUZuUTNZN3NTNG85amlpeEZoTjR0eEFwNVM5YlFpLXJkYlFyZ09fSEdBMnBxVXlEMVlOOXZETEZDSU54TEhTMENzZklCNm1zOHdyNDVSbDh3QVI?oc=5",
+      "detected_ticker": null,
+      "detected_rating": "KÖP",
+      "detected_target": 400.0
+    },
+    {
       "published": "2026-12-03",
       "source": "Finansavisen",
       "broker": "DNB Carnegie",
@@ -8153,6 +8160,16 @@
       "detected_target": null
     },
     {
+      "published": "2026-11-27",
+      "source": "Finansavisen",
+      "broker": "DNB Carnegie",
+      "title": "ENVIPCO: DNB CARNEGIE NEDJUSTERER KURSMÅL TIL 30 (55) - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNTQ3Qmk3dTUxSzBHU1FNM3ZjSW5KWTYyc0MtSHFOeUt0WFhYaFl4YzdzcGJneVJZa1k3Q3E5SzlaTE9MUTZmVWZvQlhzQ19mSXoxNWZnWHByMmUtc0MyV0swRm5YbkpQUzYxRUMyemhQdjl5Tkx5Y1JKekRCcGxtdTM3d2dCTHBWQ1d3M013RFoxbFhnV2oyYlZCNGdLMTdyenluUg?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
       "published": "2026-11-26",
       "source": "Börsvärlden",
       "broker": "Pareto Securities",
@@ -8170,6 +8187,16 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHdmZfcWJXc0JhZDliYlZETW1JVWhleEhYdHM3b2pncTBvQUUtM1VyREVzNW90T2RYWS13RjhIT09YYmNWQk9ZSnJ2TVo2elVxWUNfenpudExBX3hGMVd6NlI4X1k?oc=5",
       "detected_ticker": "SYNSAM.ST",
       "detected_rating": "SÄLJ",
+      "detected_target": null
+    },
+    {
+      "published": "2026-11-26",
+      "source": "Finansavisen",
+      "broker": "DNB Carnegie",
+      "title": "MPCC: DNB CARNEGIE HØYNER KURSMÅL TIL 21,1, PARETO NEDJUSTERER TIL 30 - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHpmX0ZiTmtuNDg5bnJLcnJ4UzNVZWI0cTVXOE9JT3lpdVB2SkVNc29VQzhXQmNJN1lRdFdjNnFpQWtWWVM4RUIwUXN3b1JwVmRrZHdqdDhPbk96c2xQN29aMDBSTVB0WEZOVURSMVdIM2VGU01RNFp5UldrTW4xVzBPcmV4VG14UE93cmlxakljLXZxak9Bek9qci1ZTVJBTTNWd1N1X2dlaHhpWGY4U0JncHAtODRiZFBv?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
       "detected_target": null
     },
     {
@@ -8230,46 +8257,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVHQxeUZUYXpNRkh6eVdmU1FLY2lCNDZMbE1FXzdqaGlxX2x1X21Cbk1vWFpRQjVKY09FTTkxQzl4aHRLNUVTSkN5OC1XQ2VjLWZFOFAwV25EbFZwbWFwZkxiVlIzYVBXbW1rMW43NldsdGpkWE9uN3dNcjBmLWxQOU1RQkFzOXZuWjU5YjhxMVlBVktTVXFteGw1c2pKOGZGaWUyLWJ6WlVCRDI1WUk0?oc=5",
       "detected_ticker": null,
       "detected_rating": "BEHÅLL",
-      "detected_target": null
-    },
-    {
-      "published": "2026-11-25",
-      "source": "Finansavisen",
-      "broker": "ABG Sundal Collier",
-      "title": "TOMRA: ABG NEDGRADERER TIL HOLD, PARETO OG ARCTIC SENKER KURSMÅL - Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnJRX3Z6YzhWWC1ZRU5xalpzOUg0RUNsc3dGQUZEMjVTOW1NeHM2ZU9XTU9QQWNwQXFvSkFIOW5QaUVfZkwwdkZla0RudnhleEtrX090TTNxOE00YllLRnYzV091N21EOWwtaU5MNnpkVjFUMWNnZ2F0djZMY0JfUUU5VjU0UU0zZ0pVOThkYjZJYzhXQm1vdWRtMEFJUmZjMHlJamVxUFRHUkktTGt1ZllYWjI?oc=5",
-      "detected_ticker": null,
-      "detected_rating": "BEHÅLL",
-      "detected_target": null
-    },
-    {
-      "published": "2026-11-25",
-      "source": "Finansavisen",
-      "broker": "DNB Carnegie",
-      "title": "GRIEG SEAFOOD: DNB CARNEGIE NEDGRADERER TIL HOLD, KURSMÅL 23 (30) - Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVBiUVB3Yi1WTVgyWTB2ZFBLTXFWV1ZBeC12aExrck1PUnllNDhxUHhLQzNuMGlRVWxtQTRzZXppNkxMSEhJVENUNzVkek12ZEg3OTBUN3VyWUZtUElKMGd0YktIdHJScUJTN2NqNUVzR3R0NGkxUU5PSFMwT3FycDI5d1lqMjI3TGtiMVFRZGlIY0JTWHVEVm5vcUo1YnE5X0pGV1FSMjF5ZUxYSW1ocEw1cw?oc=5",
-      "detected_ticker": "DNB.OL",
-      "detected_rating": "BEHÅLL",
-      "detected_target": 23.0
-    },
-    {
-      "published": "2026-11-24",
-      "source": "Placera.se",
-      "broker": null,
-      "title": "Boliden köpstämplas – dagens aktierekommendationer - Placera.se",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2JadmpLUFRLU0pWVXVSTVBTZUpvWW45d0ZDZjNuNEViZzd5c2hycFY1NWdYeVZiNXoydzVMUW5FMDBiSUctXzV2S2ZYb0pSc0h2TGplOHJ1ajdMbFpXZFhqR1VPTHBpRlY0MVFxZXJCOVA3N1p3anVXVWc2X2o2WVRwcWpZMTNaQ0lvSG15UElSdVNl?oc=5",
-      "detected_ticker": "BOL.ST",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-11-24",
-      "source": "Nyheter24",
-      "broker": "Handelsbanken",
-      "title": "Handelsbanken höjer kortavgifterna – så mycket dyrare blir det - Nyheter24",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0lkdFZuRVN5cDVaOXdBZWxWS3UwRUE2UmlSNzdpaHNXYTlqT0tCZHhUaTJWLTFtWTh4NHRUX3hrMlBXOWZkUWNtV3dqRDd0RmE3MzBKRTVISWw5TkxJRW45V1VXYWZtdEV1YUtzcXd1Q0hDd21NUnJJR0Q2Y2gwYTJ1NDFRbV80ak5HUUNmZThUSDY3eTVKUzAyN2dRMVRVSEIzMzFnMVo?oc=5",
-      "detected_ticker": null,
-      "detected_rating": null,
       "detected_target": null
     }
   ],
