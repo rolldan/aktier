@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-13T09:29:32+01:00",
+    "updated_at": "2026-12-14T01:45:46+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,10 +13,10 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.0487,
-      "DKK": 1.5044,
+      "NOK": 1.0471,
+      "DKK": 1.5052,
       "EUR": 11.27,
-      "USD": 10.44
+      "USD": 10.45
     },
     "rules": {
       "max_single_stock_pct": 15.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-13T09:29:32+01:00",
+    "last_rss_check": "2026-12-14T01:45:46+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 409.1,
       "day_change_pct": -0.66,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 341.6,
       "day_change_pct": -0.15,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 189.95,
       "day_change_pct": -0.68,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1933.5,
       "day_change_pct": 0.18,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 721.4,
       "day_change_pct": -0.35,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 62.5,
       "day_change_pct": 0.16,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 200.2,
       "day_change_pct": 1.6,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 839.2,
       "day_change_pct": -1.5,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 401.6,
       "day_change_pct": -0.45,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 344.6,
       "day_change_pct": -1.48,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 106.7,
       "day_change_pct": -0.42,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 887.6,
       "day_change_pct": -0.27,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 181.05,
       "day_change_pct": -1.66,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 210.8,
       "day_change_pct": -2.66,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 410.2,
       "day_change_pct": -1.9,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 160.4,
       "day_change_pct": -1.0,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 106.5,
       "day_change_pct": -0.89,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 291.0,
       "day_change_pct": 0.14,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 458.2,
       "day_change_pct": -0.98,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 552.4,
       "day_change_pct": -3.01,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 286.2,
       "day_change_pct": 0.12,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 400.1,
       "day_change_pct": -3.07,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 177.5,
       "day_change_pct": -0.23,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 325.2,
       "day_change_pct": -3.2,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 589.5,
       "day_change_pct": -2.04,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5468,7 +5468,7 @@
       },
       "prev_close": 10.14,
       "day_change_pct": -1.18,
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,11 +6493,63 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Nov (-1.3 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-13 09:29 CET",
+      "price_updated_at": "2026-12-14 01:45 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2026-12-13 17:30",
+      "ticker": "CANTA",
+      "full_ticker": "CANTA.ST",
+      "issuer_name": "Cantargia",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Cantargia meddelar uppdaterade kliniska resultat för nadunolimab vid MDS och AML presenterade av MD Anderson på ASH 2026",
+      "url": "https://mfn.se/a/cantargia/cantargia-meddelar-uppdaterade-kliniska-resultat-for-nadunolimab-vid-mds-och-aml-presenterade-av-md-anderson-pa-ash-2026",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-13 16:45",
+      "ticker": "SOBI",
+      "full_ticker": "SOBI.ST",
+      "issuer_name": "Swedish Orphan Biovitrum",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Swedish Orphan Biovitrum AB: Sobi utser Tolga Tanguler till ny vd och koncernchef",
+      "url": "https://mfn.se/cis/a/swedish-orphan-biovitrum/swedish-orphan-biovitrum-ab-sobi-utser-tolga-tanguler-till-ny-vd-och-koncernchef-e237077c",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-13 16:32",
+      "ticker": "AZN",
+      "full_ticker": "AZN.ST",
+      "issuer_name": "AstraZeneca PLC",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "AstraZeneca: New data reinforce Calquence as the leading backbone therapy for 1st-line chronic lymphocytic leukaemia, offering durable outcomes and treatment flexibility",
+      "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-new-data-reinforce-calquence-as-the-leading-backbone-therapy-for-1st-line-chronic-lymphocytic-leukaemia-offering-durable-outcomes-and-treatment-flexibility-648889bc",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-12 21:33",
+      "ticker": "SVEA MINING",
+      "full_ticker": "",
+      "issuer_name": "Svea Mining",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Svea Mining AB provides an update following the trading halt on Spotlight Stock Market",
+      "url": "https://mfn.se/cis/a/svea-mining/svea-mining-ab-provides-an-update-following-the-trading-halt-on-spotlight-stock-market-0928e416",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2026-12-12 16:00",
       "ticker": "SKIS-B",
@@ -6677,71 +6729,6 @@
       "category": "BOLAGSMEDDELANDE / IR",
       "title": "Hansa Biopharma: Manufacturing uncertainty in focus ahead of PDUFA date",
       "url": "https://mfn.se/a/carnegie/hansa-biopharma-manufacturing-uncertainty-in-focus-ahead-of-pdufa-date",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-11 17:05",
-      "ticker": "GENO",
-      "full_ticker": "GENO.ST",
-      "issuer_name": "Genovis",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ÅTERKÖP / KAPITAL",
-      "title": "Genovis: Buyback launched, putting idle cash to work",
-      "url": "https://mfn.se/a/redeye/genovis-buyback-launched-putting-idle-cash-to-work",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-11 17:05",
-      "ticker": "EXPRS2",
-      "full_ticker": "EXPRS2.ST",
-      "issuer_name": "ExpreS2ion Biotech Holding AB",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "ExpreS2ion Biotech: Functional antibodies and first signs of clinical activity",
-      "url": "https://mfn.se/a/redeye/expres2ion-biotech-functional-antibodies-and-first-signs-of-clinical-activity",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-11 17:03",
-      "ticker": "G2M",
-      "full_ticker": "G2M.ST",
-      "issuer_name": "Gentoo Media",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Gentoo Media - Notification of trade",
-      "url": "https://mfn.se/cis/a/gentoo-media/gentoo-media-notification-of-trade-fdc2a24d",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-11 17:03",
-      "ticker": "GAPW-B",
-      "full_ticker": "GAPW-B.ST",
-      "issuer_name": "Gapwaves",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Gapwaves: Rights issue 90% subscribed, financing in place",
-      "url": "https://mfn.se/a/redeye/gapwaves-rights-issue-90-subscribed-financing-in-place",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-11 17:01",
-      "ticker": "CX",
-      "full_ticker": "CX.ST",
-      "issuer_name": "CombinedX",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "CombinedX: Ninetech Sold at ~7x Pro Forma EBITA, Leaving an ERP Core",
-      "url": "https://mfn.se/a/redeye/combinedx-ninetech-sold-at-7x-pro-forma-ebita-leaving-an-erp-core",
       "in_portfolio": false,
       "is_candidate": false
     },
@@ -7487,19 +7474,6 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-23 08:05",
-      "ticker": "AZN",
-      "full_ticker": "AZN.ST",
-      "issuer_name": "AstraZeneca PLC",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "AstraZeneca: Nytt behandlingsalternativ tillgängligt för patienter med HER2-positiv bröstcancer i tidigt stadium",
-      "url": "https://mfn.se/cis/a/astrazeneca/astrazeneca-nytt-behandlingsalternativ-tillgangligt-for-patienter-med-her2-positiv-brostcancer-i-tidigt-stadium-346bf0e2",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
       "published": "2026-11-18 17:00",
       "ticker": "ALFA",
       "full_ticker": "ALFA.ST",
@@ -7740,6 +7714,16 @@
       "detected_target": null
     },
     {
+      "published": "2026-12-11",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på Vend - DNB",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV0lzVFRJeEFDaU5jLXUyLTRuZGhpY3E2Rm5Mc00ybHFjRmZHajFFRWFFRlhtZmZ2VVJOQUdvVzhWZEpMeWp0ZkdpZWdZczIxSTh6aEdLN0tGNWgyQjBlLTZQY1dmc1FZRGxQUTVkSXRzVGwyRWx3VGJIMU12NWJnRDI1T0pETE0?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
       "published": "2026-12-10",
       "source": "DNB",
       "broker": null,
@@ -7868,6 +7852,16 @@
       "detected_ticker": null,
       "detected_rating": "KÖP",
       "detected_target": 400.0
+    },
+    {
+      "published": "2026-12-04",
+      "source": "Finansavisen",
+      "broker": "SEB",
+      "title": "AKER BP: SEB NEDGRADERER TIL SELG, KURSMÅL 316 (318) - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFlVVDRUQ1U2aTZoZDgyOW9xQXdkYWdreDFEbkNlN3hObFhVLXNzTTg5Rm5nM0VWUDdxS01QbGdmc2U0amlSWUhQQ0hmekppWHd2bmVmM0RMMjVZQ1lva0JlOFJXLUotT1RYU1FNcjdzUm1kZ3d3MC1OZkR1WF9xSVYtUFdTNG5falEtRmdidE15NFFZb3dOX09PNlNGYUhrWWc?oc=5",
+      "detected_ticker": "SEB-A.ST",
+      "detected_rating": "SÄLJ",
+      "detected_target": 316.0
     },
     {
       "published": "2026-12-03",
@@ -8238,26 +8232,6 @@
       "detected_ticker": "DNB.OL",
       "detected_rating": null,
       "detected_target": 9.0
-    },
-    {
-      "published": "2026-11-25",
-      "source": "Börsvärlden",
-      "broker": "Pareto Securities",
-      "title": "Pareto sänker riktkursen för Verve efter svag rapport - Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXlqcE83Zi1mYklGaF9PNVN1MDdrYWdweXpBdDVJNFU5YXVYajBYMVdrdXV0QkY0WUVORENFMElqdHJJV1hkZEg2NV9UalN3VzBWb2JDWDQzUGY2eFlWSFRfN2pxTjR0OXdLRWI2NWhWdDcyLUhnbmpPQjlucGV4M3lmUTZhV2pRa1RHQ2lUOA?oc=5",
-      "detected_ticker": null,
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-11-25",
-      "source": "Börsvärlden",
-      "broker": "Nordea",
-      "title": "Handelsbanken ser större kapitalrisk i Nordea än marknaden – sänker till behåll - Börsvärlden",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVHQxeUZUYXpNRkh6eVdmU1FLY2lCNDZMbE1FXzdqaGlxX2x1X21Cbk1vWFpRQjVKY09FTTkxQzl4aHRLNUVTSkN5OC1XQ2VjLWZFOFAwV25EbFZwbWFwZkxiVlIzYVBXbW1rMW43NldsdGpkWE9uN3dNcjBmLWxQOU1RQkFzOXZuWjU5YjhxMVlBVktTVXFteGw1c2pKOGZGaWUyLWJ6WlVCRDI1WUk0?oc=5",
-      "detected_ticker": null,
-      "detected_rating": "BEHÅLL",
-      "detected_target": null
     }
   ],
   "brokers": [
