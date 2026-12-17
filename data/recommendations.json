@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-17T19:20:00+01:00",
+    "updated_at": "2026-12-17T23:44:19+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,10 +13,10 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.0528,
-      "DKK": 1.5114,
+      "NOK": 1.046,
+      "DKK": 1.5118,
       "EUR": 11.32,
-      "USD": 10.56
+      "USD": 10.55
     },
     "rules": {
       "max_single_stock_pct": 15.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-17T19:20:00+01:00",
+    "last_rss_check": "2026-12-17T23:44:19+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 405.45,
       "day_change_pct": 1.46,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 331.1,
       "day_change_pct": -0.24,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 183.45,
       "day_change_pct": 2.51,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1855.5,
       "day_change_pct": -0.51,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 708.0,
       "day_change_pct": -0.49,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 63.0,
       "day_change_pct": -2.7,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 204.2,
       "day_change_pct": 1.37,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 812.6,
       "day_change_pct": 2.58,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 384.4,
       "day_change_pct": 0.31,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 330.7,
       "day_change_pct": 2.93,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 106.6,
       "day_change_pct": 0.84,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 891.0,
       "day_change_pct": 0.61,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 173.2,
       "day_change_pct": 1.01,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 196.7,
       "day_change_pct": 0.81,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 380.5,
       "day_change_pct": -0.32,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 151.4,
       "day_change_pct": 0.5,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 104.7,
       "day_change_pct": 1.34,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 293.2,
       "day_change_pct": -0.72,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 428.1,
       "day_change_pct": 3.32,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 519.6,
       "day_change_pct": 2.16,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 278.0,
       "day_change_pct": 0.43,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 390.8,
       "day_change_pct": -2.51,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 183.5,
       "day_change_pct": 2.23,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 307.7,
       "day_change_pct": 0.91,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 532.5,
       "day_change_pct": 2.44,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5466,9 +5466,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+4.0 %, positiv i 70 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-6.1 %) och Jan (-2.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+7.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 9.76,
-      "day_change_pct": 2.15,
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "prev_close": 9.98,
+      "day_change_pct": -0.1,
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,11 +6493,154 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Nov (-1.1 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-17 19:20 CET",
+      "price_updated_at": "2026-12-17 23:44 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2026-12-17 23:33",
+      "ticker": "AFRY",
+      "full_ticker": "AFRY.ST",
+      "issuer_name": "AFRY",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i AFRY AB",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-afry-ab-66c8e3f7",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 21:37",
+      "ticker": "NORBT",
+      "full_ticker": "NORBT.OL",
+      "issuer_name": "NORBIT ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "NORBIT - Results of the 2026 employee incentive program and mandatory trade notification",
+      "url": "https://newsweb.oslobors.no/message/689352",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 21:06",
+      "ticker": "LIFE",
+      "full_ticker": "LIFE.OL",
+      "issuer_name": "Lifecare ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "Lifecare ASA: Mandatory notification of trade",
+      "url": "https://newsweb.oslobors.no/message/689350",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 21:00",
+      "ticker": "BITTIUM",
+      "full_ticker": "",
+      "issuer_name": "Bittium",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Bittium Biosignals Oy, dotterbolag till Bittium Oyj, erhåller FDI-godkännande för sitt rekommenderade offentliga kontantbud på Zenicor Medical Systems AB (publ)",
+      "url": "https://mfn.se/cis/a/bittium/bittium-biosignals-oy-dotterbolag-till-bittium-oyj-erhaller-fdi-godkannande-for-sitt-rekommenderade-offentliga-kontantbud-pa-zenicor-medical-systems-ab-publ-7db6693e",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 20:54",
+      "ticker": "VALUNO",
+      "full_ticker": "VALUNO.ST",
+      "issuer_name": "Valuno Group AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "DELÅRSRAPPORT",
+      "title": "Valuno publicerar videopresentation och lämnar förtydliganden till delårsrapporten för första kvartalet 2026/2027",
+      "url": "https://mfn.se/a/valuno/valuno-publicerar-videopresentation-och-lamnar-fortydliganden-till-delarsrapporten-for-forsta-kvartalet-2026-2027",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 20:14",
+      "ticker": "SUBC",
+      "full_ticker": "SUBC.OL",
+      "issuer_name": "Subsea 7 S.A.",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "INNSIDEINFORMASJON",
+      "title": "Subsea7 awarded contract in the UK North Sea",
+      "url": "https://newsweb.oslobors.no/message/689349",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 20:13",
+      "ticker": "OTEC",
+      "full_ticker": "OTEC.OL",
+      "issuer_name": "Otello Corporation ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "KAPITAL- OG STEMMERETTSENDRINGER",
+      "title": "Resolution to reduce share capital and registration of share capital reduction",
+      "url": "https://newsweb.oslobors.no/message/689348",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 20:09",
+      "ticker": "UPSALE",
+      "full_ticker": "UPSALE.ST",
+      "issuer_name": "Upsales Technology",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Upsales Technology AB (publ) byter Certified Adviser till Redeye Nordic Growth och avslutar avtal om likviditetsgaranti",
+      "url": "https://mfn.se/a/upsales-technology/upsales-technology-ab-publ-byter-certified-adviser-till-redeye-nordic-growth-och-avslutar-avtal-om-likviditetsgaranti",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 20:00",
+      "ticker": "BLINC-B",
+      "full_ticker": "BLINC-B.ST",
+      "issuer_name": "BlincVision",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "BlincVision utökar garantinivån i pågående företrädesemission till 72,5 procent genom toppgarantiåtagande",
+      "url": "https://mfn.se/a/blincvision/blincvision-utokar-garantinivan-i-pagaende-foretradesemission-till-72-5-procent-genom-toppgarantiatagande",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 19:59",
+      "ticker": "QLIRO",
+      "full_ticker": "QLIRO.ST",
+      "issuer_name": "Qliro AB",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Qliro AB",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-qliro-ab-9af052fe",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-17 19:52",
+      "ticker": "SNOR",
+      "full_ticker": "SNOR.OL",
+      "issuer_name": "SpareBank 1 Nordmøre",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "SNOR: Spareprogram for ansatte i SpareBank 1 Nordmøre - påmelding avsluttet",
+      "url": "https://newsweb.oslobors.no/message/689347",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2026-12-17 19:00",
       "ticker": "5PG",
@@ -6616,71 +6759,6 @@
       "is_candidate": false
     },
     {
-      "published": "2026-12-17 17:17",
-      "ticker": "PTRK",
-      "full_ticker": "PTRK.ST",
-      "issuer_name": "Physitrack PLC",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Physitrack: Contract momentum builds, EMR conversion is the real test",
-      "url": "https://mfn.se/a/redeye/physitrack-contract-momentum-builds-emr-conversion-is-the-real-test",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 17:15",
-      "ticker": "INQ",
-      "full_ticker": "INQ.ST",
-      "issuer_name": "INQ Group",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "INQ Group: Comment on the conversion share listing",
-      "url": "https://mfn.se/a/redeye/inq-group-comment-on-the-conversion-share-listing",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 17:14",
-      "ticker": "FREJA",
-      "full_ticker": "FREJA.ST",
-      "issuer_name": "Freja eID Group",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Freja eID: Försvarsmakten moves to a direct agreement, replacing Teracom",
-      "url": "https://mfn.se/a/redeye/freja-eid-forsvarsmakten-moves-to-a-direct-agreement-replacing-teracom",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 17:12",
-      "ticker": "CLS-B",
-      "full_ticker": "CLS-B.ST",
-      "issuer_name": "Clinical Laserthermia Systems",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "CLS: Broader CE application, but approval pushed to H1 2027",
-      "url": "https://mfn.se/a/redeye/cls-broader-ce-application-but-approval-pushed-to-h1-2027",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 17:09",
-      "ticker": "IMMU",
-      "full_ticker": "IMMU.ST",
-      "issuer_name": "Mendus AB (publ)",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Mendus (Interview): What Three of Four Deep Responses Mean for Vididencel",
-      "url": "https://mfn.se/a/redeye/mendus-interview-what-three-of-four-deep-responses-mean-for-vididencel",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
       "published": "2026-12-17 17:00",
       "ticker": "SOAG",
       "full_ticker": "SOAG.OL",
@@ -6690,19 +6768,6 @@
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
       "title": "Meldepliktig handel",
       "url": "https://newsweb.oslobors.no/message/689340",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:56",
-      "ticker": "ANNX",
-      "full_ticker": "ANNX.ST",
-      "issuer_name": "Annexin Pharmaceuticals (publ)",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Annexin Pharma (Bolagspresentation): Så ser ledningen på NEXUS-studien, partnerintresset och FDA-mötet",
-      "url": "https://mfn.se/a/redeye/annexin-pharma-bolagspresentation-sa-ser-ledningen-pa-nexus-studien-partnerintresset-och-fda-motet",
       "in_portfolio": false,
       "is_candidate": false
     },
@@ -6720,45 +6785,6 @@
       "is_candidate": false
     },
     {
-      "published": "2026-12-17 16:43",
-      "ticker": "ENRO",
-      "full_ticker": "ENRO.ST",
-      "issuer_name": "Eniro Group",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Eniro Group: Rättelse av tidigare pressmeddelande \"Fredrik Isaksson utses till ny CFO på Eniro\"",
-      "url": "https://mfn.se/cis/a/eniro-group/eniro-group-rattelse-av-tidigare-pressmeddelande-fredrik-isaksson-utses-till-ny-cfo-pa-eniro-bb1cab0a",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:38",
-      "ticker": "WYLD",
-      "full_ticker": "WYLD.ST",
-      "issuer_name": "Wyld Networks",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "Positiv utveckling kring Wyld Networks pilotorder till Ukraina",
-      "url": "https://mfn.se/beq/a/wyld-networks/positiv-utveckling-kring-wyld-networks-pilotorder-till-ukraina-f1dc3bf6",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:30",
-      "ticker": "TIETOS",
-      "full_ticker": "TIETOS.ST",
-      "issuer_name": "Tieto Corporation",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Tieto: Tiedon hallituksen ehdotukset 16.3.2027 pidettävälle varsinaiselle yhtiökokoukselle tilintarkastajan ja kestävyysraportoinnin varmentajan valitsemisesta sekä niiden palkkioista",
-      "url": "https://mfn.se/cis/a/tieto-corporation/tieto-tiedon-hallituksen-ehdotukset-16-3-2027-pidettavalle-varsinaiselle-yhtiokokoukselle-tilintarkastajan-ja-kestavyysraportoinnin-varmentajan-valitsemisesta-seka-niiden-palkkioista-dd13ee09",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
       "published": "2026-12-17 16:22",
       "ticker": "RING",
       "full_ticker": "RING.OL",
@@ -6768,97 +6794,6 @@
       "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
       "title": "Spareprogram for ansatte i Sparebank 1 Ringerike Hadeland - påmelding avsluttet",
       "url": "https://newsweb.oslobors.no/message/689338",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:16",
-      "ticker": "DOFG",
-      "full_ticker": "DOFG.OL",
-      "issuer_name": "DOF Group ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
-      "title": "DOF Group ASA - Awarded construction support contract",
-      "url": "https://newsweb.oslobors.no/message/689337",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:15",
-      "ticker": "ALZ",
-      "full_ticker": "ALZ.ST",
-      "issuer_name": "Alzinova",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Alzinova: ADVANCE start-up progress; diagnostics agreement remains early-stage",
-      "url": "https://mfn.se/a/carnegie/alzinova-advance-start-up-progress-diagnostics-agreement-remains-early-stage",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:05",
-      "ticker": "NONG",
-      "full_ticker": "NONG.OL",
-      "issuer_name": "SpareBank 1 Nord-Norge",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "SpareBank 1 Nord-Norge: Kjøp av egne EK-bevis for ansatte",
-      "url": "https://newsweb.oslobors.no/message/689336",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:05",
-      "ticker": "NONG",
-      "full_ticker": "NONG.OL",
-      "issuer_name": "SpareBank 1 Nord-Norge",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "SpareBank 1 Nord-Norge: Acquisition of own Equity Certificates for employees",
-      "url": "https://newsweb.oslobors.no/message/689335",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:05",
-      "ticker": "SB1NO",
-      "full_ticker": "SB1NO.OL",
-      "issuer_name": "SpareBank 1 Sør-Norge ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Viderefordeling av aksjer som del av godtgjørelse til konsernledelsen",
-      "url": "https://newsweb.oslobors.no/message/689334",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:05",
-      "ticker": "SB1NO",
-      "full_ticker": "SB1NO.OL",
-      "issuer_name": "SpareBank 1 Sør-Norge ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Allocation of shares as part of remuneration for executive management",
-      "url": "https://newsweb.oslobors.no/message/689333",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-17 16:00",
-      "ticker": "SB1NO",
-      "full_ticker": "SB1NO.OL",
-      "issuer_name": "SpareBank 1 Sør-Norge ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "title": "Viderefordeling av aksjer som del av spareprogram for ansatte",
-      "url": "https://newsweb.oslobors.no/message/689332",
       "in_portfolio": false,
       "is_candidate": false
     },
