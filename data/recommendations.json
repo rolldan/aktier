@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-24T18:39:13+01:00",
+    "updated_at": "2026-12-24T23:45:13+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,9 +13,9 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.054,
-      "DKK": 1.4992,
-      "EUR": 11.22,
+      "NOK": 1.0507,
+      "DKK": 1.4997,
+      "EUR": 11.23,
       "USD": 10.48
     },
     "rules": {
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-24T18:39:13+01:00",
+    "last_rss_check": "2026-12-24T23:45:13+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 420.8,
       "day_change_pct": 1.27,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 348.0,
       "day_change_pct": 1.49,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 192.3,
       "day_change_pct": 1.74,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1835.0,
       "day_change_pct": 1.31,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 740.7,
       "day_change_pct": 2.35,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 60.9,
       "day_change_pct": 0.82,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 212.8,
       "day_change_pct": -0.38,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 840.4,
       "day_change_pct": 1.38,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 395.7,
       "day_change_pct": 1.36,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 344.5,
       "day_change_pct": 1.57,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 107.1,
       "day_change_pct": 1.31,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 903.4,
       "day_change_pct": 0.69,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 178.1,
       "day_change_pct": 0.84,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 203.9,
       "day_change_pct": 1.23,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 393.4,
       "day_change_pct": 0.94,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 157.4,
       "day_change_pct": 0.41,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 109.65,
       "day_change_pct": 2.83,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 290.7,
       "day_change_pct": 0.89,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 443.3,
       "day_change_pct": 1.31,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 539.8,
       "day_change_pct": 1.48,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 273.45,
       "day_change_pct": 0.18,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 396.9,
       "day_change_pct": 2.04,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 190.5,
       "day_change_pct": 1.42,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 316.2,
       "day_change_pct": 1.01,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 555.5,
       "day_change_pct": 0.36,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5468,7 +5468,7 @@
       },
       "prev_close": 10.44,
       "day_change_pct": 0.77,
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,7 +6493,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Jul (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 18:39 CET",
+      "price_updated_at": "2026-12-24 23:45 CET",
       "day_change_sek": 0.0
     }
   ],
@@ -6805,8 +6805,8 @@
       "exchange": "Stockholmsbörsen (MFN/Cision)",
       "market": "STOCKHOLM",
       "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Qlucore meddelar ny tf vd",
-      "url": "https://mfn.se/a/qlucore/qlucore-meddelar-ny-tf-vd",
+      "title": "Qlucore Appoints Interim CEO",
+      "url": "https://mfn.se/a/qlucore/qlucore-appoints-interim-ceo",
       "in_portfolio": false,
       "is_candidate": false
     },
@@ -7740,6 +7740,16 @@
       "detected_target": null
     },
     {
+      "published": "2026-12-22",
+      "source": "DNB",
+      "broker": null,
+      "title": "DNB Carnegies anbefaling på Bonesupport og Camurus - DNB",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzAzeFJ5S1N0d085eG10bW9NdlQyTXdyeEVjVUZGR1BDY0ktRkxsT3ZfNTFXZVB2LVU1ZzBJLWNrd3VKeVRYbjJfbUpYSzRyR3g2djR2VDdtVjVnVHdReXVRcDJNb255d1dvSVZCY0RqNmxvc19xaHdBT211MFY4VVFtSHpXS3Y0djJDMjhjNlZKaGdyVlROelFCSjFBeWw5?oc=5",
+      "detected_ticker": "DNB.OL",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
       "published": "2026-12-21",
       "source": "EFN",
       "broker": "Pareto Securities",
@@ -8248,16 +8258,6 @@
       "detected_ticker": "SEB-A.ST",
       "detected_rating": "KÖP",
       "detected_target": 180.0
-    },
-    {
-      "published": "2026-11-30",
-      "source": "Metro Mode",
-      "broker": "Swedbank / Kepler Cheuvreux",
-      "title": "Swedbank höjer räntan den 1 december – så påverkas du - Metro Mode",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUl6azRtQzVxVzVOYnM4RTB0NXA4cU92cGlBTjhPUXJCOFFscGZKdDZLVGNVQUoxWEswLW9rcnJOdFNqbGZNbWE4eW1oRmR4c1UxVGJMRTdpcFVqUEQ4d2NsZk5wUnNSaDl5RXEtQlZ0OGVoWExTNGRRZnN2eF9XcXV1N2ozcmFM?oc=5",
-      "detected_ticker": "SWED-A.ST",
-      "detected_rating": null,
-      "detected_target": null
     }
   ],
   "brokers": [
