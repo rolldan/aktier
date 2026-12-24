@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-24T11:06:33+01:00",
+    "updated_at": "2026-12-24T18:39:13+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,10 +13,10 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.0546,
-      "DKK": 1.4994,
+      "NOK": 1.054,
+      "DKK": 1.4992,
       "EUR": 11.22,
-      "USD": 10.51
+      "USD": 10.48
     },
     "rules": {
       "max_single_stock_pct": 15.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-24T11:06:33+01:00",
+    "last_rss_check": "2026-12-24T18:39:13+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -438,17 +438,17 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 0.56,
-            "median_pct": 0.36,
-            "win_rate_pct": 50,
+            "avg_pct": 0.69,
+            "median_pct": 0.97,
+            "win_rate_pct": 60,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.83,
+            "avg_pct": 2.71,
             "median_pct": 3.6,
-            "win_rate_pct": 90,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
@@ -456,7 +456,7 @@
       },
       "prev_close": 420.8,
       "day_change_pct": 1.27,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -550,8 +550,8 @@
         "best_months": [
           {
             "name": "Dec",
-            "avg_pct": 5.93,
-            "win_rate_pct": 80,
+            "avg_pct": 5.78,
+            "win_rate_pct": 70,
             "count": 10
           },
           {
@@ -661,7 +661,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.52,
+            "avg_pct": 1.68,
             "median_pct": 2.06,
             "win_rate_pct": 50,
             "count": 10
@@ -669,17 +669,17 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 5.93,
+            "avg_pct": 5.78,
             "median_pct": 6.03,
-            "win_rate_pct": 80,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+5.9 %, positiv i 80 % av åren) och Jun (+3.9 %) varit de historiskt starkaste månaderna, medan Feb (-2.8 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+10.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+5.8 %, positiv i 70 % av åren) och Jun (+3.9 %) varit de historiskt starkaste månaderna, medan Feb (-2.8 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+10.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 348.0,
       "day_change_pct": 1.49,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -876,17 +876,17 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.37,
-            "median_pct": -0.19,
+            "avg_pct": 1.55,
+            "median_pct": 0.7,
             "win_rate_pct": 50,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.18,
-            "median_pct": 3.03,
-            "win_rate_pct": 70,
+            "avg_pct": 2.0,
+            "median_pct": 2.26,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -894,7 +894,7 @@
       },
       "prev_close": 192.3,
       "day_change_pct": 1.74,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -984,7 +984,7 @@
         "weakest_months": [
           {
             "name": "Nov",
-            "avg_pct": -1.16,
+            "avg_pct": -1.03,
             "win_rate_pct": 40,
             "count": 10
           },
@@ -1081,25 +1081,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -1.16,
-            "median_pct": -1.38,
+            "avg_pct": -1.03,
+            "median_pct": -1.16,
             "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.77,
-            "median_pct": 0.68,
-            "win_rate_pct": 60,
+            "avg_pct": 0.64,
+            "median_pct": 0.02,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.5 %, positiv i 70 % av åren) och Mar (+3.4 %) varit de historiskt starkaste månaderna, medan Nov (-1.2 %) och Jun (-0.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+10.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.5 %, positiv i 70 % av åren) och Mar (+3.4 %) varit de historiskt starkaste månaderna, medan Nov (-1.0 %) och Jun (-0.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+10.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 1835.0,
       "day_change_pct": 1.31,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1288,7 +1288,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 3.1,
+            "avg_pct": 3.37,
             "median_pct": 2.51,
             "win_rate_pct": 50,
             "count": 10
@@ -1296,9 +1296,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.81,
-            "median_pct": 1.91,
-            "win_rate_pct": 60,
+            "avg_pct": 3.58,
+            "median_pct": 0.73,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 740.7,
       "day_change_pct": 2.35,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1495,7 +1495,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.13,
+            "avg_pct": 1.27,
             "median_pct": 2.22,
             "win_rate_pct": 83,
             "count": 6
@@ -1503,9 +1503,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.02,
-            "median_pct": 1.17,
-            "win_rate_pct": 67,
+            "avg_pct": 0.89,
+            "median_pct": 0.76,
+            "win_rate_pct": 50,
             "count": 6
           }
         ],
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 60.9,
       "day_change_pct": 0.82,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1736,16 +1736,16 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 5.2,
-            "median_pct": 2.15,
+            "avg_pct": 5.17,
+            "median_pct": 1.96,
             "win_rate_pct": 80,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.23,
-            "median_pct": 0.6,
+            "avg_pct": 2.27,
+            "median_pct": 0.79,
             "win_rate_pct": 50,
             "count": 10
           }
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 212.8,
       "day_change_pct": -0.38,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1850,7 +1850,7 @@
           }
         ],
         "best_3m_window": "Mar–Maj (+10.6 %)",
-        "weakest_3m_window": "Dec–Feb (-0.5 %)",
+        "weakest_3m_window": "Dec–Feb (-0.6 %)",
         "months": [
           {
             "month": 1,
@@ -1935,17 +1935,17 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.63,
-            "median_pct": 1.13,
+            "avg_pct": 1.77,
+            "median_pct": 1.8,
             "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.89,
-            "median_pct": 1.16,
-            "win_rate_pct": 60,
+            "avg_pct": 2.76,
+            "median_pct": 0.47,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 840.4,
       "day_change_pct": 1.38,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2038,7 +2038,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Nov–Jan (+5.2 %)",
+        "best_3m_window": "Nov–Jan (+5.1 %)",
         "weakest_3m_window": "Feb–Apr (-0.7 %)",
         "months": [
           {
@@ -2124,25 +2124,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.24,
-            "median_pct": -0.52,
-            "win_rate_pct": 40,
+            "avg_pct": -0.11,
+            "median_pct": -0.35,
+            "win_rate_pct": 50,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.17,
+            "avg_pct": 2.03,
             "median_pct": 2.34,
-            "win_rate_pct": 80,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+3.2 %, positiv i 70 % av åren) och Jun (+2.9 %) varit de historiskt starkaste månaderna, medan Mar (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+5.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+3.2 %, positiv i 70 % av åren) och Jun (+2.9 %) varit de historiskt starkaste månaderna, medan Mar (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+5.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 395.7,
       "day_change_pct": 1.36,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2202,13 +2202,13 @@
         "best_months": [
           {
             "name": "Dec",
-            "avg_pct": 6.77,
-            "win_rate_pct": 80,
+            "avg_pct": 6.62,
+            "win_rate_pct": 70,
             "count": 10
           },
           {
             "name": "Nov",
-            "avg_pct": 2.55,
+            "avg_pct": 2.71,
             "win_rate_pct": 60,
             "count": 10
           }
@@ -2313,25 +2313,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.55,
-            "median_pct": 3.35,
+            "avg_pct": 2.71,
+            "median_pct": 4.15,
             "win_rate_pct": 60,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 6.77,
+            "avg_pct": 6.62,
             "median_pct": 5.85,
-            "win_rate_pct": 80,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+6.8 %, positiv i 80 % av åren) och Nov (+2.5 %) varit de historiskt starkaste månaderna, medan Feb (-1.8 %) och Apr (-0.7 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+11.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Dec (+6.6 %, positiv i 70 % av åren) och Nov (+2.7 %) varit de historiskt starkaste månaderna, medan Feb (-1.8 %) och Apr (-0.7 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+11.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 344.5,
       "day_change_pct": 1.57,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2406,8 +2406,8 @@
             "count": 10
           },
           {
-            "name": "Dec",
-            "avg_pct": 2.61,
+            "name": "Jun",
+            "avg_pct": 2.52,
             "win_rate_pct": 60,
             "count": 10
           }
@@ -2512,25 +2512,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.01,
-            "median_pct": -0.44,
+            "avg_pct": 2.14,
+            "median_pct": -0.06,
             "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.61,
-            "median_pct": 0.67,
-            "win_rate_pct": 60,
+            "avg_pct": 2.48,
+            "median_pct": 0.02,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Maj (+2.6 %, positiv i 70 % av åren) och Dec (+2.6 %) varit de historiskt starkaste månaderna, medan Apr (-2.2 %) och Feb (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Maj (+2.6 %, positiv i 70 % av åren) och Jun (+2.5 %) varit de historiskt starkaste månaderna, medan Apr (-2.2 %) och Feb (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 107.1,
       "day_change_pct": 1.31,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2719,17 +2719,17 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 5.27,
-            "median_pct": 2.74,
+            "avg_pct": 5.33,
+            "median_pct": 3.09,
             "win_rate_pct": 60,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.3,
-            "median_pct": 1.21,
-            "win_rate_pct": 70,
+            "avg_pct": 1.23,
+            "median_pct": 0.91,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 903.4,
       "day_change_pct": 0.69,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2821,8 +2821,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 3.03,
-            "win_rate_pct": 70,
+            "avg_pct": 2.95,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -2926,7 +2926,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 0.84,
+            "avg_pct": 0.92,
             "median_pct": 1.61,
             "win_rate_pct": 60,
             "count": 10
@@ -2934,9 +2934,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.03,
-            "median_pct": 0.9,
-            "win_rate_pct": 70,
+            "avg_pct": 2.95,
+            "median_pct": 0.8,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 178.1,
       "day_change_pct": 0.84,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3115,17 +3115,17 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.71,
-            "median_pct": -1.58,
+            "avg_pct": -0.6,
+            "median_pct": -1.5,
             "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.95,
+            "avg_pct": 3.82,
             "median_pct": 4.42,
-            "win_rate_pct": 80,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 203.9,
       "day_change_pct": 1.23,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3199,8 +3199,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 5.82,
-            "win_rate_pct": 90,
+            "avg_pct": 5.73,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
@@ -3304,7 +3304,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.21,
+            "avg_pct": 1.3,
             "median_pct": 0.99,
             "win_rate_pct": 50,
             "count": 10
@@ -3312,17 +3312,17 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 5.82,
+            "avg_pct": 5.73,
             "median_pct": 5.49,
-            "win_rate_pct": 90,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.9 %, positiv i 90 % av åren) och Dec (+5.8 %) varit de historiskt starkaste månaderna, medan Feb (-11.5 %) och Jan (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+10.3 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.9 %, positiv i 90 % av åren) och Dec (+5.7 %) varit de historiskt starkaste månaderna, medan Feb (-11.5 %) och Jan (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+10.3 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 393.4,
       "day_change_pct": 0.94,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3503,7 +3503,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.11,
+            "avg_pct": 1.15,
             "median_pct": 0.05,
             "win_rate_pct": 50,
             "count": 10
@@ -3511,9 +3511,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.73,
+            "avg_pct": 1.69,
             "median_pct": 1.82,
-            "win_rate_pct": 80,
+            "win_rate_pct": 70,
             "count": 10
           }
         ],
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 157.4,
       "day_change_pct": 0.41,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3606,7 +3606,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Sep–Nov (+8.5 %)",
+        "best_3m_window": "Sep–Nov (+8.8 %)",
         "weakest_3m_window": "Jun–Aug (-3.7 %)",
         "months": [
           {
@@ -3692,7 +3692,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.05,
+            "avg_pct": 2.34,
             "median_pct": 1.82,
             "win_rate_pct": 60,
             "count": 10
@@ -3700,17 +3700,17 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.67,
-            "median_pct": 0.99,
-            "win_rate_pct": 50,
+            "avg_pct": 0.38,
+            "median_pct": -0.43,
+            "win_rate_pct": 40,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Sep (+6.2 %, positiv i 70 % av åren) och Mar (+2.7 %) varit de historiskt starkaste månaderna, medan Jun (-3.0 %) och Aug (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Sep (+6.2 %, positiv i 70 % av åren) och Mar (+2.7 %) varit de historiskt starkaste månaderna, medan Jun (-3.0 %) och Aug (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+8.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 109.65,
       "day_change_pct": 2.83,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3796,7 +3796,7 @@
             "count": 9
           }
         ],
-        "best_3m_window": "Sep–Nov (+4.7 %)",
+        "best_3m_window": "Sep–Nov (+4.8 %)",
         "weakest_3m_window": "Jun–Aug (-4.0 %)",
         "months": [
           {
@@ -3882,25 +3882,25 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.85,
-            "median_pct": -0.66,
+            "avg_pct": -0.76,
+            "median_pct": -0.62,
             "win_rate_pct": 50,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.02,
-            "median_pct": 0.34,
-            "win_rate_pct": 50,
+            "avg_pct": -0.07,
+            "median_pct": -0.11,
+            "win_rate_pct": 40,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.8 %, positiv i 78 % av åren) och Okt (+3.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.6 %) och Jun (-1.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+4.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.8 %, positiv i 78 % av åren) och Okt (+3.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.6 %) och Jun (-1.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+4.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 290.7,
       "day_change_pct": 0.89,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3986,8 +3986,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 5.07,
-            "win_rate_pct": 70,
+            "avg_pct": 4.94,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -4091,7 +4091,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.45,
+            "avg_pct": 2.57,
             "median_pct": 0.74,
             "win_rate_pct": 60,
             "count": 10
@@ -4099,17 +4099,17 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 5.07,
+            "avg_pct": 4.94,
             "median_pct": 4.28,
-            "win_rate_pct": 70,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+5.9 %, positiv i 70 % av åren) och Dec (+5.1 %) varit de historiskt starkaste månaderna, medan Maj (-3.8 %) och Feb (-3.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+13.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+5.9 %, positiv i 70 % av åren) och Dec (+4.9 %) varit de historiskt starkaste månaderna, medan Maj (-3.8 %) och Feb (-3.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+13.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 443.3,
       "day_change_pct": 1.31,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4280,17 +4280,17 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.12,
-            "median_pct": 0.63,
-            "win_rate_pct": 60,
+            "avg_pct": 1.26,
+            "median_pct": 0.88,
+            "win_rate_pct": 70,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.29,
+            "avg_pct": 2.14,
             "median_pct": 4.41,
-            "win_rate_pct": 70,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 539.8,
       "day_change_pct": 1.48,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4483,7 +4483,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.26,
+            "avg_pct": -0.24,
             "median_pct": 1.54,
             "win_rate_pct": 70,
             "count": 10
@@ -4491,9 +4491,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 2.01,
-            "median_pct": 0.36,
-            "win_rate_pct": 60,
+            "avg_pct": 1.99,
+            "median_pct": 0.27,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 273.45,
       "day_change_pct": 0.18,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4608,7 +4608,7 @@
             "count": 10
           }
         ],
-        "best_3m_window": "Dec–Feb (+19.1 %)",
+        "best_3m_window": "Dec–Feb (+18.9 %)",
         "weakest_3m_window": "Jun–Aug (+0.7 %)",
         "months": [
           {
@@ -4694,7 +4694,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 3.05,
+            "avg_pct": 3.27,
             "median_pct": 3.51,
             "win_rate_pct": 80,
             "count": 10
@@ -4702,17 +4702,17 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 4.13,
-            "median_pct": 2.83,
-            "win_rate_pct": 60,
+            "avg_pct": 3.92,
+            "median_pct": 1.81,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+11.3 %, positiv i 100 % av åren) och Sep (+5.0 %) varit de historiskt starkaste månaderna, medan Jul (-1.1 %) och Apr (-1.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+19.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jan (+11.3 %, positiv i 100 % av åren) och Sep (+5.0 %) varit de historiskt starkaste månaderna, medan Jul (-1.1 %) och Apr (-1.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+18.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 396.9,
       "day_change_pct": 2.04,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4897,7 +4897,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.34,
+            "avg_pct": 2.5,
             "median_pct": 3.01,
             "win_rate_pct": 60,
             "count": 10
@@ -4905,9 +4905,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -0.79,
-            "median_pct": -0.78,
-            "win_rate_pct": 50,
+            "avg_pct": -0.93,
+            "median_pct": -1.39,
+            "win_rate_pct": 40,
             "count": 10
           }
         ],
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 190.5,
       "day_change_pct": 1.42,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5100,7 +5100,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.26,
+            "avg_pct": 1.36,
             "median_pct": 2.0,
             "win_rate_pct": 70,
             "count": 10
@@ -5108,9 +5108,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.99,
-            "median_pct": 0.49,
-            "win_rate_pct": 50,
+            "avg_pct": 0.89,
+            "median_pct": -0.01,
+            "win_rate_pct": 40,
             "count": 10
           }
         ],
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 316.2,
       "day_change_pct": 1.01,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5279,7 +5279,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 0.37,
+            "avg_pct": 0.4,
             "median_pct": 1.81,
             "win_rate_pct": 60,
             "count": 10
@@ -5287,9 +5287,9 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 1.74,
+            "avg_pct": 1.71,
             "median_pct": 1.6,
-            "win_rate_pct": 70,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 555.5,
       "day_change_pct": 0.36,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5345,7 +5345,7 @@
           },
           {
             "name": "Nov",
-            "avg_pct": 3.24,
+            "avg_pct": 3.32,
             "win_rate_pct": 50,
             "count": 10
           }
@@ -5450,7 +5450,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 3.24,
+            "avg_pct": 3.32,
             "median_pct": 0.02,
             "win_rate_pct": 50,
             "count": 10
@@ -5458,17 +5458,17 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.89,
-            "median_pct": 0.38,
-            "win_rate_pct": 50,
+            "avg_pct": 0.81,
+            "median_pct": 0.0,
+            "win_rate_pct": 40,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+4.0 %, positiv i 70 % av åren) och Nov (+3.2 %) varit de historiskt starkaste månaderna, medan Aug (-6.1 %) och Jan (-2.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+7.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+4.0 %, positiv i 70 % av åren) och Nov (+3.3 %) varit de historiskt starkaste månaderna, medan Aug (-6.1 %) och Jan (-2.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+7.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
       "prev_close": 10.44,
       "day_change_pct": 0.77,
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5566,8 +5566,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": -1.51,
-            "win_rate_pct": 60,
+            "avg_pct": -1.57,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
@@ -5657,7 +5657,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.47,
+            "avg_pct": 2.53,
             "median_pct": 0.58,
             "win_rate_pct": 50,
             "count": 10
@@ -5665,15 +5665,15 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -1.51,
-            "median_pct": 1.75,
-            "win_rate_pct": 60,
+            "avg_pct": -1.57,
+            "median_pct": 1.45,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5757,8 +5757,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 3.32,
-            "win_rate_pct": 70,
+            "avg_pct": 3.19,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
@@ -5862,7 +5862,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 2.43,
+            "avg_pct": 2.56,
             "median_pct": 2.59,
             "win_rate_pct": 70,
             "count": 10
@@ -5870,15 +5870,15 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.32,
+            "avg_pct": 3.19,
             "median_pct": 2.78,
-            "win_rate_pct": 70,
+            "win_rate_pct": 60,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.3 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6067,7 +6067,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": 1.36,
+            "avg_pct": 1.43,
             "median_pct": 0.67,
             "win_rate_pct": 70,
             "count": 10
@@ -6075,15 +6075,15 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": -0.57,
-            "median_pct": 0.47,
-            "win_rate_pct": 60,
+            "avg_pct": -0.65,
+            "median_pct": 0.09,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6181,13 +6181,13 @@
           },
           {
             "name": "Nov",
-            "avg_pct": -2.44,
+            "avg_pct": -2.36,
             "win_rate_pct": 40,
             "count": 10
           }
         ],
         "best_3m_window": "Aug–Okt (+8.4 %)",
-        "weakest_3m_window": "Dec–Feb (-4.8 %)",
+        "weakest_3m_window": "Dec–Feb (-4.9 %)",
         "months": [
           {
             "month": 1,
@@ -6272,23 +6272,23 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -2.44,
-            "median_pct": -2.24,
+            "avg_pct": -2.36,
+            "median_pct": -1.81,
             "win_rate_pct": 40,
             "count": 10
           },
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 0.59,
-            "median_pct": 1.93,
-            "win_rate_pct": 60,
+            "avg_pct": 0.5,
+            "median_pct": 1.48,
+            "win_rate_pct": 50,
             "count": 10
           }
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6372,8 +6372,8 @@
           },
           {
             "name": "Dec",
-            "avg_pct": 3.22,
-            "win_rate_pct": 90,
+            "avg_pct": 3.1,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
@@ -6385,13 +6385,13 @@
             "count": 10
           },
           {
-            "name": "Nov",
-            "avg_pct": -0.82,
-            "win_rate_pct": 40,
+            "name": "Jul",
+            "avg_pct": -0.79,
+            "win_rate_pct": 30,
             "count": 10
           }
         ],
-        "best_3m_window": "Dec–Feb (+6.7 %)",
+        "best_3m_window": "Dec–Feb (+6.6 %)",
         "weakest_3m_window": "Maj–Jul (-1.2 %)",
         "months": [
           {
@@ -6477,7 +6477,7 @@
           {
             "month": 11,
             "name": "Nov",
-            "avg_pct": -0.82,
+            "avg_pct": -0.69,
             "median_pct": -0.26,
             "win_rate_pct": 40,
             "count": 10
@@ -6485,19 +6485,123 @@
           {
             "month": 12,
             "name": "Dec",
-            "avg_pct": 3.22,
+            "avg_pct": 3.1,
             "median_pct": 3.19,
-            "win_rate_pct": 90,
+            "win_rate_pct": 80,
             "count": 10
           }
         ],
-        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Nov (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.7 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
+        "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Jul (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-24 11:06 CET",
+      "price_updated_at": "2026-12-24 18:39 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2026-12-24 18:35",
+      "ticker": "VOW",
+      "full_ticker": "VOW.OL",
+      "issuer_name": "Vow ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "INNSIDEINFORMASJON",
+      "title": "Vow ASA: Vow Industries secures EUR 4.2 million contract for first industrial-scale tyre recycling project in the UK",
+      "url": "https://newsweb.oslobors.no/message/689773",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 14:55",
+      "ticker": "HILB-B",
+      "full_ticker": "HILB-B.ST",
+      "issuer_name": "Hilbert Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Hilbert Group: CEO letter to shareholders",
+      "url": "https://mfn.se/a/hilbertgroup/hilbert-group-ceo-letter-to-shareholders",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 14:50",
+      "ticker": "HILB-B",
+      "full_ticker": "HILB-B.ST",
+      "issuer_name": "Hilbert Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Notice of Extraordinary General Meeting of Hilbert Group AB (publ)",
+      "url": "https://mfn.se/a/hilbertgroup/notice-of-extraordinary-general-meeting-of-hilbert-group-ab-publ",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 14:45",
+      "ticker": "HILB-B",
+      "full_ticker": "HILB-B.ST",
+      "issuer_name": "Hilbert Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Hilbert Group announces a SEK 144.2 million rights issue, 71.9 percent secured, with full settlement of Helena convertible debt and agreement with 3iQ",
+      "url": "https://mfn.se/a/hilbertgroup/hilbert-group-announces-a-sek-144-2-million-rights-issue-71-9-percent-secured-with-full-settlement-of-helena-convertible-debt-and-agreement-with-3iq",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 14:37",
+      "ticker": "PLGC",
+      "full_ticker": "PLGC.OL",
+      "issuer_name": "Pelagic Credit Plc",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "INNSIDEINFORMASJON",
+      "title": "Pelagic Credit Plc: Senior Secured Financing for Three Offshore Support Vessels",
+      "url": "https://newsweb.oslobors.no/message/689772",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 13:57",
+      "ticker": "HPUR",
+      "full_ticker": "HPUR.OL",
+      "issuer_name": "Hexagon Purus ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Financial calendar",
+      "url": "https://newsweb.oslobors.no/message/689770",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 12:53",
+      "ticker": "TRNSF",
+      "full_ticker": "TRNSF.ST",
+      "issuer_name": "Transfer Group",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Transfer Group förtydligar uppgift om kassaflöde för november 2026",
+      "url": "https://mfn.se/a/transfer-group/transfer-group-fortydligar-uppgift-om-kassaflode-for-november-2026",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-24 12:28",
+      "ticker": "ATCO-A",
+      "full_ticker": "ATCO-A.ST",
+      "issuer_name": "Atlas Copco AB ser. A",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Atlas Copco Aktiebolag",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-atlas-copco-aktiebolag-14ce6ec1",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
     {
       "published": "2026-12-24 11:00",
       "ticker": "ABB",
@@ -7513,19 +7617,6 @@
       "is_candidate": true
     },
     {
-      "published": "2026-11-16 13:16",
-      "ticker": "NOD",
-      "full_ticker": "NOD.OL",
-      "issuer_name": "Nordic Semiconductor ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Financial calendar",
-      "url": "https://newsweb.oslobors.no/message/686603",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
       "published": "2026-11-16 08:30",
       "ticker": "AXFO",
       "full_ticker": "AXFO.ST",
@@ -7649,7 +7740,7 @@
       "detected_target": null
     },
     {
-      "published": "2026-12-22",
+      "published": "2026-12-21",
       "source": "EFN",
       "broker": "Pareto Securities",
       "title": "Pareto slopar köpråd på Autoliv – här är dagens rekar - EFN",
