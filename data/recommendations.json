@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-29T18:07:35+01:00",
+    "updated_at": "2026-12-30T00:26:25+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -13,8 +13,8 @@
     "unrealized_pnl_pct": 0.0,
     "fx_rates": {
       "SEK": 1.0,
-      "NOK": 1.054,
-      "DKK": 1.5002,
+      "NOK": 1.0557,
+      "DKK": 1.4998,
       "EUR": 11.23,
       "USD": 10.56
     },
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2026-12-29T18:07:35+01:00",
+    "last_rss_check": "2026-12-30T00:26:25+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -454,9 +454,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.6 %, positiv i 80 % av åren) och Mar (+3.1 %) varit de historiskt starkaste månaderna, medan Apr (-0.4 %) och Jul (-0.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 427.0,
-      "day_change_pct": -0.02,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 426.15,
+      "day_change_pct": 0.18,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -677,9 +677,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Dec (+5.8 %, positiv i 80 % av åren) och Jun (+3.9 %) varit de historiskt starkaste månaderna, medan Feb (-2.8 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+10.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 352.7,
-      "day_change_pct": 0.26,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 353.2,
+      "day_change_pct": 0.11,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -892,9 +892,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Okt (+3.4 %, positiv i 70 % av åren) och Mar (+3.0 %) varit de historiskt starkaste månaderna, medan Sep (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+7.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 196.0,
-      "day_change_pct": -0.33,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 195.65,
+      "day_change_pct": -0.15,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1097,9 +1097,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.5 %, positiv i 70 % av åren) och Mar (+3.4 %) varit de historiskt starkaste månaderna, medan Nov (-1.0 %) och Jun (-0.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+10.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 1874.0,
-      "day_change_pct": -0.35,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 1859.0,
+      "day_change_pct": 0.46,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1304,9 +1304,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jan (+10.1 %, positiv i 70 % av åren) och Mar (+5.0 %) varit de historiskt starkaste månaderna, medan Sep (-2.1 %) och Jul (-1.2 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+18.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 763.4,
-      "day_change_pct": 1.05,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 758.1,
+      "day_change_pct": 1.75,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1511,9 +1511,9 @@
         ],
         "summary_sv": "Baserat på 6 års kurshistorik har Apr (+4.4 %, positiv i 60 % av åren) och Okt (+3.7 %) varit de historiskt starkaste månaderna, medan Mar (-4.0 %) och Aug (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 61.1,
-      "day_change_pct": 0.49,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 61.4,
+      "day_change_pct": -0.0,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1752,9 +1752,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jan (+7.8 %, positiv i 70 % av åren) och Apr (+5.8 %) varit de historiskt starkaste månaderna, medan Maj (-5.0 %) och Jul (-2.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+15.3 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 210.4,
-      "day_change_pct": 1.9,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 212.0,
+      "day_change_pct": 1.13,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1951,9 +1951,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+6.1 %, positiv i 80 % av åren) och Okt (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-3.1 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+10.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 857.6,
-      "day_change_pct": 0.49,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 852.0,
+      "day_change_pct": 1.15,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2140,9 +2140,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jan (+3.2 %, positiv i 70 % av åren) och Jun (+2.9 %) varit de historiskt starkaste månaderna, medan Mar (-0.8 %) och Feb (-0.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+5.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 401.9,
-      "day_change_pct": -0.27,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 401.1,
+      "day_change_pct": -0.07,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2329,9 +2329,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Dec (+6.6 %, positiv i 80 % av åren) och Nov (+2.7 %) varit de historiskt starkaste månaderna, medan Feb (-1.8 %) och Apr (-0.7 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+11.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 351.4,
-      "day_change_pct": -0.34,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 349.9,
+      "day_change_pct": 0.09,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2528,9 +2528,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Maj (+2.6 %, positiv i 70 % av åren) och Jun (+2.5 %) varit de historiskt starkaste månaderna, medan Apr (-2.2 %) och Feb (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 108.4,
-      "day_change_pct": -0.0,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 108.5,
+      "day_change_pct": -0.09,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2735,9 +2735,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+13.2 %, positiv i 70 % av åren) och Jun (+9.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.0 %) och Jul (-2.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+22.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 917.0,
-      "day_change_pct": 0.57,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 909.6,
+      "day_change_pct": 1.39,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2942,9 +2942,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+5.0 %, positiv i 100 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Feb (-8.6 %) och Sep (-2.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+6.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 180.35,
-      "day_change_pct": 0.91,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 179.6,
+      "day_change_pct": 1.34,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3131,9 +3131,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+6.8 %, positiv i 100 % av åren) och Mar (+4.0 %) varit de historiskt starkaste månaderna, medan Feb (-8.6 %) och Sep (-1.3 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 207.7,
-      "day_change_pct": 0.82,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 206.4,
+      "day_change_pct": 1.45,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3320,9 +3320,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Dec (+5.9 %, positiv i 90 % av åren) och Jun (+5.9 %) varit de historiskt starkaste månaderna, medan Feb (-11.5 %) och Jan (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jun–Aug (+10.3 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 402.4,
-      "day_change_pct": 0.55,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 397.1,
+      "day_change_pct": 1.89,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3519,9 +3519,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.7 %, positiv i 80 % av åren) och Okt (+3.0 %) varit de historiskt starkaste månaderna, medan Feb (-9.2 %) och Apr (-2.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+6.0 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 159.3,
-      "day_change_pct": 0.91,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 158.05,
+      "day_change_pct": 1.71,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3708,9 +3708,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Sep (+6.2 %, positiv i 70 % av åren) och Mar (+2.7 %) varit de historiskt starkaste månaderna, medan Jun (-3.0 %) och Aug (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+8.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 112.4,
-      "day_change_pct": 0.13,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 112.75,
+      "day_change_pct": -0.18,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3898,9 +3898,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+3.8 %, positiv i 78 % av åren) och Okt (+3.4 %) varit de historiskt starkaste månaderna, medan Aug (-3.6 %) och Jun (-1.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Sep–Nov (+4.8 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 294.9,
-      "day_change_pct": -0.95,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 293.3,
+      "day_change_pct": -0.41,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4107,9 +4107,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jan (+5.9 %, positiv i 70 % av åren) och Dec (+5.0 %) varit de historiskt starkaste månaderna, medan Maj (-3.8 %) och Feb (-3.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Nov–Jan (+13.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 452.5,
-      "day_change_pct": -0.07,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 449.1,
+      "day_change_pct": 0.69,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4296,9 +4296,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.7 %, positiv i 80 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Jul (-0.7 %) och Feb (-0.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Apr–Jun (+5.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 548.0,
-      "day_change_pct": -0.22,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 547.8,
+      "day_change_pct": -0.18,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4499,9 +4499,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jul (+4.8 %, positiv i 60 % av åren) och Mar (+3.9 %) varit de historiskt starkaste månaderna, medan Aug (-3.4 %) och Jun (-2.5 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 283.25,
-      "day_change_pct": -0.42,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 273.95,
+      "day_change_pct": 2.96,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4710,9 +4710,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jan (+11.3 %, positiv i 100 % av åren) och Sep (+5.0 %) varit de historiskt starkaste månaderna, medan Jul (-1.1 %) och Apr (-1.0 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+19.1 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 405.4,
-      "day_change_pct": 1.28,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 405.0,
+      "day_change_pct": 1.38,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4913,9 +4913,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+10.2 %, positiv i 70 % av åren) och Jun (+10.0 %) varit de historiskt starkaste månaderna, medan Sep (-5.1 %) och Aug (-1.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Mar–Maj (+15.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 191.8,
-      "day_change_pct": 2.4,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 193.2,
+      "day_change_pct": 1.66,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5116,9 +5116,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.5 %, positiv i 80 % av åren) och Jan (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-2.5 %) och Mar (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Apr–Jun (+7.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 318.9,
-      "day_change_pct": 0.75,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 319.4,
+      "day_change_pct": 0.59,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5295,9 +5295,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+5.5 %, positiv i 60 % av åren) och Jul (+4.9 %) varit de historiskt starkaste månaderna, medan Maj (-7.0 %) och Aug (-3.1 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Jan–Mar (+7.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 558.0,
-      "day_change_pct": 0.09,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 557.5,
+      "day_change_pct": 0.18,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5466,9 +5466,9 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+4.0 %, positiv i 70 % av åren) och Nov (+3.3 %) varit de historiskt starkaste månaderna, medan Aug (-6.1 %) och Jan (-2.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+7.2 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "prev_close": 10.44,
-      "day_change_pct": 1.92,
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "prev_close": 10.52,
+      "day_change_pct": 1.14,
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5482,8 +5482,8 @@
       "shares": 0,
       "gav": 0,
       "price": 41.5,
-      "prev_close": 41.72,
-      "day_change_pct": -0.53,
+      "prev_close": 41.93,
+      "day_change_pct": -1.03,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.7 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5687,8 +5687,8 @@
       "shares": 0,
       "gav": 0,
       "price": 332.1,
-      "prev_close": 332.0,
-      "day_change_pct": 0.03,
+      "prev_close": 330.3,
+      "day_change_pct": 0.54,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5892,8 +5892,8 @@
       "shares": 0,
       "gav": 0,
       "price": 282.7,
-      "prev_close": 283.7,
-      "day_change_pct": -0.35,
+      "prev_close": 282.6,
+      "day_change_pct": 0.04,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6097,8 +6097,8 @@
       "shares": 0,
       "gav": 0,
       "price": 174.2,
-      "prev_close": 175.45,
-      "day_change_pct": -0.71,
+      "prev_close": 174.2,
+      "day_change_pct": 0.0,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6302,8 +6302,8 @@
       "shares": 0,
       "gav": 0,
       "price": 53.44,
-      "prev_close": 53.38,
-      "day_change_pct": 0.11,
+      "prev_close": 53.48,
+      "day_change_pct": -0.07,
       "value_sek": 0.0,
       "weight_pct": 0.0,
       "rule_status": "Kandidat (0 %)",
@@ -6493,11 +6493,167 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Jul (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2026-12-29 18:07 CET",
+      "price_updated_at": "2026-12-30 00:26 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2026-12-29 22:25",
+      "ticker": "CRNO-B",
+      "full_ticker": "CRNO-B.ST",
+      "issuer_name": "Cereno Scientific",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ÅTERKÖP / KAPITAL",
+      "title": "Cereno Scientific säkrar bryggfinansiering för fortsatt drift och beslutar om en företrädesemission om cirka 202,4 MSEK",
+      "url": "https://mfn.se/a/cereno-scientific/cereno-scientific-sakrar-bryggfinansiering-for-fortsatt-drift-och-beslutar-om-en-foretradesemission-om-cirka-202-4-msek",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 22:01",
+      "ticker": "ASSA-B",
+      "full_ticker": "ASSA-B.ST",
+      "issuer_name": "ASSA ABLOY AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "ASSA ABLOY rapporterar engångskostnader om 500 MSEK i division Global Technologies",
+      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-rapporterar-engangskostnader-om-500-msek-i-division-global-technologies-7428649d",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-29 22:00",
+      "ticker": "ASSA-B",
+      "full_ticker": "ASSA-B.ST",
+      "issuer_name": "ASSA ABLOY AB ser. B",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "ASSA ABLOYs försäljning av affärsenhet PKI till Vista Equity Partners genomförd",
+      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloys-forsaljning-av-affarsenhet-pki-till-vista-equity-partners-genomford-843d2e11",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
+      "published": "2026-12-29 20:53",
+      "ticker": "ACAST",
+      "full_ticker": "ACAST.ST",
+      "issuer_name": "Acast",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "ORDER / FÖRVÄRV",
+      "title": "Acast fullföljer förvärvet av podcastpionjären Libsyn",
+      "url": "https://mfn.se/a/acast/acast-fullfoljer-forvarvet-av-podcastpionjaren-libsyn",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 20:24",
+      "ticker": "ORRON",
+      "full_ticker": "ORRON.ST",
+      "issuer_name": "Orrön Energy",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Orrön Energy AB: Orrön Energy säkrar 4 GW elnätskapacitet i Tyskland och höjer investeringsprognosen för 2026",
+      "url": "https://mfn.se/cis/a/orron-energy/orron-energy-ab-orron-energy-sakrar-4-gw-elnatskapacitet-i-tyskland-och-hojer-investeringsprognosen-for-2026-a08f4bf4",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 20:00",
+      "ticker": "CONTX",
+      "full_ticker": "CONTX.OL",
+      "issuer_name": "ContextVision AB",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
+      "title": "ContextVision AB: Transactions made under the buy-back programme",
+      "url": "https://newsweb.oslobors.no/message/689880",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 19:35",
+      "ticker": "AHTS",
+      "full_ticker": "AHTS.OL",
+      "issuer_name": "AHTS Group Ltd.",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "FLAGGING",
+      "title": "AHTS Group Ltd. (AHTS)   Disclosure of large shareholding",
+      "url": "https://newsweb.oslobors.no/message/689879",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 19:30",
+      "ticker": "AHTS",
+      "full_ticker": "AHTS.OL",
+      "issuer_name": "AHTS Group Ltd.",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "KAPITAL- OG STEMMERETTSENDRINGER",
+      "title": "AHTS Group Ltd. (AHTS) - Issuance of Deferred Consideration Shares",
+      "url": "https://newsweb.oslobors.no/message/689878",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 19:05",
+      "ticker": "MAXENT-B",
+      "full_ticker": "MAXENT-B.ST",
+      "issuer_name": "Maximum Entertainment",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "KALLELSE TILL EXTRA BOLAGSSTÄMMA TILLIKA ANDRA KONTROLLSTÄMMA I MAXIMUM ENTERTAINMENT AB",
+      "url": "https://mfn.se/a/maximum-entertainment/kallelse-till-extra-bolagsstamma-tillika-andra-kontrollstamma-i-maximum-entertainment-ab",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 18:48",
+      "ticker": "HOFI",
+      "full_ticker": "HOFI.ST",
+      "issuer_name": "Hoist Finance",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "INSYN / FLAGGNING",
+      "title": "Finansinspektionen: Flaggningsmeddelande i Hoist Finance AB (publ)",
+      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-hoist-finance-ab-publ-92ee9dec",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 18:44",
+      "ticker": "PPG",
+      "full_ticker": "PPG.OL",
+      "issuer_name": "Pioneer Property Group ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Finansiell kalender",
+      "url": "https://newsweb.oslobors.no/message/689876",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2026-12-29 18:15",
+      "ticker": "CTM",
+      "full_ticker": "CTM.ST",
+      "issuer_name": "Catena Media",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Notification of Major Holdings in Catena Media plc",
+      "url": "https://mfn.se/a/catena-media/notification-of-major-holdings-in-catena-media-plc-4",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2026-12-29 18:04",
       "ticker": "KATALYSEN VE",
@@ -6781,110 +6937,6 @@
       "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
       "title": "Scana ASA: Notice of Extraordinary General Meeting 2027",
       "url": "https://newsweb.oslobors.no/message/689867",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 14:34",
-      "ticker": "SCANA",
-      "full_ticker": "SCANA.OL",
-      "issuer_name": "Scana ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Scana ASA: Innkalling til ekstraordinær generalforsamling 2027",
-      "url": "https://newsweb.oslobors.no/message/689866",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 14:33",
-      "ticker": "POL",
-      "full_ticker": "POL.OL",
-      "issuer_name": "Polaris Media ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Finansiell kalender",
-      "url": "https://newsweb.oslobors.no/message/689865",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 14:30",
-      "ticker": "KEOC",
-      "full_ticker": "KEOC.ST",
-      "issuer_name": "KEO Capital",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "INSYN / FLAGGNING",
-      "title": "Finansinspektionen: Flaggningsmeddelande i Keo Capital AB",
-      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-keo-capital-ab-b8004491",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 14:25",
-      "ticker": "GULLBERG & J",
-      "full_ticker": "",
-      "issuer_name": "Gullberg & Jansson",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Valberedningen utsedd inför årsstämma 2027 i Gullberg & Jansson AB",
-      "url": "https://mfn.se/cis/a/gullberg-and-jansson/valberedningen-utsedd-infor-arsstamma-2027-i-gullberg-and-jansson-ab-841facb7",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 14:04",
-      "ticker": "INHALATION S",
-      "full_ticker": "",
-      "issuer_name": "Inhalation Sciences Sweden",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BÖRSMEDDELANDE (MAR)",
-      "title": "Inhalation Sciences meddelar sista dag för handel med BTU samt första dag för handel med teckningsoptioner av serie TO4",
-      "url": "https://mfn.se/cis/a/inhalation-sciences-sweden/inhalation-sciences-meddelar-sista-dag-for-handel-med-btu-samt-forsta-dag-for-handel-med-teckningsoptioner-av-serie-to4-8d850fe8",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 13:43",
-      "ticker": "RING",
-      "full_ticker": "RING.OL",
-      "issuer_name": "SpareBank 1 Ringerike Hadeland",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "SpareBank 1 Ringerike Hadeland avslutter ratingavtalen med Moody's",
-      "url": "https://newsweb.oslobors.no/message/689862",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 13:01",
-      "ticker": "HNSA",
-      "full_ticker": "HNSA.ST",
-      "issuer_name": "Hansa Biopharma",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "INSYN / FLAGGNING",
-      "title": "Finansinspektionen: Flaggningsmeddelande i Hansa Biopharma AB",
-      "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-hansa-biopharma-ab-5c34db15",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2026-12-29 13:00",
-      "ticker": "ANNX",
-      "full_ticker": "ANNX.ST",
-      "issuer_name": "Annexin Pharmaceuticals (publ)",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "BOLAGSMEDDELANDE / IR",
-      "title": "Annexin reports promising signals of effect regarding microvascular reperfusion by vanexin in RVO following sequential anti-VEGF treatment in the NEXUS study",
-      "url": "https://mfn.se/a/annexin-pharmaceuticals/annexin-reports-promising-signals-of-effect-regarding-microvascular-reperfusion-by-vanexin-in-rvo-following-sequential-anti-vegf-treatment-in-the-nexus-study",
       "in_portfolio": false,
       "is_candidate": false
     },
@@ -7574,32 +7626,6 @@
       "category": "BÖRSMEDDELANDE (MAR)",
       "title": "INVISIO meddelar att vd kommer att gå i pension och att rekryteringen av en efterträdare inleds",
       "url": "https://mfn.se/a/invisio/invisio-meddelar-att-vd-kommer-att-ga-i-pension-och-att-rekryteringen-av-en-eftertradare-inleds",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-12-02 08:05",
-      "ticker": "ASSA-B",
-      "full_ticker": "ASSA-B.ST",
-      "issuer_name": "ASSA ABLOY AB ser. B",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "ASSA ABLOY förvärvar Rocky Mountain Hardware i USA",
-      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloy-forvarvar-rocky-mountain-hardware-i-usa-a64638c0",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-12-02 08:00",
-      "ticker": "ASSA-B",
-      "full_ticker": "ASSA-B.ST",
-      "issuer_name": "ASSA ABLOY AB ser. B",
-      "exchange": "Stockholmsbörsen (MFN/Cision)",
-      "market": "STOCKHOLM",
-      "category": "ORDER / FÖRVÄRV",
-      "title": "ASSA ABLOY's förvärv av Gunnebo Entrance Control genomfört",
-      "url": "https://mfn.se/cis/a/assa-abloy/assa-abloys-forvarv-av-gunnebo-entrance-control-genomfort-9522c012",
       "in_portfolio": false,
       "is_candidate": true
     },
