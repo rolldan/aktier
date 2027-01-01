@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2027-01-01T07:35:04+01:00",
+    "updated_at": "2027-01-01T16:44:17+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2027-01-01T07:35:04+01:00",
+    "last_rss_check": "2027-01-01T16:44:17+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 426.9,
       "day_change_pct": -0.15,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 353.6,
       "day_change_pct": 0.17,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 195.35,
       "day_change_pct": -0.38,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1867.5,
       "day_change_pct": -0.13,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 771.4,
       "day_change_pct": -0.14,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 61.4,
       "day_change_pct": -1.14,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 214.4,
       "day_change_pct": -1.21,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 861.8,
       "day_change_pct": -0.51,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 400.8,
       "day_change_pct": 0.32,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 350.2,
       "day_change_pct": 0.4,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 108.4,
       "day_change_pct": 0.74,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 922.2,
       "day_change_pct": 0.09,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 182.0,
       "day_change_pct": -0.11,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 209.4,
       "day_change_pct": 0.05,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 404.6,
       "day_change_pct": 0.12,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 160.75,
       "day_change_pct": -0.09,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 112.55,
       "day_change_pct": 0.53,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 292.1,
       "day_change_pct": 0.38,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 452.2,
       "day_change_pct": 0.49,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 546.8,
       "day_change_pct": -0.18,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 282.05,
       "day_change_pct": 0.41,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 410.6,
       "day_change_pct": -0.97,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 196.4,
       "day_change_pct": -1.32,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 321.3,
       "day_change_pct": 0.16,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 558.5,
       "day_change_pct": -0.54,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5468,7 +5468,7 @@
       },
       "prev_close": 10.64,
       "day_change_pct": 0.19,
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,11 +6493,76 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Jul (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 07:35 CET",
+      "price_updated_at": "2027-01-01 16:44 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2027-01-01 15:00",
+      "ticker": "NCOD",
+      "full_ticker": "NCOD.OL",
+      "issuer_name": "Norcod AS",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Financial calendar",
+      "url": "https://newsweb.oslobors.no/message/690012",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2027-01-01 14:46",
+      "ticker": "SB68",
+      "full_ticker": "SB68.OL",
+      "issuer_name": "Sparebank 68 grader nord",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Finansiell kalender",
+      "url": "https://newsweb.oslobors.no/message/690011",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2027-01-01 14:21",
+      "ticker": "BIOVIC-B",
+      "full_ticker": "BIOVIC-B.ST",
+      "issuer_name": "Biovica International",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BOLAGSMEDDELANDE / IR",
+      "title": "Medicare payment rate for DiviTum TKa increases 32% to USD 426.31 per test from 1 January 2027",
+      "url": "https://mfn.se/a/biovica-international/medicare-payment-rate-for-divitum-tka-increases-32-to-usd-426-31-per-test-from-1-january-2027",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2027-01-01 10:53",
+      "ticker": "SEA1",
+      "full_ticker": "SEA1.OL",
+      "issuer_name": "Sea1 Offshore Inc.",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "INNSIDEINFORMASJON",
+      "title": "Acquisition of vessels",
+      "url": "https://newsweb.oslobors.no/message/690010",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
+    {
+      "published": "2027-01-01 09:11",
+      "ticker": "NEL",
+      "full_ticker": "NEL.OL",
+      "issuer_name": "NEL ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "title": "Nel ASA: Morten Holum starts as new CEO of Nel today, and receives RSUs",
+      "url": "https://newsweb.oslobors.no/message/690009",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2027-01-01 07:30",
       "ticker": "SAVE",
@@ -7496,19 +7561,6 @@
       "category": "DELÅRSRAPPORT",
       "title": "CEO and MD, Gerteric Lindquist, comments on the Interim Report 3, 2026",
       "url": "https://mfn.se/a/nibe-industrier/ceo-and-md-gerteric-lindquist-comments-on-the-interim-report-3-2026",
-      "in_portfolio": false,
-      "is_candidate": true
-    },
-    {
-      "published": "2026-11-16 13:16",
-      "ticker": "NOD",
-      "full_ticker": "NOD.OL",
-      "issuer_name": "Nordic Semiconductor ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Financial calendar",
-      "url": "https://newsweb.oslobors.no/message/686603",
       "in_portfolio": false,
       "is_candidate": true
     },
