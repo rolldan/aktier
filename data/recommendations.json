@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2027-01-02T04:19:22+01:00",
+    "updated_at": "2027-01-02T12:18:27+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2027-01-02T04:19:22+01:00",
+    "last_rss_check": "2027-01-02T12:18:27+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 426.9,
       "day_change_pct": -0.15,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 353.6,
       "day_change_pct": 0.17,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 195.35,
       "day_change_pct": -0.38,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1867.5,
       "day_change_pct": -0.13,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 771.4,
       "day_change_pct": -0.14,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 61.4,
       "day_change_pct": -1.14,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 214.4,
       "day_change_pct": -1.21,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 861.8,
       "day_change_pct": -0.51,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 400.8,
       "day_change_pct": 0.32,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 350.2,
       "day_change_pct": 0.4,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 108.4,
       "day_change_pct": 0.74,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 922.2,
       "day_change_pct": 0.09,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 182.0,
       "day_change_pct": -0.11,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 209.4,
       "day_change_pct": 0.05,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 404.6,
       "day_change_pct": 0.12,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 160.75,
       "day_change_pct": -0.09,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 112.55,
       "day_change_pct": 0.53,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 292.1,
       "day_change_pct": 0.38,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 452.2,
       "day_change_pct": 0.49,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 546.8,
       "day_change_pct": -0.18,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 282.05,
       "day_change_pct": 0.41,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 410.6,
       "day_change_pct": -0.97,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 196.4,
       "day_change_pct": -1.32,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 321.3,
       "day_change_pct": 0.16,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 558.5,
       "day_change_pct": -0.54,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5468,7 +5468,7 @@
       },
       "prev_close": 10.64,
       "day_change_pct": 0.19,
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,7 +6493,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Jul (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-02 04:19 CET",
+      "price_updated_at": "2027-01-02 12:18 CET",
       "day_change_sek": 0.0
     }
   ],
@@ -7702,6 +7702,36 @@
       "detected_target": null
     },
     {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": "SEB",
+      "title": "SEB A aktie (SEB-A) 2027: riktkurs +10 % och utdelning 4,2 % - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YZlAzQTNmd3UxNU04cEdlTkRlMlNDakJJQ1FlLThsTVJwYk5uRmVlcGFhZWFOeHJQRkducUg5Y2lELU9LV1ktLS1rVDE2blpH?oc=5",
+      "detected_ticker": "SEB-A.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Hexagon aktie 2027: riktkurs nådd – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BblJEeWFwRGRVejlZaDhIX3pwRXhxZjJLNFJ3VkI1M1pEdnJYenRlYmNuZHBhemFHV1huVDdHMld1Tm9ERkt5dFpoNFdfbzg4RWc?oc=5",
+      "detected_ticker": "HEXA-B.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Evolution aktie 2027: riktkurs −10 % – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LdnZqdmNMdlZwUUI4TFl4MnFWSEhPa1gtRXZ2Y0VsZm1WZlAwekIzaEhkRGowaE1fTjlVZnJSdFRSbXFmTUJwcHVZMXA2QQ?oc=5",
+      "detected_ticker": "EVO.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
       "published": "2026-12-23",
       "source": "Placera.se",
       "broker": null,
@@ -8102,6 +8132,16 @@
       "detected_target": null
     },
     {
+      "published": "2026-12-09",
+      "source": "EFN",
+      "broker": null,
+      "title": "Kapade riktkurser för Boliden: ”En tydlig besvikelse” - EFN",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OU1BMLXNfUlptNnRjOGR5TDN5ZmJRT1NILVBhMEg4ZndXdVZOM0Fab2R0UFVyc1BWZnU5ZkxrWlFpNVNSUEhuWGRmcTl0bWRGQkZQUHh3eTBRZk9sdjJqelIydjYyZG9Ra1dCX0E2MEdqWjg?oc=5",
+      "detected_ticker": "BOL.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
       "published": "2026-12-08",
       "source": "Börsvärlden",
       "broker": "Nordea",
@@ -8139,46 +8179,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RclBzY1FXUlRQVXAyUUtUcFQ1WEIwaFlKSjZJajgzY21QOFEzci1YWEZORHl2RWx4bDJLZWotMmo2bWdZOFVZMEJpZjkzanVwdnMzX3JsRmhTYWI5?oc=5",
       "detected_ticker": "BOL.ST",
       "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "EFN",
-      "broker": null,
-      "title": "Dagens rekar: Volvo får höjd riktkurs - EFN",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CNEl6THFvRlMzdUR3alVnZHBmdnVDUmItMzVkTE1WZU9yQ1ZfVGtWUWdRWGtVVDFvZ19nWmNNdlZhQ3lYc0J5T2dacVJzaHpNUXV0dllNeXZ0LUtHSWw4Mg?oc=5",
-      "detected_ticker": "VOLV-B.ST",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "TradeVenue",
-      "broker": null,
-      "title": "Dagens rekar: Volvo får höjd riktkurs - TradeVenue",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fMU84TGxrM3hKLTVVZlQ2dGVwZEpxUVFzbUNrQkhtRUVZUXdhamlGNExFRXJNOFRtajctUS1IQXRJSFgweFk1Yl80bHdodDhuRHVrUTdObG1UZXdjaU5sWkZQeUh2Ym96ZThDUlBMRU5qWTc4NFh0Njl4ZFdxbjA?oc=5",
-      "detected_ticker": "VOLV-B.ST",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "DNB",
-      "broker": null,
-      "title": "DNB Carnegies anbefaling på Appear og Kitron - DNB",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeEdXVWNQZndTU0VwcmpRVnc4MjJkaE02VU1KR093TW10RGgzaHMtRjdEMGczWEEtV1psUUhMRkRhc0c2YjJLbVFPVXQzRjdwZzliY3R6WUhHMzZKLTJnN0N2YWJTYTBkWjZ3SVlwRnN5bVFPNzJGTjhHY002U3g5dVdyMEMybVdpZ25wUzRpMXh4VzBNY3Jj?oc=5",
-      "detected_ticker": "DNB.OL",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "Finansavisen",
-      "broker": "DNB Carnegie",
-      "title": "TOMRA: DNB CARNEGIE NEDJUSTERER KURSMÅL TIL 65 FRA 75, GJENTAR SELG - Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUU1NG1XRC03b1VfWXFpcXBwcXlmbWt4ZjdzZWpmTGF5TGFpUDExUy11Sktpd0tHdnp3SkJ3c19MZDI3bGtVTlZsRVM4dWNKcjJka0N4Q3B2SDMwNkJSem94U1prcWRjN2N1dUpZaEhIVnZEX0c2MTFMTDF4NUVBTmlUSkZHaGM0MFBXV1NqUTR6V3ZhZzNpRmVmRTJJTGc1WDFCbzRFMk95OGdPWDJKMGphUVl6WGZU?oc=5",
-      "detected_ticker": "DNB.OL",
-      "detected_rating": "SÄLJ",
       "detected_target": null
     }
   ],
