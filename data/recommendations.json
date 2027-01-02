@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2027-01-01T23:08:23+01:00",
+    "updated_at": "2027-01-02T04:19:22+01:00",
     "timezone": "Europe/Stockholm (CET)",
     "base_currency": "SEK",
     "portfolio_value_sek": 0.0,
@@ -15,7 +15,7 @@
       "SEK": 1.0,
       "NOK": 1.0604,
       "DKK": 1.5009,
-      "EUR": 11.24,
+      "EUR": 11.22,
       "USD": 10.66
     },
     "rules": {
@@ -35,7 +35,7 @@
       "Arctic Securities",
       "Fearnley Securities"
     ],
-    "last_rss_check": "2027-01-01T23:08:23+01:00",
+    "last_rss_check": "2027-01-02T04:19:22+01:00",
     "model_portfolios_updated": "2026-12-03",
     "model_portfolios_week": 49,
     "model_portfolios_sources": {
@@ -456,7 +456,7 @@
       },
       "prev_close": 426.9,
       "day_change_pct": -0.15,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -679,7 +679,7 @@
       },
       "prev_close": 353.6,
       "day_change_pct": 0.17,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -894,7 +894,7 @@
       },
       "prev_close": 195.35,
       "day_change_pct": -0.38,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1099,7 +1099,7 @@
       },
       "prev_close": 1867.5,
       "day_change_pct": -0.13,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1306,7 +1306,7 @@
       },
       "prev_close": 771.4,
       "day_change_pct": -0.14,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1513,7 +1513,7 @@
       },
       "prev_close": 61.4,
       "day_change_pct": -1.14,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1754,7 +1754,7 @@
       },
       "prev_close": 214.4,
       "day_change_pct": -1.21,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -1953,7 +1953,7 @@
       },
       "prev_close": 861.8,
       "day_change_pct": -0.51,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2142,7 +2142,7 @@
       },
       "prev_close": 400.8,
       "day_change_pct": 0.32,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2331,7 +2331,7 @@
       },
       "prev_close": 350.2,
       "day_change_pct": 0.4,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2530,7 +2530,7 @@
       },
       "prev_close": 108.4,
       "day_change_pct": 0.74,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2737,7 +2737,7 @@
       },
       "prev_close": 922.2,
       "day_change_pct": 0.09,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -2944,7 +2944,7 @@
       },
       "prev_close": 182.0,
       "day_change_pct": -0.11,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3133,7 +3133,7 @@
       },
       "prev_close": 209.4,
       "day_change_pct": 0.05,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3322,7 +3322,7 @@
       },
       "prev_close": 404.6,
       "day_change_pct": 0.12,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3521,7 +3521,7 @@
       },
       "prev_close": 160.75,
       "day_change_pct": -0.09,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3710,7 +3710,7 @@
       },
       "prev_close": 112.55,
       "day_change_pct": 0.53,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -3900,7 +3900,7 @@
       },
       "prev_close": 292.1,
       "day_change_pct": 0.38,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4109,7 +4109,7 @@
       },
       "prev_close": 452.2,
       "day_change_pct": 0.49,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4298,7 +4298,7 @@
       },
       "prev_close": 546.8,
       "day_change_pct": -0.18,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4501,7 +4501,7 @@
       },
       "prev_close": 282.05,
       "day_change_pct": 0.41,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4712,7 +4712,7 @@
       },
       "prev_close": 410.6,
       "day_change_pct": -0.97,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -4915,7 +4915,7 @@
       },
       "prev_close": 196.4,
       "day_change_pct": -1.32,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5118,7 +5118,7 @@
       },
       "prev_close": 321.3,
       "day_change_pct": 0.16,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5297,7 +5297,7 @@
       },
       "prev_close": 558.5,
       "day_change_pct": -0.54,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5468,7 +5468,7 @@
       },
       "prev_close": 10.64,
       "day_change_pct": 0.19,
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5673,7 +5673,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Mar (+7.4 %, positiv i 70 % av åren) och Jun (+6.4 %) varit de historiskt starkaste månaderna, medan Sep (-2.3 %) och Dec (-1.6 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+8.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -5878,7 +5878,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Jun (+3.9 %, positiv i 80 % av åren) och Dec (+3.2 %) varit de historiskt starkaste månaderna, medan Feb (-6.0 %) och Apr (-3.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Okt–Dec (+8.5 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6083,7 +6083,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.7 %, positiv i 60 % av åren) och Jun (+2.8 %) varit de historiskt starkaste månaderna, medan Aug (-2.2 %) och Sep (-0.9 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Feb–Apr (+5.9 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6288,7 +6288,7 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Aug (+6.5 %, positiv i 70 % av åren) och Mar (+3.7 %) varit de historiskt starkaste månaderna, medan Feb (-3.2 %) och Nov (-2.4 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Aug–Okt (+8.4 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     },
     {
@@ -6493,11 +6493,24 @@
         ],
         "summary_sv": "Baserat på 10 års kurshistorik har Feb (+3.6 %, positiv i 70 % av åren) och Dec (+3.1 %) varit de historiskt starkaste månaderna, medan Sep (-0.9 %) och Jul (-0.8 %) har varit svagast. Bästa sammanhängande 3-månadersperiod historiskt är Dec–Feb (+6.6 % i snitt). (Historiskt säsongsmönster är endast statistik och ingen garanti för framtida avkastning.)"
       },
-      "price_updated_at": "2027-01-01 23:08 CET",
+      "price_updated_at": "2027-01-02 04:19 CET",
       "day_change_sek": 0.0
     }
   ],
   "borsmeldinger": [
+    {
+      "published": "2027-01-02 03:21",
+      "ticker": "SVEA MINING",
+      "full_ticker": "",
+      "issuer_name": "Svea Mining",
+      "exchange": "Stockholmsbörsen (MFN/Cision)",
+      "market": "STOCKHOLM",
+      "category": "BÖRSMEDDELANDE (MAR)",
+      "title": "Independent Director resigns from the Board of Svea Mining AB (publ) at his own request",
+      "url": "https://mfn.se/cis/a/svea-mining/independent-director-resigns-from-the-board-of-svea-mining-ab-publ-at-his-own-request-09534523",
+      "in_portfolio": false,
+      "is_candidate": false
+    },
     {
       "published": "2027-01-01 18:58",
       "ticker": "WYLD",
@@ -6512,32 +6525,6 @@
       "is_candidate": false
     },
     {
-      "published": "2027-01-01 15:00",
-      "ticker": "NCOD",
-      "full_ticker": "NCOD.OL",
-      "issuer_name": "Norcod AS",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Financial calendar",
-      "url": "https://newsweb.oslobors.no/message/690012",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2027-01-01 14:46",
-      "ticker": "SB68",
-      "full_ticker": "SB68.OL",
-      "issuer_name": "Sparebank 68 grader nord",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "title": "Finansiell kalender",
-      "url": "https://newsweb.oslobors.no/message/690011",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
       "published": "2027-01-01 14:21",
       "ticker": "BIOVIC-B",
       "full_ticker": "BIOVIC-B.ST",
@@ -6547,32 +6534,6 @@
       "category": "BOLAGSMEDDELANDE / IR",
       "title": "Medicare payment rate for DiviTum TKa increases 32% to USD 426.31 per test from 1 January 2027",
       "url": "https://mfn.se/a/biovica-international/medicare-payment-rate-for-divitum-tka-increases-32-to-usd-426-31-per-test-from-1-january-2027",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2027-01-01 10:53",
-      "ticker": "SEA1",
-      "full_ticker": "SEA1.OL",
-      "issuer_name": "Sea1 Offshore Inc.",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "INNSIDEINFORMASJON",
-      "title": "Acquisition of vessels",
-      "url": "https://newsweb.oslobors.no/message/690010",
-      "in_portfolio": false,
-      "is_candidate": false
-    },
-    {
-      "published": "2027-01-01 09:11",
-      "ticker": "NEL",
-      "full_ticker": "NEL.OL",
-      "issuer_name": "NEL ASA",
-      "exchange": "Oslo Börs (NewsWeb)",
-      "market": "OSLO",
-      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
-      "title": "Nel ASA: Morten Holum starts as new CEO of Nel today, and receives RSUs",
-      "url": "https://newsweb.oslobors.no/message/690009",
       "in_portfolio": false,
       "is_candidate": false
     },
@@ -7565,6 +7526,19 @@
       "is_candidate": true
     },
     {
+      "published": "2026-11-16 13:16",
+      "ticker": "NOD",
+      "full_ticker": "NOD.OL",
+      "issuer_name": "Nordic Semiconductor ASA",
+      "exchange": "Oslo Börs (NewsWeb)",
+      "market": "OSLO",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "title": "Financial calendar",
+      "url": "https://newsweb.oslobors.no/message/686603",
+      "in_portfolio": false,
+      "is_candidate": true
+    },
+    {
       "published": "2026-11-16 08:30",
       "ticker": "AXFO",
       "full_ticker": "AXFO.ST",
@@ -7664,6 +7638,66 @@
       "title": "Handelsbanken A aktie 2027: riktkurs −10 % och utdelning 5,1 % - TradeDesk.dk",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsSkhveFROSHRKcjhpOEg4Z1ZEOC04d2FCeWpYUjNjVEdiVl9zVk1QZmdPdGd3czVpazg0MTVXSjhCS3puRVpHcm1XMUlxMjFY?oc=5",
       "detected_ticker": null,
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": "Swedbank / Kepler Cheuvreux",
+      "title": "Swedbank aktie (SWED-A) 2027: riktkurs +5 % och utdelning 5,2 % - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aDN6bXpFd0hqYjY2dG03Y0dFaHZ1SnNkRnhLX1FtU3lZYlpadHppMUIyaGVwbkx0NzZfRVl2d25XOFY5TFZiU0EtUUkwT29zRmc?oc=5",
+      "detected_ticker": "SWED-A.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Investor B aktie 2027: riktkurs nådd – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oeGRna3F6aDBvYUFvTF9NSl9WVXdob3lxX1pfLVN1MVFBRVIzVWVrSFZyclN5elRuNkVFNjJhZEhLVk1yMDNOeFhjM3poY29FWFE?oc=5",
+      "detected_ticker": "INVE-B.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Boliden aktie (BOL) 2027: riktkurs +20 % och utdelning 2,4 % - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tejJSSkxmZHJyVmRPTjVTdnNOcWJjcnhVQWpqYlVtQmRXTkZ2SV9sZlNjUng3QnY4OFZWV05GN3otQVdmRzJzZU5Tb2tpUQ?oc=5",
+      "detected_ticker": "BOL.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Atlas Copco B aktie 2027: riktkurs +40 % – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IN2hKdFNxOVlhQTlhQWN4WTNfZGI2NHVESmNYT2xlSFUtenY5d2lSVkpSOXAxUUVXcW1yTWtGbnQtbHlxUnVBUDQ2dDhHRV84SlE?oc=5",
+      "detected_ticker": "ATCO-A.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Saab aktie 2027: riktkurs −15 % – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LZGhjWkJMTWhJYzVITllOOS1pM0gzQUtZbEEtX3V2T0NhMmlaOWxtS1g2cWtGMlV4SzZnaWxxa1VJOXJoTkM0eW85S0tXblEzRHc?oc=5",
+      "detected_ticker": "SAAB-B.ST",
+      "detected_rating": null,
+      "detected_target": null
+    },
+    {
+      "published": "2026-12-30",
+      "source": "TradeDesk.dk",
+      "broker": null,
+      "title": "Volvo Car aktie 2027: riktkurs +15 % – rekommendation - TradeDesk.dk",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yaWpGbFJKbVE0WkhLVjh6TGRlMkxmc3NXQl9EYzdSTks0b19QYzEwV2p3VjlmSWpuQ1c2SVBMRGlEbTFDR2hocWhidjVyZUhpRzFmdA?oc=5",
+      "detected_ticker": "VOLV-B.ST",
       "detected_rating": null,
       "detected_target": null
     },
@@ -8146,66 +8180,6 @@
       "detected_ticker": "DNB.OL",
       "detected_rating": "SÄLJ",
       "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "DI",
-      "broker": null,
-      "title": "Bankbjässen skruvar upp Volvos riktkurs efter ordersiffra - DI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjM3Z0hEYXNrY1lIWTc5SzBsQ1NtcjN3OUUwWkJzZmtvRG96aHlta3NtSG5hT0N1WmNkc25QM0dwaW5hWWVpU1ktWktRSGZOdTBSZm0zaDFJZ2tBdlFvN0xBMVlzRWY2SWNaYTl5ZGZ5UGRPUE1Nb1pSWmFFSjB4UmVOdFdjdmNp?oc=5",
-      "detected_ticker": "VOLV-B.ST",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "DNB",
-      "broker": null,
-      "title": "DNB Carnegies anbefalte aksjer - DNB",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUVJeFBqWHRpRjBkcm1BWHdwa2U4X2FfZ3lXRVc5WXFoTl9TNXlKUEUwYUFOVEdBdl96Y29xc3I4Z094WWt0MzZqemFiN0ZXY1BqTzcxM3EyRXBGTmF6Tm1Vb2pzN3hFQVEwWGlYSWdBZzlwaFZiTjNnS095eHVNNi1kQm12bzM4WXFYSDFRRQ?oc=5",
-      "detected_ticker": "DNB.OL",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-07",
-      "source": "Finansavisen",
-      "broker": "SB1 Markets",
-      "title": "ODFJELL SE: SB1 MARKETS TAR OPP DEKNING MED KJØP, KURSMÅL 145 - Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1pRMFZqaEtST0UwYzNZY3B5OGY1MG5HcHViRU5ZM3dZSzFXSWpYQnRFSk5mN0phMk1fcUlEZFg0NDN2ZWNkM0ZzeWd0Vk5wQlBXWW1CUFdpb1RDd3JWT19kUlpHVE41dnFYd2cwVU5wQnB2QW5kZ0c1NkJwOVZIYVpDYVdpR1U5Wnk1ZGlaMS1IY2p4b2VJMjRuZHBBdlF4OFNIZXNEd1FmRHJzSzhlbQ?oc=5",
-      "detected_ticker": null,
-      "detected_rating": "KÖP",
-      "detected_target": 145.0
-    },
-    {
-      "published": "2026-12-07",
-      "source": "Finansavisen",
-      "broker": "SB1 Markets",
-      "title": "STOLT-NIELSEN: SB1 MARKETS STARTER DEKNING MED KJØP, KURSMÅL 400 - Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0NzbXZUYlRvOWVjSFo4cHh1UFFPSGxpaW5OMGVkWWRrcnRiT0EyYlZsY2VoY1RuNkp1MzdhSDFpSE85dDRRLXJNNngtbkFhc2w2ck11NmJPLWYyOXpGV2NjQUZuUTNZN3NTNG85amlpeEZoTjR0eEFwNVM5YlFpLXJkYlFyZ09fSEdBMnBxVXlEMVlOOXZETEZDSU54TEhTMENzZklCNm1zOHdyNDVSbDh3QVI?oc=5",
-      "detected_ticker": null,
-      "detected_rating": "KÖP",
-      "detected_target": 400.0
-    },
-    {
-      "published": "2026-12-07",
-      "source": "Dagens industri",
-      "broker": null,
-      "title": "Bankbjässen skruvar upp Volvos riktkurs efter ordersiffra - Dagens industri",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjM3Z0hEYXNrY1lIWTc5SzBsQ1NtcjN3OUUwWkJzZmtvRG96aHlta3NtSG5hT0N1WmNkc25QM0dwaW5hWWVpU1ktWktRSGZOdTBSZm0zaDFJZ2tBdlFvN0xBMVlzRWY2SWNaYTl5ZGZ5UGRPUE1Nb1pSWmFFSjB4UmVOdFdjdmNp?oc=5",
-      "detected_ticker": "VOLV-B.ST",
-      "detected_rating": null,
-      "detected_target": null
-    },
-    {
-      "published": "2026-12-03",
-      "source": "Finansavisen",
-      "broker": "DNB Carnegie",
-      "title": "CETUS MARITIME: DNB CARNEGIE TAR OPP DEKNING MED KJØP, KURSMÅL 22,4 - Finansavisen",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ25NWEtERjJZeUdsVnhEMWkwVFp0ZHBMZXNnSlhFOE5wNTlQMlM1cVpMNVMzWXQ2Y0M4VzdUMkVNUnVIblRybnpKNFZ6cDJhX1dFRzFvWVNwMWR0QnlfbUhpLXVoOVR1ZTZfR3ZJMTktMFhOVmpTWEZJckVsM2M5T1YtRHA3Q2U5b1liSWZNWk1VOGxnMDRIOU5ya0R5b3Fycm5uTFVzYm5hMk81RktEazNuaDl2dGxh?oc=5",
-      "detected_ticker": "DNB.OL",
-      "detected_rating": "KÖP",
-      "detected_target": 22.4
     }
   ],
   "brokers": [
